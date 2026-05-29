@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tra cứu nhanh Mã Địa điểm & Văn bản Pháp quy</title>
+    <meta name="description" content="Hệ thống tra cứu nhanh mã địa điểm lưu kho, cảng biển, cửa khẩu đường bộ và mã văn bản pháp quy dùng trong hải quan. Tra cứu tức thì, chính xác và tiện lợi.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            /* Premium Warm Sepia & Cream Palette */
+            --bg-base: #f4ebd0; /* Soft warm sepia parchment */
+            --bg-surface: #fcfaf2; /* Elegant warm ivory */
+            --bg-element: #e8dcbf; /* Golden warm sand */
+            --bg-element-hover: #dfcea7; /* Rich dark sand */
+            
+            --primary: #b35315; /* Vintage terracotta rust */
+            --primary-glow: rgba(179, 83, 21, 0.1);
+            --primary-hover: #96420c;
+            
+            --accent-cyan: #8f5c38; /* Warm chestnut */
+            --accent-cyan-glow: rgba(143, 92, 56, 0.1);
+            
+            --accent-emerald: #2b7a4b; /* Deep forest green */
+            --accent-emerald-glow: rgba(43, 122, 75, 0.1);
+            
+            --text-main: #2e2316; /* Deep rich dark espresso */
+            --text-muted: #63523c; /* Warm mocha */
+            --text-dark: #917f67; /* Sandstone gray */
+            
+            --border-color: #e0d1b3; /* Fine sand border */
+            --border-hover: #c2b291;
+            
+            --radius-lg: 16px;
+            --radius-md: 10px;
+            --radius-sm: 6px;
+            
+            --font-family: 'Outfit', sans-serif;
+            --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(179, 83, 21, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(43, 122, 75, 0.05) 0%, transparent 40%);
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem;
+        }
+
+        /* Premium Header Styling */
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--text-main) 30%, var(--primary) 70%, var(--accent-cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.03em;
+            margin-bottom: 0.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            font-weight: 300;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Glassmorphism Search Panel */
+        .search-panel {
+            background: rgba(252, 250, 242, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: 0 10px 30px -10px rgba(46, 35, 22, 0.15);
+            margin-bottom: 2rem;
+            position: sticky;
+            top: 1.5rem;
+            z-index: 100;
+            transition: var(--transition-smooth);
+        }
+
+        .search-panel:focus-within {
+            border-color: var(--primary);
+            box-shadow: 0 10px 35px -5px rgba(179, 83, 21, 0.15);
+        }
+
+        .search-bar-container {
+            display: flex;
+            position: relative;
+            align-items: center;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 1.1rem 1.5rem 1.1rem 3.5rem;
+            background: var(--bg-element);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            color: var(--text-main);
+            font-family: var(--font-family);
+            font-size: 1.15rem;
+            font-weight: 400;
+            outline: none;
+            transition: var(--transition-smooth);
+        }
+
+        .search-input:focus {
+            border-color: var(--primary);
+            background: rgba(252, 250, 242, 0.95);
+            box-shadow: inset 0 0 8px rgba(179, 83, 21, 0.05);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1.25rem;
+            color: var(--text-muted);
+            pointer-events: none;
+            transition: var(--transition-smooth);
+        }
+
+        .search-input:focus + .search-icon {
+            color: var(--primary);
+            transform: scale(1.1);
+        }
+
+        .clear-btn {
+            position: absolute;
+            right: 1.25rem;
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            outline: none;
+            display: none;
+            transition: var(--transition-smooth);
+        }
+
+        .clear-btn:hover {
+            color: var(--text-main);
+            transform: scale(1.15);
+        }
+
+        /* Filter Tabs */
+        .tabs-container {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1.25rem;
+            overflow-x: auto;
+            padding-bottom: 0.5rem;
+            scrollbar-width: thin;
+            scrollbar-color: var(--border-color) transparent;
+        }
+
+        .tabs-container::-webkit-scrollbar {
+            height: 4px;
+        }
+
+        .tabs-container::-webkit-scrollbar-thumb {
+            background: var(--border-color);
+            border-radius: 4px;
+        }
+
+        .tab {
+            padding: 0.6rem 1.1rem;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            color: var(--text-muted);
+            font-family: var(--font-family);
+            font-weight: 500;
+            font-size: 0.9rem;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: var(--transition-smooth);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .tab:hover {
+            border-color: var(--border-hover);
+            color: var(--text-main);
+            background: var(--bg-element);
+        }
+
+        .tab.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(179, 83, 21, 0.3);
+        }
+
+        .tab-badge {
+            background: rgba(0, 0, 0, 0.06);
+            padding: 0.1rem 0.4rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        /* Stats Panel */
+        .stats-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding: 0.25rem 0.5rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .stats-bar strong {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Results Container */
+        .results-wrapper {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            box-shadow: 0 8px 24px rgba(46, 35, 22, 0.1);
+            overflow: hidden;
+            min-height: 250px;
+            position: relative;
+        }
+
+        /* Custom Modern Table */
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        .results-table th {
+            background: rgba(232, 220, 191, 0.4);
+            padding: 1.1rem 1.25rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            border-bottom: 2px solid var(--border-color);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .results-table td {
+            padding: 1.1rem 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.95rem;
+            color: var(--text-main);
+            vertical-align: middle;
+            transition: var(--transition-smooth);
+        }
+
+        .results-table tr {
+            transition: var(--transition-smooth);
+        }
+
+        .results-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .results-table tr:hover td {
+            background-color: rgba(179, 83, 21, 0.03);
+        }
+
+        /* Highlighting match */
+        .highlight {
+            background: rgba(179, 83, 21, 0.12);
+            color: var(--primary);
+            padding: 0.1rem 0.25rem;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        /* Custom Badges */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            border: 1px solid transparent;
+        }
+
+        .badge-domestic {
+            background: rgba(99, 102, 241, 0.08);
+            border-color: rgba(99, 102, 241, 0.25);
+            color: #4f46e5;
+        }
+
+        .badge-foreign {
+            background: rgba(168, 85, 247, 0.08);
+            border-color: rgba(168, 85, 247, 0.25);
+            color: #7c3aed;
+        }
+
+        .badge-border {
+            background: rgba(179, 83, 21, 0.08);
+            border-color: rgba(179, 83, 21, 0.25);
+            color: var(--primary);
+        }
+
+        .badge-storage {
+            background: rgba(43, 122, 75, 0.08);
+            border-color: rgba(43, 122, 75, 0.25);
+            color: #2b7a4b;
+        }
+
+        .badge-staging {
+            background: rgba(6, 182, 212, 0.08);
+            border-color: rgba(6, 182, 212, 0.25);
+            color: #0891b2;
+        }
+
+        .badge-regulation {
+            background: rgba(220, 38, 38, 0.08);
+            border-color: rgba(220, 38, 38, 0.25);
+            color: #dc2626;
+        }
+
+        .badge-license {
+            background: rgba(217, 119, 6, 0.08);
+            border-color: rgba(217, 119, 6, 0.25);
+            color: #b45309;
+        }
+
+        /* Clickable code cell (click to copy) */
+        .code-cell {
+            cursor: pointer;
+        }
+
+        .code-cell:hover {
+            text-decoration: underline dotted;
+        }
+
+        .code-cell.copied {
+            color: var(--accent-emerald) !important;
+        }
+
+        /* Keyboard hint in search bar */
+        .kbd-hint {
+            position: absolute;
+            right: 1.25rem;
+            display: flex;
+            gap: 0.3rem;
+            pointer-events: none;
+        }
+
+        .kbd-hint kbd {
+            font-family: var(--font-family);
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            padding: 0.1rem 0.4rem;
+        }
+
+        /* Action Buttons */
+        .copy-btn {
+            background: var(--bg-element);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            padding: 0.4rem 0.75rem;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-family: var(--font-family);
+            font-weight: 500;
+            font-size: 0.85rem;
+            transition: var(--transition-smooth);
+        }
+
+        .copy-btn:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #fff;
+            box-shadow: 0 0 10px rgba(179, 83, 21, 0.3);
+        }
+
+        .copy-btn.copied {
+            background: var(--accent-emerald) !important;
+            border-color: var(--accent-emerald) !important;
+            color: #fff !important;
+            box-shadow: 0 0 10px rgba(43, 122, 75, 0.3) !important;
+        }
+
+        /* Detailed Location fields styles */
+        .location-detail {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 0.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .detail-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .detail-icon {
+            width: 12px;
+            height: 12px;
+            color: var(--text-dark);
+        }
+
+        /* Empty State */
+        .empty-state {
+            padding: 4rem 2rem;
+            text-align: center;
+            color: var(--text-muted);
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .empty-state i {
+            color: var(--text-dark);
+            width: 48px;
+            height: 48px;
+        }
+
+        /* Loading Spinner */
+        .loading-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(244, 235, 208, 0.85);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 50;
+            backdrop-filter: blur(4px);
+            display: none;
+        }
+
+        .spinner {
+            border: 4px solid rgba(46, 35, 22, 0.06);
+            border-left-color: var(--primary);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+
+        /* Load More Trigger */
+        .load-more-container {
+            padding: 1.5rem;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            background: rgba(232, 220, 191, 0.35);
+        }
+
+        .load-more-btn {
+            background: var(--bg-element);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            padding: 0.6rem 1.5rem;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-family);
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .load-more-btn:hover {
+            border-color: var(--border-hover);
+            background: var(--bg-element-hover);
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive Tweaks */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+            header h1 {
+                font-size: 1.8rem;
+            }
+            .search-panel {
+                padding: 1rem;
+                top: 0.5rem;
+            }
+            .results-table th:nth-child(4),
+            .results-table td:nth-child(4) {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header -->
+    <header>
+        <h1 id="main-title"><i data-lucide="search-code" style="color: var(--primary); width: 36px; height: 36px;"></i>HỆ THỐNG TRA CỨU MÃ HẢI QUAN</h1>
+        <p>Tra cứu cực nhanh mã địa điểm lưu kho, cảng biển, cửa khẩu đường bộ và văn bản pháp quy.</p>
+    </header>
+
+    <!-- Search Panel -->
+    <div class="search-panel">
+        <div class="search-bar-container">
+            <input type="text" id="search-input" class="search-input" placeholder="Nhập tên địa điểm, tên cảng, tên văn bản hoặc mã cần tìm..." autocomplete="off">
+            <i data-lucide="search" class="search-icon"></i>
+            <div class="kbd-hint" id="kbd-hint"><kbd>/</kbd><span style="font-size:0.7rem;color:var(--text-dark);">để tìm</span></div>
+            <button id="clear-btn" class="clear-btn"><i data-lucide="x"></i></button>
+        </div>
+        
+        <!-- Tabs Filters -->
+        <div class="tabs-container" id="tabs-container">
+            <button class="tab active" data-category="all">
+                <i data-lucide="layout-grid"></i> Tất cả <span class="tab-badge" id="badge-all">0</span>
+            </button>
+            <button class="tab" data-category="cang_icd_noi_dia">
+                <i data-lucide="anchor"></i> Cảng Nội Địa/ICD <span class="tab-badge" id="badge-domestic">0</span>
+            </button>
+            <button class="tab" data-category="cang_nuoc_ngoai">
+                <i data-lucide="globe"></i> Cảng Nước Ngoài <span class="tab-badge" id="badge-foreign">0</span>
+            </button>
+            <button class="tab" data-category="cua_khau_duong_bo">
+                <i data-lucide="navigation"></i> Cửa Khẩu Đường Bộ <span class="tab-badge" id="badge-border">0</span>
+            </button>
+            <button class="tab" data-category="dia_diem_luu_kho">
+                <i data-lucide="warehouse"></i> Địa Điểm Lưu Kho <span class="tab-badge" id="badge-storage">0</span>
+            </button>
+            <button class="tab" data-category="dia_diem_tap_ket">
+                <i data-lucide="package-open"></i> Địa Điểm Tập Kết <span class="tab-badge" id="badge-staging">0</span>
+            </button>
+            <button class="tab" data-category="van_ban_phap_quy">
+                <i data-lucide="file-text"></i> Văn Bản Pháp Quy <span class="tab-badge" id="badge-regulation">0</span>
+            </button>
+            <button class="tab" data-category="ma_phan_loai_giay_phep">
+                <i data-lucide="badge-check"></i> Mã Phân Loại Giấy Phép <span class="tab-badge" id="badge-license">0</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div>
+            Tìm thấy <strong id="stats-count">0</strong> kết quả trong <strong id="stats-time">0ms</strong>
+        </div>
+        <div id="stats-rendering-count" style="font-size: 0.85rem; color: var(--text-dark);">
+            Hiển thị 0 / 0 kết quả
+        </div>
+    </div>
+
+    <!-- Results Panel -->
+    <div class="results-wrapper">
+        <!-- Loading Overlay -->
+        <div class="loading-overlay" id="loading-overlay">
+            <div class="spinner"></div>
+        </div>
+
+        <!-- Table View -->
+        <table class="results-table" id="results-table">
+            <thead>
+                <tr>
+                    <th style="width: 80px;">STT</th>
+                    <th style="width: 180px;">Mã</th>
+                    <th>Tên Địa Điểm / Nội dung</th>
+                    <th style="width: 250px;">Phân Loại</th>
+                    <th style="width: 120px; text-align: center;">Thao Tác</th>
+                </tr>
+            </thead>
+            <tbody id="results-tbody">
+                <!-- Rows injected by JavaScript -->
+            </tbody>
+        </table>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="empty-state">
+            <i data-lucide="alert-circle"></i>
+            <h2>Không tìm thấy kết quả phù hợp</h2>
+            <p>Vui lòng thử gõ từ khóa khác hoặc chuyển sang tab khác để tra cứu.</p>
+        </div>
+
+        <!-- Load More Container -->
+        <div class="load-more-container" id="load-more-container" style="display: none;">
+            <button class="load-more-btn" id="load-more-btn">Hiển thị thêm kết quả</button>
+        </div>
+    </div>
+</div>
+
+<!-- Load precompiled database -->
+<script src="data.js"></script>
+<script>
+    // Categorized database for lightning-fast localized search scope
+    let RECORDS_BY_CAT = {
+        all: [],
+        cang_icd_noi_dia: [],
+        cang_nuoc_ngoai: [],
+        cua_khau_duong_bo: [],
+        dia_diem_luu_kho: [],
+        dia_diem_tap_ket: [],
+        van_ban_phap_quy: [],
+        ma_phan_loai_giay_phep: []
+    };
+    
+    let currentFilteredRecords = [];
+    let activeCategory = 'all';
+    let searchQuery = '';
+    let searchDebounceTimer = null;
+    
+    // Pagination parameters to ensure buttery-smooth UI rendering
+    const ITEMS_PER_PAGE = 100;
+    let displayedCount = 0;
+
+    // Inline SVG Icon Cache to COMPLETELY bypass slow lucide.createIcons() inside rendering loop
+    const SVG_ICONS = {
+        copy: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>`,
+        check: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M20 6 9 17l-5-5"/></svg>`,
+        mapPin: `<svg class="detail-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>`,
+        shieldCheck: `<svg class="detail-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M20 13c0 5-3.5 7.5-7.66 9.7a1 1 0 0 1-.68 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 .76-.97l8-2a1 1 0 0 1 .48 0l8 2A1 1 0 0 1 20 6v7z"/><path d="m9 12 2 2 4-4"/></svg>`,
+        info: `<svg class="detail-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>`,
+        flag: `<svg class="detail-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>`,
+        scale: `<svg class="detail-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="m16 16 3-8 3 8c-.87.74-1.92 1-3 1s-2.13-.26-3-1Z"/><path d="m2 16 3-8 3 8c-.87.74-1.92 1-3 1s-2.13-.26-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h18"/></svg>`
+    };
+
+    // Mapping for clean Vietnamese accents removal (gõ không dấu)
+    function removeVietnameseTones(str) {
+        if (!str) return '';
+        str = str.replace(/à|á|ạ|ả|ã|â|ầ|ấ|ậ|ẩ|ẫ|ă|ằ|ắ|ặ|ẳ|ẵ/g, "a");
+        str = str.replace(/è|é|ẹ|ẻ|ẽ|ê|ề|ế|ệ|ể|ễ/g, "e");
+        str = str.replace(/ì|í|ị|ỉ|ĩ/g, "i");
+        str = str.replace(/ò|ó|ọ|ỏ|õ|ô|ồ|ố|ộ|ổ|ỗ|ơ|ờ|ớ|ợ|ở|ỡ/g, "o");
+        str = str.replace(/ù|ú|ụ|ủ|ũ|ư|ừ|ứ|ự|ử|ữ/g, "u");
+        str = str.replace(/ỳ|ý|ỵ|ỷ|ỹ/g, "y");
+        str = str.replace(/đ/g, "d");
+        str = str.replace(/À|Á|Ạ|Ả|Ã|Â|Ầ|Ấ|Ậ|Ẩ|Ẫ|Ă|Ằ|Ắ|Ặ|Ẳ|Ẵ/g, "A");
+        str = str.replace(/È|É|Ẹ|Ẻ|Ẽ|Ê|Ề|Ế|Ệ|Ể|Ễ/g, "E");
+        str = str.replace(/Ì|Í|Ị|Ỉ|Ĩ/g, "I");
+        str = str.replace(/Ò|Ó|Ọ|Ỏ|Õ|Ô|Ồ|Ố|Ộ|Ổ|Ỗ|Ơ|Ờ|Ớ|Ợ|Ở|Ỡ/g, "O");
+        str = str.replace(/Ù|Ú|Ụ|Ủ|U|Ư|Ừ|Ứ|Ự|Ử|Ữ/g, "U");
+        str = str.replace(/Ỳ|Ý|Ỵ|Ỷ|Ỹ/g, "Y");
+        str = str.replace(/Đ/g, "D");
+        // Combined accent marks
+        str = str.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        return str;
+    }
+
+    // Category display details
+    const CATEGORIES_METADATA = {
+        "cang_icd_noi_dia": { label: "Cảng Nội Địa", badgeClass: "badge-domestic" },
+        "cang_nuoc_ngoai": { label: "Cảng Nước Ngoài", badgeClass: "badge-foreign" },
+        "cua_khau_duong_bo": { label: "Cửa Khẩu Đường Bộ", badgeClass: "badge-border" },
+        "dia_diem_luu_kho": { label: "Địa Điểm Lưu Kho", badgeClass: "badge-storage" },
+        "dia_diem_tap_ket": { label: "Địa Điểm Tập Kết", badgeClass: "badge-staging" },
+        "van_ban_phap_quy": { label: "Văn Bản Pháp Quy", badgeClass: "badge-regulation" },
+        "ma_phan_loai_giay_phep": { label: "Mã Phân Loại Giấy Phép", badgeClass: "badge-license" }
+    };
+
+    // Initialize database
+    function initDatabase() {
+        const counts = {
+            all: 0,
+            cang_icd_noi_dia: 0,
+            cang_nuoc_ngoai: 0,
+            cua_khau_duong_bo: 0,
+            dia_diem_luu_kho: 0,
+            dia_diem_tap_ket: 0,
+            van_ban_phap_quy: 0,
+            ma_phan_loai_giay_phep: 0
+        };
+
+        for (let key in LOCATION_DATABASE) {
+            const list = LOCATION_DATABASE[key];
+            counts[key] = list.length;
+            counts.all += list.length;
+            
+            list.forEach(item => {
+                // Pre-generate searchable keys for lightning speed
+                item.cleanName = removeVietnameseTones(item.name).toLowerCase();
+                item.cleanCode = removeVietnameseTones(item.code).toLowerCase();
+                
+                // Keep track of extra columns searchable texts
+                let extraSearchText = '';
+                if (item.cuc) extraSearchText += ' ' + removeVietnameseTones(item.cuc).toLowerCase();
+                if (item.address) extraSearchText += ' ' + removeVietnameseTones(item.address).toLowerCase();
+                if (item.country) extraSearchText += ' ' + removeVietnameseTones(item.country).toLowerCase();
+                item.cleanExtra = extraSearchText;
+                
+                item.categoryKey = key;
+                
+                // Store in partitioned lists as well as unified list
+                RECORDS_BY_CAT.all.push(item);
+                RECORDS_BY_CAT[key].push(item);
+            });
+        }
+
+        // Set category badges numbers on UI
+        document.getElementById('badge-all').innerText = counts.all.toLocaleString();
+        document.getElementById('badge-domestic').innerText = counts.cang_icd_noi_dia.toLocaleString();
+        document.getElementById('badge-foreign').innerText = counts.cang_nuoc_ngoai.toLocaleString();
+        document.getElementById('badge-border').innerText = counts.cua_khau_duong_bo.toLocaleString();
+        document.getElementById('badge-storage').innerText = counts.dia_diem_luu_kho.toLocaleString();
+        document.getElementById('badge-staging').innerText = counts.dia_diem_tap_ket.toLocaleString();
+        document.getElementById('badge-regulation').innerText = counts.van_ban_phap_quy.toLocaleString();
+        document.getElementById('badge-license').innerText = counts.ma_phan_loai_giay_phep.toLocaleString();
+
+        currentFilteredRecords = RECORDS_BY_CAT.all;
+        renderRecords(true);
+    }
+
+    // Function to highlight search matches
+    function escapeRegExp(string) {
+        return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+
+    function getHighlightedHTML(text, query) {
+        if (!query) return text;
+        
+        // Remove accents from query for matching, but keep formatting
+        const cleanQuery = removeVietnameseTones(query).toLowerCase();
+        if (!cleanQuery) return text;
+
+        try {
+            // Find positions by searching in unaccented version
+            const cleanText = removeVietnameseTones(text).toLowerCase();
+            let index = cleanText.indexOf(cleanQuery);
+            if (index === -1) return text;
+            
+            // Build text with highlight at original matches
+            let lastIndex = 0;
+            let result = '';
+            while (index !== -1) {
+                result += text.substring(lastIndex, index);
+                const matchVal = text.substring(index, index + query.length);
+                result += `<span class="highlight">${matchVal}</span>`;
+                lastIndex = index + query.length;
+                index = cleanText.indexOf(cleanQuery, lastIndex);
+            }
+            result += text.substring(lastIndex);
+            return result;
+        } catch (e) {
+            return text;
+        }
+    }
+
+    // High performance search logic with debouncing
+    function filterDatabaseDebounced() {
+        clearTimeout(searchDebounceTimer);
+        searchDebounceTimer = setTimeout(filterDatabase, 20); // 20ms debounce prevents browser layout trashing
+    }
+
+    function filterDatabase() {
+        const startTime = performance.now();
+        const inputVal = document.getElementById('search-input').value;
+        searchQuery = inputVal.trim();
+        const cleanQuery = removeVietnameseTones(searchQuery).toLowerCase();
+        
+        // Toggle Clear button
+        const clearBtn = document.getElementById('clear-btn');
+        clearBtn.style.display = searchQuery ? 'block' : 'none';
+
+        // Select the isolated database based on Active Category to drastically cut down search scope!
+        const searchScope = RECORDS_BY_CAT[activeCategory] || RECORDS_BY_CAT.all;
+
+        // Filter targeted scope list
+        if (cleanQuery) {
+            currentFilteredRecords = searchScope.filter(item => 
+                item.cleanName.includes(cleanQuery) || 
+                item.cleanCode.includes(cleanQuery) ||
+                item.cleanExtra.includes(cleanQuery)
+            );
+        } else {
+            currentFilteredRecords = searchScope;
+        }
+
+        const endTime = performance.now();
+        const timeTaken = (endTime - startTime).toFixed(1);
+        
+        // Update stats bar
+        document.getElementById('stats-count').innerText = currentFilteredRecords.length.toLocaleString();
+        document.getElementById('stats-time').innerText = timeTaken + 'ms';
+
+        renderRecords(true);
+    }
+
+    // Modern HTML Render logic
+    function renderRecords(reset = true) {
+        const tbody = document.getElementById('results-tbody');
+        const emptyState = document.getElementById('empty-state');
+        const loadMoreContainer = document.getElementById('load-more-container');
+        
+        if (reset) {
+            tbody.innerHTML = '';
+            displayedCount = 0;
+        }
+
+        if (currentFilteredRecords.length === 0) {
+            emptyState.style.display = 'flex';
+            loadMoreContainer.style.display = 'none';
+            document.getElementById('stats-rendering-count').innerText = "Hiển thị 0 / 0 kết quả";
+            return;
+        }
+
+        emptyState.style.display = 'none';
+        
+        const nextLimit = Math.min(displayedCount + ITEMS_PER_PAGE, currentFilteredRecords.length);
+        const fragment = document.createDocumentFragment();
+
+        for (let i = displayedCount; i < nextLimit; i++) {
+            const item = currentFilteredRecords[i];
+            const meta = CATEGORIES_METADATA[item.categoryKey] || { label: "N/A", badgeClass: "badge-domestic" };
+            
+            const tr = document.createElement('tr');
+            
+            // Render STT
+            const tdStt = document.createElement('td');
+            tdStt.style.fontWeight = '500';
+            tdStt.style.color = 'var(--text-dark)';
+            tdStt.innerText = (i + 1).toLocaleString();
+            tr.appendChild(tdStt);
+
+            // Render Code Column
+            const tdCode = document.createElement('td');
+            tdCode.className = 'code-cell';
+            tdCode.style.fontWeight = '600';
+            tdCode.style.fontFamily = 'monospace';
+            tdCode.style.fontSize = '1.05rem';
+            tdCode.style.letterSpacing = '0.02em';
+            tdCode.style.color = 'var(--accent-cyan)';
+            tdCode.title = 'Nhấn để sao chép mã';
+            tdCode.innerHTML = getHighlightedHTML(item.code, searchQuery);
+            tdCode.onclick = function() {
+                navigator.clipboard.writeText(item.code).then(() => {
+                    tdCode.classList.add('copied');
+                    setTimeout(() => tdCode.classList.remove('copied'), 800);
+                });
+            };
+            tr.appendChild(tdCode);
+
+            // Render Name & Extra Info
+            const tdName = document.createElement('td');
+            
+            const titleSpan = document.createElement('span');
+            titleSpan.style.fontWeight = '500';
+            titleSpan.innerHTML = getHighlightedHTML(item.name, searchQuery);
+            tdName.appendChild(titleSpan);
+
+            // Build dynamic details for storage/staging area using precompiled SVG caching
+            if (item.categoryKey === 'dia_diem_luu_kho' || item.categoryKey === 'dia_diem_tap_ket') {
+                const detailDiv = document.createElement('div');
+                detailDiv.className = 'location-detail';
+                
+                if (item.cuc) {
+                    detailDiv.innerHTML += `
+                        <div class="detail-item">
+                            ${SVG_ICONS.shieldCheck}
+                            <span>Chi cục: <strong>${getHighlightedHTML(item.cuc, searchQuery)}</strong></span>
+                        </div>
+                    `;
+                }
+                if (item.diadiem) {
+                    detailDiv.innerHTML += `
+                        <div class="detail-item">
+                            ${SVG_ICONS.mapPin}
+                            <span>Địa điểm: ${getHighlightedHTML(item.diadiem, searchQuery)}</span>
+                        </div>
+                    `;
+                }
+                if (item.address) {
+                    detailDiv.innerHTML += `
+                        <div class="detail-item">
+                            ${SVG_ICONS.mapPin}
+                            <span>Địa chỉ: ${getHighlightedHTML(item.address, searchQuery)}</span>
+                        </div>
+                    `;
+                }
+                if (item.notes) {
+                    detailDiv.innerHTML += `
+                        <div class="detail-item">
+                            ${SVG_ICONS.info}
+                            <span>Ghi chú: <em style="font-size:0.8rem; color:var(--text-dark);">${item.notes}</em></span>
+                        </div>
+                    `;
+                }
+                tdName.appendChild(detailDiv);
+            } else if (item.categoryKey === 'cang_nuoc_ngoai') {
+                if (item.country) {
+                    const detailDiv = document.createElement('div');
+                    detailDiv.className = 'location-detail';
+                    detailDiv.innerHTML += `
+                        <div class="detail-item">
+                            ${SVG_ICONS.flag}
+                            <span>Quốc gia: ${getHighlightedHTML(item.country, searchQuery)} (${item.country_code})</span>
+                        </div>
+                    `;
+                    tdName.appendChild(detailDiv);
+                }
+            } else if (item.categoryKey === 'van_ban_phap_quy' || item.categoryKey === 'ma_phan_loai_giay_phep') {
+                if (item.doc_no) {
+                    const detailDiv = document.createElement('div');
+                    detailDiv.className = 'location-detail';
+                    detailDiv.innerHTML += `
+                        <div class="detail-item">
+                            ${SVG_ICONS.scale}
+                            <span>Số hiệu văn bản: <strong>${item.doc_no}</strong></span>
+                        </div>
+                    `;
+                    tdName.appendChild(detailDiv);
+                }
+            }
+
+            tr.appendChild(tdName);
+
+            // Render Category Badge
+            const tdCat = document.createElement('td');
+            const spanBadge = document.createElement('span');
+            spanBadge.className = `badge ${meta.badgeClass}`;
+            spanBadge.innerText = meta.label;
+            tdCat.appendChild(spanBadge);
+            tr.appendChild(tdCat);
+
+            // Render Actions: Click to Copy Code (Uses Inline SVG)
+            const tdAction = document.createElement('td');
+            tdAction.style.textAlign = 'center';
+            
+            const copyBtn = document.createElement('button');
+            copyBtn.className = 'copy-btn';
+            copyBtn.innerHTML = `${SVG_ICONS.copy} Copy`;
+            copyBtn.onclick = function() {
+                copyToClipboard(item.code, copyBtn);
+            };
+            tdAction.appendChild(copyBtn);
+            tr.appendChild(tdAction);
+
+            fragment.appendChild(tr);
+        }
+
+        tbody.appendChild(fragment);
+        displayedCount = nextLimit;
+        
+        // Stats update
+        document.getElementById('stats-rendering-count').innerText = `Hiển thị ${displayedCount.toLocaleString()} / ${currentFilteredRecords.length.toLocaleString()} kết quả`;
+
+        // Handle show load more button
+        if (displayedCount < currentFilteredRecords.length) {
+            loadMoreContainer.style.display = 'block';
+        } else {
+            loadMoreContainer.style.display = 'none';
+        }
+    }
+
+    // Premium Clipboard Utility
+    function copyToClipboard(text, buttonElement) {
+        navigator.clipboard.writeText(text).then(() => {
+            // Visual success feedback
+            buttonElement.classList.add('copied');
+            buttonElement.innerHTML = `${SVG_ICONS.check} Done!`;
+            
+            // Restore back after 1.5s
+            setTimeout(() => {
+                buttonElement.classList.remove('copied');
+                buttonElement.innerHTML = `${SVG_ICONS.copy} Copy`;
+            }, 1500);
+        }).catch(err => {
+            console.error('Lỗi khi sao chép:', err);
+        });
+    }
+
+    // Setup event listeners
+    function setupEventListeners() {
+        const searchInput = document.getElementById('search-input');
+        const clearBtn = document.getElementById('clear-btn');
+        const loadMoreBtn = document.getElementById('load-more-btn');
+
+        const kbdHint = document.getElementById('kbd-hint');
+
+        // Instant search trigger
+        searchInput.addEventListener('input', () => {
+            kbdHint.style.display = searchInput.value ? 'none' : 'flex';
+            filterDatabaseDebounced();
+        });
+
+        // Hide hint while focused
+        searchInput.addEventListener('focus', () => { kbdHint.style.display = 'none'; });
+        searchInput.addEventListener('blur', () => {
+            if (!searchInput.value) kbdHint.style.display = 'flex';
+        });
+
+        // Global keyboard shortcuts: "/" to focus search, Esc to clear
+        document.addEventListener('keydown', (e) => {
+            if (e.key === '/' && document.activeElement !== searchInput) {
+                e.preventDefault();
+                searchInput.focus();
+            } else if (e.key === 'Escape' && document.activeElement === searchInput) {
+                if (searchInput.value) {
+                    searchInput.value = '';
+                    filterDatabase();
+                } else {
+                    searchInput.blur();
+                }
+            }
+        });
+
+        // Clear search input
+        clearBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            filterDatabase();
+            searchInput.focus();
+            kbdHint.style.display = 'none';
+        });
+
+        // Tab click listeners
+        const tabs = document.querySelectorAll('.tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                activeCategory = tab.getAttribute('data-category');
+                filterDatabase();
+            });
+        });
+
+        // Load more results
+        loadMoreBtn.addEventListener('click', () => {
+            renderRecords(false);
+        });
+    }
+
+    // Boot up
+    window.addEventListener('DOMContentLoaded', () => {
+        // Render initial lucide static header icons
+        lucide.createIcons();
+        
+        // Load database & listeners
+        initDatabase();
+        setupEventListeners();
+        filterDatabase(); // initial statistics update
+    });
+</script>
+</body>
+</html>
