@@ -117465,7 +117465,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Kho bãi Tân cảng - Cty CP Cảng Hải Phòng - chi nhánh Cảng Tân Vũ",
       "address": "Khu vực Tân Cảng Đình Vũ, Phường Đông Hải 2, Q Hải An, HP",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "TÂN VŨ"
     },
     {
       "code": "03CCS04",
@@ -117483,7 +117484,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng cá Hạ Long - CN Cty TNHH MTV Thuỷ sản Hạ Long",
       "address": "Số 1 Lê Thánh Tông, Ngô Quyền, HP",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "CẢNG CÁ HẠ LONG"
     },
     {
       "code": "03CCS06",
@@ -117492,7 +117494,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Kho Vật Cách; 6 Cầu cảng - Cty CP Cảng Vật Cách",
       "address": "Trong khu vực Cảng Vật Cách",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "VẬT CÁCH"
     },
     {
       "code": "03CCS07",
@@ -117582,7 +117585,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty cổ phần HPH Logistics",
       "address": "KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "CV GSQL ngày 31-5-2018",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "BÃI HPH"
     },
     {
       "code": "03CCS18",
@@ -117591,7 +117595,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Hechun Logistic",
       "address": "Cảng Tân Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "cấp theo CV 1119/GQ5 ngày 6/7/2020",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "BÃI HECHUN"
     },
     {
       "code": "03CCW02",
@@ -119463,7 +119468,8 @@ const LOCATION_DATABASE = {
       "diadiem": "CFS Tasaco - Cty TNHH vận tải Duyên Hải",
       "address": "Phường Đông Hải, quận Hải An, TP.Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "TASA DUYÊN HẢI"
     },
     {
       "code": "03CEC02",
@@ -119508,7 +119514,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm kiểm tra - CN Cty hợp tác lao động với nước ngoài phía Nam (Inlaco logistic)",
       "address": "126 đường Chùa Vẽ, Hải An, HP",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "SAO Á"
     },
     {
       "code": "03CEC17",
@@ -119517,7 +119524,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Pan Hải An",
       "address": "Công nghiệp Nam Đình Vũ, KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "CV 28/GSQL-GQ5 ngày 06/01/2020",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "PAN HẢI AN"
     },
     {
       "code": "03CEC18",
@@ -119625,7 +119633,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Cảng Hải An",
       "address": "Cảng Hải An",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "HẢI AN"
     },
     {
       "code": "03CES02",
@@ -119679,7 +119688,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng 128 - Cty CP Tân cảng 128",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "TÂN CẢNG 128"
     },
     {
       "code": "03CES08",
@@ -119715,7 +119725,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm tập kết hàng - Cảng Nam Đình Vũ",
       "address": "",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "NAM ĐÌNH VŨ"
     },
     {
       "code": "03CES12",
@@ -119742,7 +119753,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng MPC Port - Công ty CP Cảng Mipec",
       "address": "Phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "CV 7676/HQHP-GSQL ngày 18/6/2020",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "MIPEC"
     },
     {
       "code": "03CES16",
@@ -119751,7 +119763,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Một thành viên Tâm Cảng Hải Phòng",
       "address": "Lô KB4-01+KB4-02, KCN Nam Đình Vũ 1, Phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
       "notes": "CV 1711/GQ5 ngày 17/11/2022",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "ICD TÂM CẢNG"
     },
     {
       "code": "03CES17",
@@ -119760,7 +119773,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty CP cảng VIMC Đình Vũ",
       "address": "KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, thành phố Hải Phòng",
       "notes": "CV 8776/HQHP-GSQL ngày 12/9/2023",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "CẢNG VIMC"
     },
     {
       "code": "03CES18",
@@ -119769,7 +119783,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH khai thác container Việt Nam - Vinabridge",
       "address": "Lô CN 3.2F, KCN Đình Vũ thuộc khu kinh tế Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, Tp Hải Phòng",
       "notes": "CV 1656/GSQL-GQ5 ngày 29/12/2023",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "VINABRIDGE"
     },
     {
       "code": "03CEW01",
@@ -119922,7 +119937,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Hà Hưng Hải",
       "address": "Khu B, khu dịch vụ cuối tuyến Đình Vũ, phường Nam Hải, quận Hải An, thành phố Hải Phòng",
       "notes": "Cập nhật địa chỉ theo QĐ 108 25/01/2022",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "HÀ HƯNG HẢI"
     },
     {
       "code": "03EEC14",
@@ -119931,7 +119947,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty cổ phần tiếp vận Đình Vũ",
       "address": "",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "ĐÌNH VŨ LOG"
     },
     {
       "code": "03EEC15",
@@ -119967,7 +119984,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm kiểm tra tập trung - Công ty TNHH Tiếp vận SITC - Đình Vũ",
       "address": "Lô đất CN3.3B, KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "QĐ 1747/QĐ-TCHQ ngày 13/6/2014",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "SITC DV"
     },
     {
       "code": "03EEC19",
@@ -120012,7 +120030,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty Cổ phần cảng Hải Phòng",
       "address": "bến cảng số 3, số 4 khu bBến cảng Lạch Huyện thuộc cảng biển Hải Phòng",
       "notes": "CV 97/GSQL-GQ5 ngày 31/3/2025",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "TIL"
     },
     {
       "code": "03EEC25",
@@ -120021,7 +120040,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty Cổ phần Greating Fortune Container Việt Nam",
       "address": "Lô đất KB4, Khu công nghiệp MP (Minh Phương) Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
       "notes": "CẤP MỚI 2082/GSQL-GQ5 ngày 10/12/2025",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "GFT 1"
     },
     {
       "code": "03EEC26",
@@ -120030,7 +120050,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty Cổ phần Grand Forward Việt Nam",
       "address": "Lô đất CN2.5A và lô KB4, Lô CN2.5B, Khu công nghiệp Minh Phương Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
       "notes": "CẤP MỚI 2082/GSQL-GQ5 ngày 10/12/2025",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "GFT 3"
     },
     {
       "code": "03EEC27",
@@ -120039,7 +120060,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH MEDLOG VIETNAM DEPOTS",
       "address": "Lô KB1.8 và Lô CN4.4, Khu công nghiệp Minh Phương Đình Vũ, thuộc Khu kinh tế Đình Vũ - Cát Hải, phường Đông Hải, thành phố Hải Phòng",
       "notes": "CẤP MỚI 2101/GSQL-NV5 ngày 12/12/2025",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "MEDLOG"
     },
     {
       "code": "03EEOZZ",
@@ -120066,7 +120088,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Đình Vũ - Cty CP đầu tư và phát triển cảng Đình Vũ",
       "address": "P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "CẢNG ĐÌNH VŨ"
     },
     {
       "code": "03EES02",
@@ -120075,7 +120098,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Tân Cảng-189 Hải Phòng - Cty CP Tân Cảng 189 Hải Phòng",
       "address": "P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "TÂN CẢNG 189"
     },
     {
       "code": "03EES03",
@@ -120111,7 +120135,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Kho cảng Lạch Huyện - Công ty TNHH Cảng Container quốc tế Hải Phòng",
       "address": "Thị trấn Cát Hải, huyện Cát Hải, TP. Hải Phòng",
       "notes": "CV 5843/HQHP-GSQL",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "TC-HICT"
     },
     {
       "code": "03EES07",
@@ -120129,7 +120154,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty CP Tân Cảng 128",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
       "notes": "CV 11906/HQHP-CNTT ngày 22/9/2020",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "TÂN CẢNG 128"
     },
     {
       "code": "03EES10",
@@ -120174,7 +120200,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Cảng Container Quốc tế Hateco Hải Phòng",
       "address": "Khu bến cảng Lạch Huyện, khu kinh tế Đình Vũ - Cát Hải, thị trấn Cát Hải, huyện Cát Hải, Tp. Hải Phòng",
       "notes": "CV 65/GSQL-GQ5 ngày 16/01/2025",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "HATECO"
     },
     {
       "code": "03EES15",
@@ -120183,7 +120210,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Dịch vụ hàng hải Hải Minh",
       "address": "Lô KB1.2, Khu công nghiệp Minh Phương Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
       "notes": "CV 1561/GSQL-GQ5 ngày 06/10/2025",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "HẢI MINH"
     },
     {
       "code": "03EEW01",
@@ -130362,7 +130390,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Trung tâm Logistic Xanh -Cty TNHH MTV Trung tâm Logistics Xanh",
       "address": "Lô CN3.2G khu Cn Đình Vũ, Đông Hải 2, Hải An, HP",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "GLC"
     },
     {
       "code": "03TGC06",
@@ -130398,7 +130427,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm tập kết kiểm tra hàng XNK - Công ty cổ phần Liên Việt Logistics",
       "address": "Lô CN2.4 và KB4.3, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "LIÊN VIỆT LOG"
     },
     {
       "code": "03TGC15",
@@ -130407,7 +130437,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty cổ phần đầu tư dịch vụ và phát triển Xanh",
       "address": "Lô CC1 và CC2, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, Hải Phòng",
       "notes": "Cấp theo CV GSQL ngày 22/8/2017",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "GIC"
     },
     {
       "code": "03TGC16",
@@ -130470,7 +130501,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Nam Hải - Cty CP cảng Nam Hải",
       "address": "Số 201 đường Ngô Quyền, Máy Chai, Ngô Quyền, Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "NAM HẢI (LÊ CHÂN)"
     },
     {
       "code": "03TGS02",
@@ -130479,7 +130511,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Đoạn Xá - Cty CP cảng Đoạn Xá",
       "address": "Số 15 đường Ngô Quyền, Vạn Mỹ, Ngô Quyền, Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "ĐOẠN XÁ"
     },
     {
       "code": "03TGS03",
@@ -130497,7 +130530,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Green port - Cty CP Container Việt Nam",
       "address": "Số 1 đường Ngô Quyền, Hải An, Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "GREENPORT"
     },
     {
       "code": "03TGS05",
@@ -130551,7 +130585,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty cổ phần Cảng xanh VIP",
       "address": "",
       "notes": "",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "VIP GREENPORT"
     },
     {
       "code": "03TGS11",
@@ -130560,7 +130595,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm tập kết hàng hoá XNK - Công ty cổ phần ICD Nam Hải",
       "address": "Lô CN3, khu công nghiệp Minh Phương Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
       "notes": "đổi thông tin CV 5419/HQKV3-CNTT ngày 20/8/2025",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "ICD NAM HẢI"
     },
     {
       "code": "03TGS12",
@@ -130587,7 +130623,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty CP cảng Nam Hải Đình Vũ",
       "address": "Đình Vũ, quận Hải An, TP. Hải Phòng",
       "notes": "CV 8776/HQHP-GSQL ngày 12/9/2023",
-      "category": "Địa Điểm Lưu Kho"
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "NAM HẢI ĐÌNH VŨ"
     },
     {
       "code": "03TGW01",
@@ -249875,7 +249912,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Kho bãi Tân cảng - Cty CP Cảng Hải Phòng - chi nhánh Cảng Tân Vũ",
       "address": "Khu vực Tân Cảng Đình Vũ, Phường Đông Hải 2, Q Hải An, HP",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "TÂN VŨ"
     },
     {
       "code": "03CCS04",
@@ -249893,7 +249931,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng cá Hạ Long - CN Cty TNHH MTV Thuỷ sản Hạ Long",
       "address": "Số 1 Lê Thánh Tông, Ngô Quyền, HP",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "CẢNG CÁ HẠ LONG"
     },
     {
       "code": "03CCS06",
@@ -249902,7 +249941,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Kho Vật Cách; 6 Cầu cảng - Cty CP Cảng Vật Cách",
       "address": "Trong khu vực Cảng Vật Cách",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "VẬT CÁCH"
     },
     {
       "code": "03CCS07",
@@ -249992,7 +250032,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty cổ phần HPH Logistics",
       "address": "KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "CV GSQL ngày 31-5-2018",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "BÃI HPH"
     },
     {
       "code": "03CCS18",
@@ -250001,7 +250042,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Hechun Logistic",
       "address": "Cảng Tân Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "cấp theo CV 1119/GQ5 ngày 6/7/2020",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "BÃI HECHUN"
     },
     {
       "code": "03CCW02",
@@ -251873,7 +251915,8 @@ const LOCATION_DATABASE = {
       "diadiem": "CFS Tasaco - Cty TNHH vận tải Duyên Hải",
       "address": "Phường Đông Hải, quận Hải An, TP.Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "TASA DUYÊN HẢI"
     },
     {
       "code": "03CEC02",
@@ -251918,7 +251961,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm kiểm tra - CN Cty hợp tác lao động với nước ngoài phía Nam (Inlaco logistic)",
       "address": "126 đường Chùa Vẽ, Hải An, HP",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "SAO Á"
     },
     {
       "code": "03CEC17",
@@ -251927,7 +251971,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Pan Hải An",
       "address": "Công nghiệp Nam Đình Vũ, KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "CV 28/GSQL-GQ5 ngày 06/01/2020",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "PAN HẢI AN"
     },
     {
       "code": "03CEC18",
@@ -252035,7 +252080,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Cảng Hải An",
       "address": "Cảng Hải An",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "HẢI AN"
     },
     {
       "code": "03CES02",
@@ -252089,7 +252135,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng 128 - Cty CP Tân cảng 128",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "TÂN CẢNG 128"
     },
     {
       "code": "03CES08",
@@ -252125,7 +252172,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm tập kết hàng - Cảng Nam Đình Vũ",
       "address": "",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "NAM ĐÌNH VŨ"
     },
     {
       "code": "03CES12",
@@ -252152,7 +252200,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng MPC Port - Công ty CP Cảng Mipec",
       "address": "Phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "CV 7676/HQHP-GSQL ngày 18/6/2020",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "MIPEC"
     },
     {
       "code": "03CES16",
@@ -252161,7 +252210,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Một thành viên Tâm Cảng Hải Phòng",
       "address": "Lô KB4-01+KB4-02, KCN Nam Đình Vũ 1, Phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
       "notes": "CV 1711/GQ5 ngày 17/11/2022",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "ICD TÂM CẢNG"
     },
     {
       "code": "03CES17",
@@ -252170,7 +252220,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty CP cảng VIMC Đình Vũ",
       "address": "KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, thành phố Hải Phòng",
       "notes": "CV 8776/HQHP-GSQL ngày 12/9/2023",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "CẢNG VIMC"
     },
     {
       "code": "03CES18",
@@ -252179,7 +252230,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH khai thác container Việt Nam - Vinabridge",
       "address": "Lô CN 3.2F, KCN Đình Vũ thuộc khu kinh tế Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, Tp Hải Phòng",
       "notes": "CV 1656/GSQL-GQ5 ngày 29/12/2023",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "VINABRIDGE"
     },
     {
       "code": "03CEW01",
@@ -252332,7 +252384,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Hà Hưng Hải",
       "address": "Khu B, khu dịch vụ cuối tuyến Đình Vũ, phường Nam Hải, quận Hải An, thành phố Hải Phòng",
       "notes": "Cập nhật địa chỉ theo QĐ 108 25/01/2022",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "HÀ HƯNG HẢI"
     },
     {
       "code": "03EEC14",
@@ -252341,7 +252394,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty cổ phần tiếp vận Đình Vũ",
       "address": "",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "ĐÌNH VŨ LOG"
     },
     {
       "code": "03EEC15",
@@ -252377,7 +252431,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm kiểm tra tập trung - Công ty TNHH Tiếp vận SITC - Đình Vũ",
       "address": "Lô đất CN3.3B, KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "QĐ 1747/QĐ-TCHQ ngày 13/6/2014",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "SITC DV"
     },
     {
       "code": "03EEC19",
@@ -252422,7 +252477,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty Cổ phần cảng Hải Phòng",
       "address": "bến cảng số 3, số 4 khu bBến cảng Lạch Huyện thuộc cảng biển Hải Phòng",
       "notes": "CV 97/GSQL-GQ5 ngày 31/3/2025",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "TIL"
     },
     {
       "code": "03EEC25",
@@ -252431,7 +252487,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty Cổ phần Greating Fortune Container Việt Nam",
       "address": "Lô đất KB4, Khu công nghiệp MP (Minh Phương) Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
       "notes": "CẤP MỚI 2082/GSQL-GQ5 ngày 10/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "GFT 1"
     },
     {
       "code": "03EEC26",
@@ -252440,7 +252497,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty Cổ phần Grand Forward Việt Nam",
       "address": "Lô đất CN2.5A và lô KB4, Lô CN2.5B, Khu công nghiệp Minh Phương Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
       "notes": "CẤP MỚI 2082/GSQL-GQ5 ngày 10/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "GFT 3"
     },
     {
       "code": "03EEC27",
@@ -252449,7 +252507,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH MEDLOG VIETNAM DEPOTS",
       "address": "Lô KB1.8 và Lô CN4.4, Khu công nghiệp Minh Phương Đình Vũ, thuộc Khu kinh tế Đình Vũ - Cát Hải, phường Đông Hải, thành phố Hải Phòng",
       "notes": "CẤP MỚI 2101/GSQL-NV5 ngày 12/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "MEDLOG"
     },
     {
       "code": "03EEOZZ",
@@ -252476,7 +252535,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Đình Vũ - Cty CP đầu tư và phát triển cảng Đình Vũ",
       "address": "P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "CẢNG ĐÌNH VŨ"
     },
     {
       "code": "03EES02",
@@ -252485,7 +252545,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Tân Cảng-189 Hải Phòng - Cty CP Tân Cảng 189 Hải Phòng",
       "address": "P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "TÂN CẢNG 189"
     },
     {
       "code": "03EES03",
@@ -252521,7 +252582,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Kho cảng Lạch Huyện - Công ty TNHH Cảng Container quốc tế Hải Phòng",
       "address": "Thị trấn Cát Hải, huyện Cát Hải, TP. Hải Phòng",
       "notes": "CV 5843/HQHP-GSQL",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "TC-HICT"
     },
     {
       "code": "03EES07",
@@ -252539,7 +252601,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty CP Tân Cảng 128",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
       "notes": "CV 11906/HQHP-CNTT ngày 22/9/2020",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "TÂN CẢNG 128"
     },
     {
       "code": "03EES10",
@@ -252584,7 +252647,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Cảng Container Quốc tế Hateco Hải Phòng",
       "address": "Khu bến cảng Lạch Huyện, khu kinh tế Đình Vũ - Cát Hải, thị trấn Cát Hải, huyện Cát Hải, Tp. Hải Phòng",
       "notes": "CV 65/GSQL-GQ5 ngày 16/01/2025",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "HATECO"
     },
     {
       "code": "03EES15",
@@ -252593,7 +252657,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty TNHH Dịch vụ hàng hải Hải Minh",
       "address": "Lô KB1.2, Khu công nghiệp Minh Phương Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
       "notes": "CV 1561/GSQL-GQ5 ngày 06/10/2025",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "HẢI MINH"
     },
     {
       "code": "03EEW01",
@@ -262772,7 +262837,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Trung tâm Logistic Xanh -Cty TNHH MTV Trung tâm Logistics Xanh",
       "address": "Lô CN3.2G khu Cn Đình Vũ, Đông Hải 2, Hải An, HP",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "GLC"
     },
     {
       "code": "03TGC06",
@@ -262808,7 +262874,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm tập kết kiểm tra hàng XNK - Công ty cổ phần Liên Việt Logistics",
       "address": "Lô CN2.4 và KB4.3, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "LIÊN VIỆT LOG"
     },
     {
       "code": "03TGC15",
@@ -262817,7 +262884,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty cổ phần đầu tư dịch vụ và phát triển Xanh",
       "address": "Lô CC1 và CC2, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, Hải Phòng",
       "notes": "Cấp theo CV GSQL ngày 22/8/2017",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "GIC"
     },
     {
       "code": "03TGC16",
@@ -262880,7 +262948,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Nam Hải - Cty CP cảng Nam Hải",
       "address": "Số 201 đường Ngô Quyền, Máy Chai, Ngô Quyền, Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "NAM HẢI (LÊ CHÂN)"
     },
     {
       "code": "03TGS02",
@@ -262889,7 +262958,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Đoạn Xá - Cty CP cảng Đoạn Xá",
       "address": "Số 15 đường Ngô Quyền, Vạn Mỹ, Ngô Quyền, Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "ĐOẠN XÁ"
     },
     {
       "code": "03TGS03",
@@ -262907,7 +262977,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Cảng Green port - Cty CP Container Việt Nam",
       "address": "Số 1 đường Ngô Quyền, Hải An, Hải Phòng",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "GREENPORT"
     },
     {
       "code": "03TGS05",
@@ -262961,7 +263032,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty cổ phần Cảng xanh VIP",
       "address": "",
       "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "VIP GREENPORT"
     },
     {
       "code": "03TGS11",
@@ -262970,7 +263042,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Địa điểm tập kết hàng hoá XNK - Công ty cổ phần ICD Nam Hải",
       "address": "Lô CN3, khu công nghiệp Minh Phương Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
       "notes": "đổi thông tin CV 5419/HQKV3-CNTT ngày 20/8/2025",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "ICD NAM HẢI"
     },
     {
       "code": "03TGS12",
@@ -262997,7 +263070,8 @@ const LOCATION_DATABASE = {
       "diadiem": "Công ty CP cảng Nam Hải Đình Vũ",
       "address": "Đình Vũ, quận Hải An, TP. Hải Phòng",
       "notes": "CV 8776/HQHP-GSQL ngày 12/9/2023",
-      "category": "Địa Điểm Tập Kết Hàng"
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "NAM HẢI ĐÌNH VŨ"
     },
     {
       "code": "03TGW01",
