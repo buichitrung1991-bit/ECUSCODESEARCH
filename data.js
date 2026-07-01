@@ -92412,7 +92412,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01BTC04",
+      "code": "13BTC04",
       "name": "CT THIEN AN VIET NAM",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH ngành gỗ Thiên An Việt Nam",
@@ -92439,7 +92439,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01BTC07",
+      "code": "13BTC07",
       "name": "CTY CP DA BINH MINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP Đá Bình Minh",
@@ -92466,7 +92466,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01BTC10",
+      "code": "13BTC10",
       "name": "CTY DA TRANG BAO LAI",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH MTV Đá trắng Bảo Lai",
@@ -92484,7 +92484,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01BTC12",
+      "code": "13BTC12",
       "name": "CT CP XNK VANPHUC YB",
       "cuc": "Hà Nội",
       "diadiem": "Công ty cổ phần XNK Vạn Phúc Yên Bái",
@@ -92520,7 +92520,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01BTC16",
+      "code": "13BTC16",
       "name": "CTY DA CAU VONG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP thương mại Đá Cầu Vồng",
@@ -92538,7 +92538,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01BTC18",
+      "code": "13BTC18",
       "name": "CTY CP AN TIEN INDS",
       "cuc": "Hà Nội",
       "diadiem": "Công ty cổ phần An Tiến Industries",
@@ -96588,7 +96588,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01M1Z01",
+      "code": "01M1CF4",
       "name": "CT B.BRAUN VIET NAM",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH B.Braun Việt Nam",
@@ -99396,7 +99396,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01NVZ31",
+      "code": "02PJX09",
       "name": "CTY DAIWA PLASTICS",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Daiwa Plastics Th¨ng Long",
@@ -101169,7 +101169,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC01",
+      "code": "01M1CE2",
       "name": "CTY VINAFCO",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra tập trung Cty Vinafco",
@@ -101178,7 +101178,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC02",
+      "code": "01M1CE3",
       "name": "CTY MSA HAPRO",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Msa Hapro",
@@ -101196,7 +101196,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC04",
+      "code": "01M1CE4",
       "name": "PHICH NUOC RANG DONG",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Bóng đèn phích nước Rạng Đông",
@@ -101241,7 +101241,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC09",
+      "code": "01M1CE5",
       "name": "CTY DIANA",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Diana",
@@ -101250,7 +101250,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC10",
+      "code": "01M1CE6",
       "name": "YAMAHA MOTOR VN",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Yamaha Motor VN",
@@ -101268,7 +101268,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC12",
+      "code": "01M1CE7",
       "name": "CTY SUMI-HANEL",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Sumi Hanel",
@@ -101277,7 +101277,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC13",
+      "code": "01M1CE8",
       "name": "CTY HINO MOTORS VN",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Hino Motors Việt Nam",
@@ -101286,7 +101286,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC14",
+      "code": "01M1CE9",
       "name": "DET KIM DONG XUAN",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Dệt kim Đông Xuân",
@@ -101295,7 +101295,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC15",
+      "code": "01M1CF1",
       "name": "CTY GIAY NGOC HA",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Giầy Ngọc Hà",
@@ -101304,7 +101304,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC16",
+      "code": "01M1CF2",
       "name": "CTY GIAY THUONG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Giầy Thượng Đình",
@@ -101313,7 +101313,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC17",
+      "code": "01M1CF3",
       "name": "THUOC LA THANG LONG",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Thuốc lá Thăng Long",
@@ -101322,7 +101322,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC18",
+      "code": "01M1CE4",
       "name": "PHICH NUOC RANG DONG",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra - Công ty CP Bóng đèn Phích nước Rạng Đông",
@@ -101331,7 +101331,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC19",
+      "code": "01M1CF4",
       "name": "CT B.BRAUN VIET NAM",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH B.Braun Việt Nam",
@@ -101358,7 +101358,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC23",
+      "code": "01M1CF5",
       "name": "DEAJIN SANUP VIETNAM",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH MTV Deajin Sanup Việt Nam",
@@ -101385,7 +101385,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC26",
+      "code": "01M1CF6",
       "name": "CTY SX VINH QUANG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Sản xuất Vinh Quang",
@@ -101412,7 +101412,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC29",
+      "code": "01M1CF6",
       "name": "CTY SX VINH QUANG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Sản xuất Vinh Quang",
@@ -101448,7 +101448,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC33",
+      "code": "01M1CF7",
       "name": "CTY THEP MITSUI TL",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Kết cấu Thép Mitsui Thăng Long",
@@ -101475,7 +101475,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLC36",
+      "code": "01M1ZE4",
       "name": "CTY GIAY THANG LONG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty cổ phần Giầy Thăng Long",
@@ -101502,7 +101502,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLCPL",
+      "code": "01M1CF9",
       "name": "HQ QL HANG DTGC",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Đầu tư - Gia công quản lý",
@@ -101511,7 +101511,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLOZZ",
+      "code": "01M1O01",
       "name": "DIEM LUU HH XK 01PL",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm tập kết hàng XK Đầu tư - Gia công",
@@ -101520,7 +101520,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ01",
+      "code": "01M1ZC9",
       "name": "CTY SHINHAN VINA",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Shinhan Vina",
@@ -101529,7 +101529,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ02",
+      "code": "01M1ZD1",
       "name": "CTY MAY CHIEN THANG",
       "cuc": "Hà Nội",
       "diadiem": "Cty cổ phần May Chiến thắng",
@@ -101538,7 +101538,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ03",
+      "code": "01M1ZD2",
       "name": "CTY CP ARKSUN VN",
       "cuc": "Hà Nội",
       "diadiem": "Cty Cổ phần Arksun Việt Nam",
@@ -101556,7 +101556,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ05",
+      "code": "01M1ZD3",
       "name": "CTY VAN LAACH ASIA",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Van Laach Asia",
@@ -101565,7 +101565,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ06",
+      "code": "01M1ZD4",
       "name": "CTY GOLDSUN VIET NAM",
       "cuc": "Hà Nội",
       "diadiem": "Cty CP Goldsun Việt Nam",
@@ -101601,7 +101601,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ10",
+      "code": "01M1ZD5",
       "name": "CTY TNHH MINH TRI",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Minh Trí",
@@ -101646,7 +101646,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ15",
+      "code": "01M1ZD6",
       "name": "CTY NETWORK CABLE VN",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Network Cable Việt Nam",
@@ -101673,7 +101673,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ18",
+      "code": "01M1ZD7",
       "name": "DNTN CAPHE MINH TIEN",
       "cuc": "Hà Nội",
       "diadiem": "Doanh nghiệp tư nhân Cà phê Minh Tiến",
@@ -101727,7 +101727,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ24",
+      "code": "01M1ZD8",
       "name": "CTY TNHH TISO FOOD",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH TISO FOOD",
@@ -101754,7 +101754,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ27",
+      "code": "01M1ZD9",
       "name": "CTY TNHH CHUNG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Chung Đỉnh",
@@ -101763,7 +101763,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ28",
+      "code": "01M1ZD9",
       "name": "CTY TNHH CHUNG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Chung Đỉnh",
@@ -101772,7 +101772,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ29",
+      "code": "01M1ZD9",
       "name": "CTY TNHH CHUNG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Chung Đỉnh",
@@ -101781,7 +101781,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ30",
+      "code": "01M1ZD9",
       "name": "CTY TNHH CHUNG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Chung Đỉnh",
@@ -101808,7 +101808,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ33",
+      "code": "01M1ZE1",
       "name": "CTY THU CONG MY NGHE",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP XNK Thủ công mỹ nghệ",
@@ -101835,7 +101835,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ36",
+      "code": "01M1ZE2",
       "name": "CT CPTM KHANGVINH PP",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP thương mại Khang Vĩnh Phong Phú",
@@ -101889,7 +101889,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ42",
+      "code": "01M1ZE3",
       "name": "CTY TNHH C-C VINA",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH C&C VINA",
@@ -101907,7 +101907,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ44",
+      "code": "01M1ZE4",
       "name": "CTY GIAY THANG LONG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP Giầy Thăng Long",
@@ -101952,7 +101952,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ49",
+      "code": "01M1ZE5",
       "name": "CTY CANYON CHAU A",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Canyon Châu Á",
@@ -101970,7 +101970,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ51",
+      "code": "01M1ZE6",
       "name": "CTY MTV CO KHI Z179",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH MTV cơ khí Z179",
@@ -101979,7 +101979,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ52",
+      "code": "01M1ZE7",
       "name": "CT MYNGHE THANG LONG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP XNK Mỹ nghệ Thăng Long",
@@ -101988,7 +101988,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ53",
+      "code": "01M1ZE8",
       "name": "CTY PLNC VAN DIEN",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP Phân lân nung chảy Văn Điển",
@@ -101997,7 +101997,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ54",
+      "code": "01M1ZE9",
       "name": "CTY TOYOTA TSUSHO VN",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Toyota Tsusho Việt Nam",
@@ -102015,7 +102015,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ56",
+      "code": "01M1ZF1",
       "name": "CTCP BANH KEO HAI HA",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP Bánh kẹo Hải Hà",
@@ -102096,7 +102096,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ65",
+      "code": "01M1ZF2",
       "name": "CTY BAOBI-TM ANH DUC",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH bao bì và Thương mại Anh Đức",
@@ -102123,7 +102123,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ68",
+      "code": "01M1ZF3",
       "name": "CTY XNK TMTH AN BINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH XNK Thương mại tổng hợp An Bình",
@@ -102150,7 +102150,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ71",
+      "code": "01M1ZF4",
       "name": "CT YAMAGATA SOLUTION",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Yamagata Solutions Việt Nam",
@@ -102258,7 +102258,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ84",
+      "code": "01M1ZF5",
       "name": "CTCP PIN HA NOI",
       "cuc": "Hà Nội",
       "diadiem": "Công ty Cổ phần Pin Hà Nội",
@@ -102303,7 +102303,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ89",
+      "code": "01M1ZF6",
       "name": "CTCP XNK TOAN TAM",
       "cuc": "Hà Nội",
       "diadiem": "Công ty Cổ phần XNK Toàn Tâm",
@@ -102312,7 +102312,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "01PLZ90",
+      "code": "01M1ZF7",
       "name": "CTCP IN HA NOI",
       "cuc": "Hà Nội",
       "diadiem": "Công ty Cổ phần in Hà Nội",
@@ -105885,7 +105885,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS02",
+      "code": "02H1S25",
       "name": "LD PT TIEP VAN SO 1",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -105993,7 +105993,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS14",
+      "code": "02H1S17",
       "name": "CTY GAS PETROLIMEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -106002,7 +106002,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS15",
+      "code": "02H1S18",
       "name": "HOA DAU PETROLIMEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -106011,7 +106011,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS16",
+      "code": "02H1S27",
       "name": "CASTROL BP PETRO LTD",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -106020,7 +106020,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS17",
+      "code": "02H1S22",
       "name": "TM SP HD LAMTAICHANH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -106029,7 +106029,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS18",
+      "code": "02H1S21",
       "name": "NHUA DUONG PERTRO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -106038,7 +106038,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS19",
+      "code": "02H1S20",
       "name": "MTV DAU KHI TP.HCM 1",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -106047,7 +106047,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS20",
+      "code": "02H1S23",
       "name": "XANG DAU NHA BE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -106056,7 +106056,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CHS21",
+      "code": "02H1S19",
       "name": "KHO VK102/CUC HC/QK7",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -106254,7 +106254,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02CIY05",
+      "code": "43NGZA8",
       "name": "CTY TNHH THIEN PHU",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "CTy TNHH Thiên phú",
@@ -108243,7 +108243,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F1Z02",
+      "code": "02F1X30",
       "name": "CTY MAY MAC KIM HONG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Công ty TNHH may mặc Kim Hồng",
@@ -108522,7 +108522,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2OZZ",
+      "code": "02F1OZY",
       "name": "DIEM LUU HH XK 02F2",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm tập kết hàng XK Linh Trung 2",
@@ -108531,7 +108531,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X01",
+      "code": "02F1X22",
       "name": "GREYSTONE DATA SYS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty Greystone Data sysytems Việt Nam",
@@ -108540,7 +108540,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X02",
+      "code": "02F1X23",
       "name": "CTY BUILD UP VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH BUILD UP VIỆT NAM",
@@ -108549,7 +108549,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X03",
+      "code": "02F1X24",
       "name": "CTY CN DA XAY DUNG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CN Đá Xây Dựng Việt Nam",
@@ -108558,7 +108558,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X04",
+      "code": "02F1X25",
       "name": "CTY DI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH D.I",
@@ -108567,7 +108567,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X05",
+      "code": "02F1X26",
       "name": "CTY DAI PHAT",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đài Phát",
@@ -108576,7 +108576,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X06",
+      "code": "02F1X27",
       "name": "CTY DID ELECTRONICS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DID Electronics Việt Nam",
@@ -108585,7 +108585,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X07",
+      "code": "02F1X28",
       "name": "CTY FREETREND A",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Freetrend A",
@@ -108612,7 +108612,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X10",
+      "code": "02F1X29",
       "name": "CTY IWASAKI ELECTRIC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH IWASAKI ELECTRIC Việt Nam",
@@ -108621,7 +108621,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X11",
+      "code": "02F1X30",
       "name": "CTY MAY MAC KIM HONG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH may mặc Kim Hồng",
@@ -108630,7 +108630,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X12",
+      "code": "02F1X31",
       "name": "CTY MEINAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MEINAN (VIỆT NAM)",
@@ -108657,7 +108657,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X15",
+      "code": "02F1X32",
       "name": "SADEV DECOLLETAGE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Sadev Decolletage Việt Nam (LT2)",
@@ -108666,7 +108666,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X16",
+      "code": "02F1X33",
       "name": "CTY SAP VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SAP Việt Nam",
@@ -108675,7 +108675,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X17",
+      "code": "02F1X34",
       "name": "CTY SPRINTA VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Sprinta Việt Nam",
@@ -108693,7 +108693,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X19",
+      "code": "02F1X35",
       "name": "THEODORE ALEXANDER",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Theodore Alexander",
@@ -108711,7 +108711,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X21",
+      "code": "02F1X36",
       "name": "CTY VDH SAFES SAIGON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH VDH SAFES SAI GON",
@@ -108720,7 +108720,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X22",
+      "code": "02F1X37",
       "name": "CTY VINA WOOD",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Vina Wood",
@@ -108729,7 +108729,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X23",
+      "code": "02F1X38",
       "name": "CTY YESUM VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yesum Vina",
@@ -108738,7 +108738,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2X24",
+      "code": "02F1X39",
       "name": "CTY YOUYOUWING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Youyouwing",
@@ -108747,7 +108747,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2XF2",
+      "code": "02F1XF2",
       "name": "KCX LINH TRUNG II",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm tập kết hàng do HQ KCX Linh Trung II quản lý",
@@ -108765,7 +108765,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2Z02",
+      "code": "02F1Z33",
       "name": "CTY KIM LOAI SAI GON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Công ty TNHH gia công kim loại Sài Gòn",
@@ -108846,7 +108846,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2Z11",
+      "code": "02F1X34",
       "name": "CTY SPRINTA VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Sprinta VN",
@@ -108882,7 +108882,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02F2Z15",
+      "code": "02F1X39",
       "name": "CTY YOUYOUWING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Youyouwing",
@@ -109431,7 +109431,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2OZZ",
+      "code": "02H1OZY",
       "name": "DIEM LUU HH XK 02H2",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm tập kết hàng XK xăng dầu",
@@ -109440,7 +109440,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S01",
+      "code": "02H1S27",
       "name": "CASTROL BP PETRO LTD",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Nhà máy Nhà Bè - Castrol BP Petro Ltd",
@@ -109449,7 +109449,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S02",
+      "code": "02H1S17",
       "name": "CTY GAS PETROLIMEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Tổng kho xăng dầu Nhà Bè - Tổng Cty Gas Petrolimex CTCP",
@@ -109458,7 +109458,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S03",
+      "code": "02H1S18",
       "name": "HOA DAU PETROLIMEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Nhà máy dầu nhờn Nhà Bè – Tổng Cty hóa dầu Petrolimex",
@@ -109467,7 +109467,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S04",
+      "code": "02H1S19",
       "name": "KHO VK102/CUC HC/QK7",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho VK 102/Cục Hậu cần/- QK7",
@@ -109476,7 +109476,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S05",
+      "code": "02H1S20",
       "name": "MTV DAU KHI TP.HCM 1",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Nhà máy lọc dầu Cát Lái – Cty TNHH MTV Dầu khí TP.HCM (Saigon Petro)",
@@ -109485,7 +109485,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S06",
+      "code": "02H1S21",
       "name": "NHUA DUONG PERTRO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho Nhà Bè - Cty TNHH Nhựa đường Petrolimex",
@@ -109494,7 +109494,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S07",
+      "code": "02H1S22",
       "name": "TM SP HD LAMTAICHANH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho Lataca - Cty TNHH TM SP hóa dầu Lâm Tài Chánh",
@@ -109512,7 +109512,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S09",
+      "code": "02H1S23",
       "name": "XANG DAU NHA BE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Tổng kho xăng dầu Nhà Bè",
@@ -109521,7 +109521,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H2S10",
+      "code": "02H1S24",
       "name": "THANHLE - KHO VK 102",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Tổng kho xăng dầu VK 102 Nhà Bè - Tổng Công ty Thương mại XNK Thanh Lễ TNHH MTV",
@@ -109548,7 +109548,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H3S01",
+      "code": "02H1S25",
       "name": "LD PT TIEP VAN SO 1",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cảng Container Quốc tế Việt Nam-VICT, Cty LD Phát triển tiếp vận số 1",
@@ -109557,7 +109557,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02H3S02",
+      "code": "02H1S26",
       "name": "KHO CFS VICT",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho CFS Cty Liên Doanh Phát Triển Tiếp Vận số I",
@@ -115830,7 +115830,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW02",
+      "code": "02PJW02",
       "name": "CTY KT PT KV TAN TAO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115839,7 +115839,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW03",
+      "code": "02PJW03",
       "name": "CTY ALWAYS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115866,7 +115866,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW06",
+      "code": "02PJW06",
       "name": "CTY CHUBU RIKA VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115875,7 +115875,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW07",
+      "code": "02PJW07",
       "name": "CTY QT DAIWA LANCE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115902,7 +115902,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW10",
+      "code": "02PJW10",
       "name": "CTY DET G.R.VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115911,7 +115911,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW11",
+      "code": "02PJW11",
       "name": "CTY GUNZE VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115929,7 +115929,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW13",
+      "code": "02PJW13",
       "name": "CTY HATCHANDO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115938,7 +115938,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW14",
+      "code": "02PJW14",
       "name": "CTY HOP VU",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115947,7 +115947,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW15",
+      "code": "02PJZB5",
       "name": "CTY HSIEHS BIOTECH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115956,7 +115956,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW16",
+      "code": "02PJW16",
       "name": "CT VP PHAM TOMBOW VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115965,7 +115965,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW17",
+      "code": "02PJW17",
       "name": "CTY KAKUSHO METAL VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115983,7 +115983,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW19",
+      "code": "02PJW19",
       "name": "CTY MATAI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -115992,7 +115992,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW20",
+      "code": "02PJW20",
       "name": "CTY MEKELONG VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116001,7 +116001,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW21",
+      "code": "02PJW21",
       "name": "CTY MTEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116010,7 +116010,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW22",
+      "code": "02PJW22",
       "name": "CTY NEWLONDON VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116019,7 +116019,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW23",
+      "code": "02PJW23",
       "name": "CTY NISSEY VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116028,7 +116028,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW24",
+      "code": "02PJW24",
       "name": "CTY OKAYA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116046,7 +116046,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW26",
+      "code": "02PJW26",
       "name": "THIET KE RENESAS VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116055,7 +116055,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW27",
+      "code": "02PJW27",
       "name": "CTY S&HV",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116064,7 +116064,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW28",
+      "code": "02PJW28",
       "name": "CTY NHUA SON VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116073,7 +116073,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW29",
+      "code": "02PJW29",
       "name": "CTY STAR ELEC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116082,7 +116082,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW30",
+      "code": "02PJW30",
       "name": "CTY STRONGMAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116091,7 +116091,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW31",
+      "code": "02PJW31",
       "name": "CTY QT SWENEO VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116100,7 +116100,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW32",
+      "code": "02PJW32",
       "name": "CTY T.T.T.I HCM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116118,7 +116118,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW34",
+      "code": "02PJW34",
       "name": "CTY TAI VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116127,7 +116127,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW35",
+      "code": "02PJW35",
       "name": "CTY TANAKA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116145,7 +116145,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW37",
+      "code": "02PJW37",
       "name": "CTY TF",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116154,7 +116154,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW38",
+      "code": "02PJW38",
       "name": "TY GANG TAY TOAN MY",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116163,7 +116163,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW39",
+      "code": "02PJW39",
       "name": "CTY TOYO PRECISION",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116172,7 +116172,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW40",
+      "code": "02PJW40",
       "name": "CTY UNIKA VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116190,7 +116190,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW42",
+      "code": "02PJW42",
       "name": "CTY VIET HUNG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116199,7 +116199,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW43",
+      "code": "02PJW43",
       "name": "CTY VIET LONG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116208,7 +116208,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW44",
+      "code": "02PJW44",
       "name": "CTY VINH THANH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116226,7 +116226,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW46",
+      "code": "02PJW46",
       "name": "CTY MAY WONDERFUL SG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116244,7 +116244,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW48",
+      "code": "02PJW48",
       "name": "CTY MASUOKA VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116253,7 +116253,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW49",
+      "code": "02PJW49",
       "name": "CTY SEIWA ELECTRIC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116262,7 +116262,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW50",
+      "code": "02PJW50",
       "name": "CTY EIDAI KAKO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -116271,7 +116271,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEW51",
+      "code": "02PJW51",
       "name": "KNQ CTY TAN THUAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho ngoại quan - Công ty TNHH Tân Thuận",
@@ -116280,7 +116280,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX01",
+      "code": "02PJX01",
       "name": "CTY GIVEN IMAGING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH GIVEN IMAGING",
@@ -116298,7 +116298,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX03",
+      "code": "02PJX03",
       "name": "CTY TP ASUZAC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH THỰC PHẨM ASUZAC",
@@ -116307,7 +116307,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX04",
+      "code": "02PJX04",
       "name": "CTY BAO BI NHAT BAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH BAO BÌ NHẬT BẢN",
@@ -116316,7 +116316,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX05",
+      "code": "02PJX05",
       "name": "CTY H TOP",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CCH TOP (VN)",
@@ -116325,7 +116325,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX06",
+      "code": "02PJX06",
       "name": "CTY CP CX TECHNOLOGY",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty CP CX TECHNOLOGY (VN)",
@@ -116334,7 +116334,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX07",
+      "code": "02PJX07",
       "name": "CTY QT CHAN VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH QUỐC TẾ CHẤN VIỆT",
@@ -116343,7 +116343,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX08",
+      "code": "02PJX08",
       "name": "D&Y TECHNOLOGY VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH D&Y TECHNOLOGY VIỆT NAM",
@@ -116352,7 +116352,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX09",
+      "code": "02PJX09",
       "name": "CTY DAIWA PLASTICS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DAIWA PLASTICS",
@@ -116361,7 +116361,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX10",
+      "code": "02PJX10",
       "name": "CTY DAI TAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ĐẠI TÂN",
@@ -116370,7 +116370,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX11",
+      "code": "02PJX11",
       "name": "CTY DAT VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ĐẠT VIỆT",
@@ -116379,7 +116379,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX12",
+      "code": "02PJX12",
       "name": "CTY DET DONG MINH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DỆT ĐÔNG MINH (VIỆT NAM)",
@@ -116388,7 +116388,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX13",
+      "code": "02PJX13",
       "name": "CTY CN DUC BON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CÔNG NGHIỆP ĐỨC BỔN",
@@ -116397,7 +116397,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX14",
+      "code": "02PJX14",
       "name": "FURUKAWA AUTOMOTIVE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH FURUKAWA AUTOMOTIVE PARTS (VIỆT NAM)",
@@ -116406,7 +116406,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX15",
+      "code": "02PJX15",
       "name": "CTY FUTABA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH FUTABA",
@@ -116424,7 +116424,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX17",
+      "code": "02PJX17",
       "name": "CTY BAO BI GIA PHU",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH BAO BÌ GIA PHÚ",
@@ -116433,7 +116433,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX18",
+      "code": "02PJZA5",
       "name": "CTY QT HOANG VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH QUỐC TẾ HOẰNG VIỆT",
@@ -116442,7 +116442,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX19",
+      "code": "02PJX19",
       "name": "CTY HONG IK VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH HONG IK VINA",
@@ -116451,7 +116451,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX20",
+      "code": "02PJX20",
       "name": "CTY I.G.M",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH I.G.M",
@@ -116460,7 +116460,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX21",
+      "code": "02PJX21",
       "name": "CTY INAHVINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH INAHVINA",
@@ -116469,7 +116469,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX22",
+      "code": "02PJX22",
       "name": "CTY INOX SAIGON BENZ",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH INOX SAIGON BENZ",
@@ -116478,7 +116478,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX23",
+      "code": "02PJX23",
       "name": "CTY JUKI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH JUKI (VIỆT NAM)",
@@ -116487,7 +116487,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX24",
+      "code": "02PJX24",
       "name": "DAY KHOA KEEN CHING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DÂY KHÓA KÉO KEEN CHING",
@@ -116496,7 +116496,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX25",
+      "code": "02PJX25",
       "name": "CTY TRANG SUC KP",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH TRANG SỨC KP",
@@ -116505,7 +116505,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX26",
+      "code": "02PJX26",
       "name": "CTY INNOVA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH INNOVA",
@@ -116514,7 +116514,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX27",
+      "code": "02PJX27",
       "name": "CTY KTC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KTC (VIỆT NAM)",
@@ -116523,7 +116523,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX28",
+      "code": "02PJX28",
       "name": "CTY KYOSHIN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KYOSHIN",
@@ -116532,7 +116532,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX29",
+      "code": "02PJX29",
       "name": "CTY KHAI THUAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KHẢI THUẬN",
@@ -116550,7 +116550,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX31",
+      "code": "02PJX31",
       "name": "CTY LECIEN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH LECIEN (VIỆT NAM)",
@@ -116559,7 +116559,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX32",
+      "code": "02PJX32",
       "name": "CTY M.E.K",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH M.E.K",
@@ -116586,7 +116586,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX35",
+      "code": "02PJX35",
       "name": "CTY MK SEIKO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MK SEIKO (VIỆT NAM)",
@@ -116595,7 +116595,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX36",
+      "code": "02PJX36",
       "name": "CTY NAGATA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH NAGATA (VIỆT NAM)",
@@ -116604,7 +116604,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX37",
+      "code": "02PJX37",
       "name": "CTY NIDEC COPAL",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH NIDEC COPAL (VIỆT NAM)",
@@ -116622,7 +116622,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX39",
+      "code": "02PJX39",
       "name": "CTY NIKKISO VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH NIKKISO VIỆT NAM",
@@ -116631,7 +116631,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX40",
+      "code": "02PJX40",
       "name": "KIM MAY ORGAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KIM MAY ORGAN (VIỆT NAM)",
@@ -116640,7 +116640,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX41",
+      "code": "02PJX41",
       "name": "CTY HUNG WAY",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH HUNG WAY",
@@ -116649,7 +116649,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX42",
+      "code": "02PJX42",
       "name": "PEPPERL FUCHS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH PEPPERL+FUCHS (VIỆT NAM)",
@@ -116658,7 +116658,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX43",
+      "code": "02PJX43",
       "name": "CTY PROCEEDING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH PROCEEDING",
@@ -116667,7 +116667,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX44",
+      "code": "02PJX44",
       "name": "CTY PRONICS VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH PRONICS VIỆT NAM",
@@ -116685,7 +116685,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX46",
+      "code": "02PJX46",
       "name": "MAY MAC QUOC MIEN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MAY MẶC QUỐC MIÊN",
@@ -116694,7 +116694,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX47",
+      "code": "02PJX47",
       "name": "DUC CX RAY CHURN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ĐÚC CHÍNH XÁC RAY CHURN",
@@ -116703,7 +116703,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX48",
+      "code": "02PJX48",
       "name": "CTY RUOU THUC PHAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH RƯỢU THỰC PHẨM (WINE FOOD)",
@@ -116712,7 +116712,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX49",
+      "code": "02PJX49",
       "name": "THOI TRANG S.B SGON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH THỜI TRANG S.B. SAIGON",
@@ -116721,7 +116721,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX50",
+      "code": "02PJZA3",
       "name": "CTY SANKEI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SANKEI (VIỆT NAM)",
@@ -116730,7 +116730,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX51",
+      "code": "02PJX51",
       "name": "SANYO SEISAKUSHO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SANYO SEISAKUSHO (VIỆT NAM)",
@@ -116748,7 +116748,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX53",
+      "code": "02PJX53",
       "name": "CTY SEMO VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SEMO VINA",
@@ -116757,7 +116757,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX54",
+      "code": "02PJX54",
       "name": "CTY SHOWA VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHOWA VIỆT NAM",
@@ -116766,7 +116766,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX55",
+      "code": "02PJX55",
       "name": "CTY DIEN CO SOLEN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ĐIỆN CƠ SOLEN",
@@ -116775,7 +116775,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX56",
+      "code": "02PJX56",
       "name": "CTYCN TEMPEARL VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CÔNG NGHIỆP TEMPEARL VIỆT NAM",
@@ -116784,7 +116784,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX57",
+      "code": "02PJX57",
       "name": "CTY KT TOP OPTO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KỸ THUẬT TOP OPTO",
@@ -116793,7 +116793,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX58",
+      "code": "02PJX58",
       "name": "CTY CN TOWA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CÔNG NGHIỆP TOWA (VIỆT NAM)",
@@ -116802,7 +116802,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX59",
+      "code": "02PJX59",
       "name": "CTY CN THANH LOI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CÔNG NGHIỆP THÀNH LỢI",
@@ -116811,7 +116811,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX60",
+      "code": "02PJX60",
       "name": "CTY THREE BAMBI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH THREE BAMBI",
@@ -116838,7 +116838,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX63",
+      "code": "02PJX63",
       "name": "CTY UNIMAX SAIGON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH UNIMAX SAI GON",
@@ -116856,7 +116856,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX65",
+      "code": "02PJX65",
       "name": "CTY UNIKA VIE-PAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH UNIKA VIE-PAN",
@@ -116865,7 +116865,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX66",
+      "code": "02PJX66",
       "name": "KHUON MAU SP KL VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KHUÔN MẪU VÀ SẢN PHẨM KIM LOẠI VINA (VMMP)",
@@ -116874,7 +116874,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX67",
+      "code": "02PJX67",
       "name": "CTY VINA COSMO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH VINA COSMO",
@@ -116883,7 +116883,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX68",
+      "code": "02PJX68",
       "name": "CTY YASUDA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH YASUDA",
@@ -116892,7 +116892,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX69",
+      "code": "02PJX69",
       "name": "CTY YASUDA FASHION",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH YASUDA FASHION (VIỆT NAM)",
@@ -116937,7 +116937,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX74",
+      "code": "02PJX74",
       "name": "ONG SILICON VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ỐNG SI-LI-CON VIỆT NAM",
@@ -116946,7 +116946,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX75",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH VINA ASTEC",
@@ -116955,7 +116955,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX76",
+      "code": "02PJX76",
       "name": "CTY QST VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH QST VIỆT NAM",
@@ -116982,7 +116982,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX79",
+      "code": "02PJX79",
       "name": "CTY TOYOITEC VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH TOYOITEC ViỆT NAM",
@@ -116991,7 +116991,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX80",
+      "code": "02PJX80",
       "name": "CTY MUGEGAWA SEIKO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MUGEGAWA SEIKO (ViỆT NAM)",
@@ -117027,7 +117027,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEX84",
+      "code": "02PJX84",
       "name": "UACJ FOUNDRY FORGING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH UACJ Foundry & Forging Việt Nam",
@@ -117072,7 +117072,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ01",
+      "code": "02PJZA1",
       "name": "CTY TMDV HIEP TAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty cổ phần thương mại dịch vụ Hiệp Tân",
@@ -117081,7 +117081,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ02",
+      "code": "02PJZA2",
       "name": "CTY TNHH SANKEI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Sankei",
@@ -117090,7 +117090,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ03",
+      "code": "02PJZA3",
       "name": "CTY SANKEI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Sankei (VietNam)",
@@ -117099,7 +117099,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ04",
+      "code": "02PJZA4",
       "name": "CT TNHH QT CHAN VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Công ty TNHH Quốc Tế Chấn Việt",
@@ -117108,7 +117108,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ05",
+      "code": "02PJZA5",
       "name": "CTY QT HOANG VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Công ty TNHH Quốc Tế Hoằng Việt",
@@ -117117,7 +117117,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ06",
+      "code": "02PJZA6",
       "name": "CTY TNHH VINACOSMO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Vinacosmo",
@@ -117135,7 +117135,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ08",
+      "code": "02PJZA7",
       "name": "CTY TNHH DET GR VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Dệt GR.Vina",
@@ -117144,7 +117144,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ09",
+      "code": "02PJZA8",
       "name": "CT TNHH HONG IK VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Hong IK Vina",
@@ -117153,7 +117153,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ10",
+      "code": "02PJZA9",
       "name": "CTY TNHH STRONGMAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Strongman",
@@ -117162,7 +117162,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ11",
+      "code": "02PJZB1",
       "name": "CTY TNHH SEMO VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Semo Vina",
@@ -117171,7 +117171,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ12",
+      "code": "02PJZB2",
       "name": "CTY TNHH MATAI VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Matai (Việt Nam)",
@@ -117180,7 +117180,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ13",
+      "code": "02PJZB4",
       "name": "CTY KIM MAY ORGAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Kim may Organ",
@@ -117189,7 +117189,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ14",
+      "code": "02PJZB4",
       "name": "CTY KIM MAY ORGAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Kim may Organ",
@@ -117198,7 +117198,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ15",
+      "code": "02PJZB5",
       "name": "CTY HSIEHS BIOTECH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Hsiehs Biotech",
@@ -117207,7 +117207,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "02XEZ16",
+      "code": "02PJZB6",
       "name": "CTY NIKKEN VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Nikken Việt Nam",
@@ -117653,7 +117653,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC02",
+      "code": "28CDC82",
       "name": "CTY TMDV HONG SON",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thương mại dịch vụ Hồng Sơn",
@@ -117662,7 +117662,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC03",
+      "code": "28CDC03",
       "name": "CTY NHAT VIET TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Nhật Việt Thái Bình",
@@ -117671,7 +117671,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC04",
+      "code": "28CDC04",
       "name": "CTY THAI BINH STAR",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thái Bình Star",
@@ -117680,7 +117680,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC05",
+      "code": "28CDC05",
       "name": "CTY YAZAKI HP TB C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - CN Cty TNHH YAZAKI Hải Phòng tại Thái Bình",
@@ -117689,7 +117689,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC06",
+      "code": "28CDC06",
       "name": "DTXD MINH KHAI TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP XNK và đầu tư xây dựng Minh Khai Thái Bình",
@@ -117698,7 +117698,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC08",
+      "code": "28CDC08",
       "name": "TCTY VINACOMIN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - TCty công nghiệp hoá chất mỏ - Vinacomin",
@@ -117707,7 +117707,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC09",
+      "code": "28CDC09",
       "name": "DET DAI CUONG TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dệt Đại Cường Thái Bình",
@@ -117716,7 +117716,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC10",
+      "code": "28CDC85",
       "name": "CTY PETLIFE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Petlife",
@@ -117725,7 +117725,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC11",
+      "code": "28CDC11",
       "name": "TAP DOAN DAI CUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP tập đoàn Đại Cường",
@@ -117734,7 +117734,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC12",
+      "code": "28CDC12",
       "name": "CK OTO AN THAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH cơ khí ôtô An Thái",
@@ -117743,7 +117743,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC13",
+      "code": "28CDC13",
       "name": "DET MEINA MEINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dệt Meina Meina",
@@ -117752,7 +117752,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC14",
+      "code": "28CDC14",
       "name": "CTY TAIHUA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công thương nghiệp Taihua Việt Nam",
@@ -117761,7 +117761,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC15",
+      "code": "28CDC15",
       "name": "CTY FORMOSA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp ngũ kim Formosa Việt Nam",
@@ -117779,7 +117779,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC17",
+      "code": "28CDC17",
       "name": "TAN PHONG SHIN WOO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may XK Tân Phong Shin Woo",
@@ -117788,7 +117788,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC18",
+      "code": "28CDC18",
       "name": "TP RICH BEAUTY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thực phẩm Rich Beauty Việt Nam",
@@ -117797,7 +117797,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC19",
+      "code": "28CDC19",
       "name": "CTY CN MAXSTEEL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Maxsteel",
@@ -117806,7 +117806,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC21",
+      "code": "28CDC21",
       "name": "CTY NEO NEON VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH phát triển Neo - Neon Việt Nam",
@@ -117815,7 +117815,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC23",
+      "code": "28CDC23",
       "name": "DET THANG LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty dệt nhuộm XK Thăng Long",
@@ -117824,7 +117824,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC24",
+      "code": "28CDC24",
       "name": "CTY SHENG FANG C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Sheng Fang",
@@ -117833,7 +117833,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC25",
+      "code": "28CDC25",
       "name": "THEP SHENGLI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thép đặc biệt Shengli Việt Nam",
@@ -117842,7 +117842,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC26",
+      "code": "28CDCG2",
       "name": "DA GIAY THANH PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH da giầy XK Thành Phát",
@@ -117851,7 +117851,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC27",
+      "code": "28CDC27",
       "name": "CTY SXKD HAO CANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX kinh doanh Hảo Cảnh",
@@ -117860,7 +117860,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC28",
+      "code": "28CDC28",
       "name": "KIM KHI HUNG THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Kim Khí Quốc Tế Hưng Thịnh",
@@ -117869,7 +117869,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC29",
+      "code": "28CDC29",
       "name": "CTY TAV",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH TAV",
@@ -117878,7 +117878,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC30",
+      "code": "28CDC30",
       "name": "CTY SXTM HA PHUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX và thương mại Hà Phương",
@@ -117887,7 +117887,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC31",
+      "code": "28CDC31",
       "name": "MAY BINH MINH ATC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may Bình Minh - ATC",
@@ -117896,7 +117896,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC33",
+      "code": "28CDC33",
       "name": "GACH OP LAT TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP gạch ốp lát Thái Bình",
@@ -117905,7 +117905,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC35",
+      "code": "28CDC35",
       "name": "CTY POONGSHIN VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Poongshin Vina",
@@ -117914,7 +117914,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC36",
+      "code": "28CDC36",
       "name": "CTY QTE MOLATEC C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Quốc tế Molate",
@@ -117923,7 +117923,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC37",
+      "code": "28CDC37",
       "name": "CTY PS VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH PS Vina",
@@ -117941,7 +117941,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC41",
+      "code": "28CDC41",
       "name": "CTY SON HA TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - CN Cty TNHH Sơn Hà tại Thái Bình",
@@ -117950,7 +117950,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC43",
+      "code": "28CDC43",
       "name": "MAY XK QUANG HUY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may XK Quang Huy",
@@ -117968,7 +117968,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC46",
+      "code": "28CDC46",
       "name": "MAY THEU XK HOAN MY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH May thêu XK Hoàn Mỹ",
@@ -117977,7 +117977,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC47",
+      "code": "28CDC47",
       "name": "CTY MAY HA THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP May Hà Thành",
@@ -117986,7 +117986,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC48",
+      "code": "28CDC48",
       "name": "CTY CN SUMMIT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Summit Việt nam",
@@ -118004,7 +118004,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC54",
+      "code": "28CDC54",
       "name": "SX TCMN TIEN THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX XNK hàng thủ công mỹ nghệ Tiến Thành",
@@ -118013,7 +118013,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC55",
+      "code": "28CDC55",
       "name": "CTY VILITAS TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH một thành viên Vilitas Thái Bình",
@@ -118022,7 +118022,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC56",
+      "code": "28CDC56",
       "name": "CTY MAY VIET HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may Việt Hưng",
@@ -118031,7 +118031,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC57",
+      "code": "28CDC57",
       "name": "CTY TM THANH PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thương mại Thanh Phong",
@@ -118040,7 +118040,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC58",
+      "code": "28CDC58",
       "name": "CN CHINH XA AU LUC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP hữu hạn Công nghiệp chính xác Âu Lực",
@@ -118049,7 +118049,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC59",
+      "code": "28CDC59",
       "name": "MAY TEXHONG THAIBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may Texhong Thái Bình",
@@ -118058,7 +118058,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC60",
+      "code": "28CDC60",
       "name": "CTY CN TACTICIAN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Tactician",
@@ -118067,7 +118067,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC61",
+      "code": "28CDC61",
       "name": "CTY HUNG CUC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hưng Cúc",
@@ -118076,7 +118076,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC62",
+      "code": "28CDC62",
       "name": "CTY SX PHUONG THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX XNK Phương Thanh",
@@ -118085,7 +118085,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC64",
+      "code": "28CDC64",
       "name": "CTY NUA COTEC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH nhựa Cotec",
@@ -118094,7 +118094,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC65",
+      "code": "28CDC65",
       "name": "CTY TRAI DAT XANH C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Trái Đất Xanh",
@@ -118103,7 +118103,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC66",
+      "code": "28CDC66",
       "name": "DET NHUOM MINH TAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty Dệt nhuộm Minh Tâm",
@@ -118112,7 +118112,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC74",
+      "code": "28CDC74",
       "name": "CTY YAZAKI HP VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Chi nhánh Cty TNHH Yazaki Hải Phòng Việt Nam",
@@ -118121,7 +118121,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC75",
+      "code": "28CDC75",
       "name": "CTY DET TAN PHUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dệt Tân Phương",
@@ -118130,7 +118130,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC76",
+      "code": "28CDC76",
       "name": "PHALE TIEP THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH pha lê Tiệp Thái Bình",
@@ -118139,7 +118139,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC78",
+      "code": "28CDC78",
       "name": "CPXNK DTXD MINH KHAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP XNK và đầu tư xây dựng Minh Khai Thái Bình",
@@ -118148,7 +118148,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC79",
+      "code": "28CDC79",
       "name": "CTY DIEN CO AI DI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH điện cơ AI DI",
@@ -118157,7 +118157,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC80",
+      "code": "28CDC80",
       "name": "BDHDANM NHIET DIEN 2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình. - Ban điều hành Dự án nhà máy nhiệt điện Thái Bình 2",
@@ -118166,7 +118166,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC81",
+      "code": "28CDC81",
       "name": "XN DET MAY NAM THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Xí nghiệp dệt may Nam Thành",
@@ -118175,7 +118175,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC82",
+      "code": "28CDC82",
       "name": "CTY TMDV HONG SON",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thương mại dịch vụ Hồng Sơn",
@@ -118193,7 +118193,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC84",
+      "code": "28CDC84",
       "name": "CTY CP LONG PHUNG VU",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Long Phụng Vũ",
@@ -118202,7 +118202,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC85",
+      "code": "28CDC85",
       "name": "CTY PETLIFE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Petlife",
@@ -118229,7 +118229,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC89",
+      "code": "28CDC89",
       "name": "CTY LAM SON TB X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP SX kinh doanh XNK Lam Sơn Thái Bình",
@@ -118238,7 +118238,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC90",
+      "code": "28CDC90",
       "name": "CTY DET MEINA MEINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dệt Meina Meina",
@@ -118247,7 +118247,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC91",
+      "code": "28CDC91",
       "name": "CO KHI OTO AN THAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH cơ khí ôtô An Thái",
@@ -118256,7 +118256,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC92",
+      "code": "28CDC92",
       "name": "CTY HGS HUNG HA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP HGS Hưng Hà",
@@ -118265,7 +118265,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC94",
+      "code": "28CDC94",
       "name": "CTY HSIN YUE HSING",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hsin Yue Hsing",
@@ -118274,7 +118274,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC95",
+      "code": "28CDC95",
       "name": "CTY DTPT DUC QUAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP đầu tư và phát triển Đức Quân",
@@ -118292,7 +118292,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC97",
+      "code": "28CDC97",
       "name": "CTY TCMN THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP SX XNK hàng thủ công mỹ nghệ Thái Bình",
@@ -118301,7 +118301,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDC98",
+      "code": "28CDC98",
       "name": "CTY DATEX",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP thương mại XNK Datex",
@@ -118319,7 +118319,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCA0",
+      "code": "28CDCA0",
       "name": "CTY TNHH PROWORKS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ProWorks Việt Nam",
@@ -118328,7 +118328,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCA1",
+      "code": "28CDCA1",
       "name": "CTY PEGAVISION VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Pegavision Việt Nam",
@@ -118337,7 +118337,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAA",
+      "code": "28CDCAA",
       "name": "CTY CN GOOD WAY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ GOOD WAY Việt Nam",
@@ -118346,7 +118346,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAB",
+      "code": "28CDCAB",
       "name": "CTY SUNNY GLOVES",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Sunny Gloves",
@@ -118364,7 +118364,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAD",
+      "code": "28CDCAD",
       "name": "CTY TNHH TAEJIN VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH TAEJIN VINA",
@@ -118373,7 +118373,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAE",
+      "code": "28CDCAE",
       "name": "CTY DAI DUONG XANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty cổ phần quốc tế sản xuất và kinh doanh Đại Dương Xanh",
@@ -118382,7 +118382,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAF",
+      "code": "28CDCAF",
       "name": "CTY NAM DONG VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH NAMDONG Việt Nam",
@@ -118391,7 +118391,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAG",
+      "code": "28CDCAG",
       "name": "CTY MAY HOANG HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Dệt may Hoàng Hưng",
@@ -118400,7 +118400,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAH",
+      "code": "28CDCAH",
       "name": "CTY TM DV TUNG LOC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH thương mại dịch vụ Tùng Lộc",
@@ -118409,7 +118409,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAI",
+      "code": "28CDCAI",
       "name": "CTY MAY HUNG HA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH MAY Hưng Hà",
@@ -118418,7 +118418,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAJ",
+      "code": "28CDCAJ",
       "name": "CTY AN THAI CONECO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty Cổ phần ô tô An Thái CONECO",
@@ -118427,7 +118427,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAL",
+      "code": "28CDCAL",
       "name": "CTY MAY XK THIEN TAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Thiên Tân",
@@ -118436,7 +118436,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAM",
+      "code": "28CDCAM",
       "name": "CTY TM XNK HONG CHAU",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH thương mại và xuất nhập khẩu Hồng Châu",
@@ -118445,7 +118445,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAN",
+      "code": "28CDCAN",
       "name": "CTY SHINSHIYA NG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH SHINSHIYA-NG Việt Nam",
@@ -118454,7 +118454,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAO",
+      "code": "28CDCAO",
       "name": "CTY TNHH KHANG HIEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Khang Hiền",
@@ -118472,7 +118472,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAQ",
+      "code": "28CDCAQ",
       "name": "CTY CN YANG SIN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp Yang Sin Việt Nam",
@@ -118481,7 +118481,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAR",
+      "code": "28CDCAR",
       "name": "CT TM DET MAY AN NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thương mại dệt may An Nam",
@@ -118490,7 +118490,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAS",
+      "code": "28CDCAS",
       "name": "CT TM DV SX TOAN ANH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cổ phần Thương mại dịch vụ và Sản xuất Toàn Anh",
@@ -118499,7 +118499,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAT",
+      "code": "28CDCAT",
       "name": "CTY TNHH U LI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH U-LI (VN)",
@@ -118508,7 +118508,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAW",
+      "code": "28CDCAW",
       "name": "CTY MAY XK MINH HAI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH may xuất khẩu Minh Hải",
@@ -118517,7 +118517,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAX",
+      "code": "28CDCAX",
       "name": "CTY MAY XK DONG THO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Đông Thọ",
@@ -118526,7 +118526,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCAY",
+      "code": "28CDCAY",
       "name": "CTY TNHH XHL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH XHL",
@@ -118535,7 +118535,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBE",
+      "code": "28CDCBE",
       "name": "CT BANH KEO BAO HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH sản xuất kinh doanh XNK bánh kẹo Bảo Hưng",
@@ -118544,7 +118544,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBF",
+      "code": "28CDCBF",
       "name": "CTY XD TRUONG TU",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Công ty TNHH xây dựng Trường Tú",
@@ -118553,7 +118553,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBG",
+      "code": "28CDCBG",
       "name": "CT DTTM QT MINH LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty CP Đầu tư Thương mại Quốc tế Minh Long",
@@ -118562,7 +118562,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBH",
+      "code": "28CDCBH",
       "name": "CTY SO YOUNG FASHION",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH So Young Fashion",
@@ -118571,7 +118571,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBJ",
+      "code": "28CDCBJ",
       "name": "CTY FS DAE SUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty Cổ phần Thương mại FS Dae Sung",
@@ -118580,7 +118580,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBK",
+      "code": "28CDCBK",
       "name": "CTY XNK QUANG THOAI",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Xuất nhập khẩu Quang Thoại",
@@ -118589,7 +118589,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBL",
+      "code": "28CDCBL",
       "name": "CTY TM TH AN HIEP",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Thương mại tổng hợp An Hiệp",
@@ -118598,7 +118598,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBN",
+      "code": "28CDCBN",
       "name": "CTY HUONG SEN COMFOR",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Sợi dệt Hương Sen Comfor",
@@ -118607,7 +118607,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBO",
+      "code": "28CDCBO",
       "name": "CTY NGU KIM TAI LIAN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp ngũ kim Tai Lian",
@@ -118616,7 +118616,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBP",
+      "code": "28CDCBP",
       "name": "LONG HANH THIEN HA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Long Hành Thiên Hạ",
@@ -118625,7 +118625,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBQ",
+      "code": "28CDCBQ",
       "name": "TOYODA GOSEI HP",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty TNHH Toyoda Gosei Hải Phòng tại Thái Bình",
@@ -118634,7 +118634,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBV",
+      "code": "28CDCBV",
       "name": "CTY TNHH QUOC TE S.H",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH quốc tế S.H",
@@ -118643,7 +118643,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCBW",
+      "code": "28CDCBW",
       "name": "CTY TNHH TM EST VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thương mại EST Vina",
@@ -118652,7 +118652,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCCB",
+      "code": "28CDCCB",
       "name": "CREATIVE SOURCE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Creative Source Việt Nam",
@@ -118661,7 +118661,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCCJ",
+      "code": "28CDCCJ",
       "name": "CTY FARADAY PRODUCTS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Faraday Products",
@@ -118670,7 +118670,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCCK",
+      "code": "28CDCCK",
       "name": "CTY LOTES VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LOTES Việt Nam",
@@ -118679,7 +118679,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE0",
+      "code": "28CDCE0",
       "name": "CTY CN HUNG YI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Hung YI",
@@ -118688,7 +118688,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE1",
+      "code": "28CDCE1",
       "name": "CTY VCAVA VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vcava Vina",
@@ -118697,7 +118697,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE2",
+      "code": "28CDCE2",
       "name": "CTY LIEN THANG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH đầu tư SX và thương mại Liên Thắng",
@@ -118706,7 +118706,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE3",
+      "code": "28CDCE3",
       "name": "CTY PACIFIC OCEAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH đầu tư thương mại và SX Pacific Ocean",
@@ -118715,7 +118715,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE5",
+      "code": "28CDCE5",
       "name": "CTY MAY TUONG AN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may Tường An",
@@ -118724,7 +118724,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE6",
+      "code": "28CDCE6",
       "name": "CTY MAY XK BINH LAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may xuất khẩu Bình Lan",
@@ -118733,7 +118733,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE7",
+      "code": "28CDCE7",
       "name": "CTY DAT GIA CN TBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX và thương mại Đạt Gia CN tại Thái Bình.",
@@ -118742,7 +118742,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE8",
+      "code": "28CDCE8",
       "name": "CTY CBTS THUY HAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế biến thủy sản Thụy Hải",
@@ -118751,7 +118751,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCE9",
+      "code": "28CDCE9",
       "name": "CTY HT SONG LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may HT Song Long",
@@ -118760,7 +118760,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEA",
+      "code": "28CDCEA",
       "name": "CTY XNK COYATO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH XNK Coyato",
@@ -118769,7 +118769,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEB",
+      "code": "28CDCEB",
       "name": "XN DONG THANG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Xí nghiệp Đông Thắng",
@@ -118778,7 +118778,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEC",
+      "code": "28CDCEC",
       "name": "CTY BITEXCO NAM LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Bitexco Nam Long",
@@ -118787,7 +118787,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCED",
+      "code": "28CDCED",
       "name": "CTY THIEN MA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thiên Mã",
@@ -118796,7 +118796,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEE",
+      "code": "28CDCEE",
       "name": "CTY MAY XK THAI HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Thái Hưng",
@@ -118805,7 +118805,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEF",
+      "code": "28CDCEF",
       "name": "CTY THANH ANH J&B",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH May Thanh Anh J&B",
@@ -118814,7 +118814,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEG",
+      "code": "28CDCEG",
       "name": "CTY MAY DUY BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH May Duy Bình",
@@ -118823,7 +118823,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEH",
+      "code": "28CDCEH",
       "name": "CTY DM HUNG THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dệt may Hưng Thịnh",
@@ -118841,7 +118841,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEJ",
+      "code": "28CDCEJ",
       "name": "CTY VINH TRA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vĩnh Trà",
@@ -118850,7 +118850,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEK",
+      "code": "28CDCEK",
       "name": "CTY CP GN THANH THAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Giao nhận Thanh Thái",
@@ -118859,7 +118859,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEL",
+      "code": "28CDCEL",
       "name": "CTY MEN SU LONG HAU",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty cổ phần men sứ Long Hầu",
@@ -118877,7 +118877,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEO",
+      "code": "28CDCEO",
       "name": "CTY MAY XK DUC HUY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty TNHH may xuất khẩu Đức Huy",
@@ -118886,7 +118886,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEP",
+      "code": "28CDCEP",
       "name": "CTY SHIN RICH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty TNHH Shin Rich Việt Nam",
@@ -118904,7 +118904,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCER",
+      "code": "28CDCER",
       "name": "CTY TNHH SU DONG LAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH sứ Đông Lâm",
@@ -118913,7 +118913,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCES",
+      "code": "28CDCES",
       "name": "CT PC GIONGCAY TRONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP tổng Cty giống cây trồng Thái Bình",
@@ -118922,7 +118922,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCET",
+      "code": "28CDCET",
       "name": "CTY TNHH HNL VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH HNL Việt Nam",
@@ -118940,7 +118940,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEW",
+      "code": "28CDCEW",
       "name": "BQL D A NHIETDIEN TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Ban quản lý Dự án Nhiệt điện Thái Bình",
@@ -118949,7 +118949,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEX",
+      "code": "28CDCEX",
       "name": "CTY TNHH YEN THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Yến Thịnh",
@@ -118958,7 +118958,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEY",
+      "code": "28CDCEY",
       "name": "CTY TNHH HUONG LIEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hương Liên",
@@ -118967,7 +118967,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCEZ",
+      "code": "28CDCEZ",
       "name": "CTY TNHH LIEN HANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Liên Hạnh",
@@ -118976,7 +118976,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFA",
+      "code": "28CDCFA",
       "name": "CT MAY XK THAI HA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Thái Hà",
@@ -118994,7 +118994,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFC",
+      "code": "28CDCFC",
       "name": "CTY TNHH KD HOANG LE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH kinh doanh tổng hợp Hoàng Lê",
@@ -119003,7 +119003,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFD",
+      "code": "28CDCFD",
       "name": "CTY MAY XK QUANG HUY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH May xuất khẩu Quang Huy",
@@ -119012,7 +119012,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFF",
+      "code": "28CDCFF",
       "name": "CTY MAY XK KIM CUC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Kim Cúc",
@@ -119021,7 +119021,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFG",
+      "code": "28CDCFG",
       "name": "CT CP TM SX THAIBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty cổ phần thương mại và sản xuất Thái Bình",
@@ -119030,7 +119030,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFH",
+      "code": "28CDCFH",
       "name": "PLUMMY GARMENT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Plummy Garment Việt Nam",
@@ -119039,7 +119039,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFI",
+      "code": "28CDCFI",
       "name": "CTY VT THUY BO HAIHA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Vận tải thuỷ bộ Hải Hà",
@@ -119048,7 +119048,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFL",
+      "code": "28CDCFL",
       "name": "CT OHSUNG VINA TBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH OHSUNG VINA Thái Bình",
@@ -119057,7 +119057,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFM",
+      "code": "28CDCFM",
       "name": "CTY NGUYEN HAN TBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần XNK Nguyên Hân Thái Bình",
@@ -119066,7 +119066,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFO",
+      "code": "28CDCH4",
       "name": "CTY JEIL JERSEY VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Jeil Jersey Vina",
@@ -119075,7 +119075,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFP",
+      "code": "28CDCFP",
       "name": "HOAT HINH FIRSTUNION",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH kỹ thuật hoạt hình Firstunion",
@@ -119084,7 +119084,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFQ",
+      "code": "28CDCFQ",
       "name": "CTY DRAGONTEXTILES 2",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Dragontextiles 2",
@@ -119093,7 +119093,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFR",
+      "code": "28CDCFR",
       "name": "CTY MAY XK VIET THAI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần may xuất khẩu Việt Thái",
@@ -119102,7 +119102,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFS",
+      "code": "28CDCFS",
       "name": "CTY TNHH TAN DE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Tân Đệ",
@@ -119111,7 +119111,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFT",
+      "code": "28CDCFT",
       "name": "CTY TNHH MXP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MXP",
@@ -119120,7 +119120,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCFY",
+      "code": "28CDCFY",
       "name": "CTY ASAHI KASEI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vải túi khí Asahi Kasei Việt Nam",
@@ -119129,7 +119129,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCG2",
+      "code": "28CDCG2",
       "name": "DA GIAY THANH PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH da giầy xuất khẩu Thành Phát",
@@ -119138,7 +119138,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCG3",
+      "code": "28CDCG3",
       "name": "CT THUCPHAM THAIBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần xuất nhập khẩu thực phẩm Thái Bình",
@@ -119147,7 +119147,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCG4",
+      "code": "28CDCG4",
       "name": "NGU KIM GUO HAO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH nội thất Ngũ Kim Guo Hao Việt Nam",
@@ -119156,7 +119156,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCG5",
+      "code": "28CDCG5",
       "name": "CTY BONG THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Bông Thái Bình",
@@ -119165,7 +119165,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCG6",
+      "code": "28CDCG6",
       "name": "CTY CN BE BRIGHT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp Be Bright",
@@ -119183,7 +119183,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCG8",
+      "code": "28CDCG8",
       "name": "GIAY DEP THAI THUY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH giầy dép Thái Thụy",
@@ -119192,7 +119192,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCG9",
+      "code": "28CDCG9",
       "name": "IN AN HUNG TUNG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ in ấn bao bì Hung Tung Việt Nam",
@@ -119201,7 +119201,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCGA",
+      "code": "28CDCGA",
       "name": "XNK GIAY ANKER VNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần XNK giầy thể thao Anker Việt Nam",
@@ -119210,7 +119210,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCGB",
+      "code": "28CDCGB",
       "name": "CTY DAE HWA GLOBAL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Dae Hwa Global",
@@ -119219,7 +119219,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCGC",
+      "code": "28CDCGC",
       "name": "SILVER AGE VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty công nghệ Silver Age Việt Nam",
@@ -119228,7 +119228,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCH1",
+      "code": "28CDCH1",
       "name": "CTY GREENWORKS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Greenworks",
@@ -119237,7 +119237,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCH2",
+      "code": "28CDCH2",
       "name": "LONGHORN ENERGREEN S",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Longhorn Energreen Solution",
@@ -119246,7 +119246,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCH3",
+      "code": "28CDCH3",
       "name": "CTY HUM & C VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Hum&C Vina",
@@ -119255,7 +119255,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDCH4",
+      "code": "28CDCH4",
       "name": "CTY JEIL JERSEY VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Jeil Jersey Vina",
@@ -119264,7 +119264,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDO01",
+      "code": "28CDO01",
       "name": "CTY QTE MOLATEC O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Quốc tế Molatec",
@@ -119273,7 +119273,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDO02",
+      "code": "28CDO02",
       "name": "CTY LAM SON TB O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty CP SX kinh doanh XNK Lam Sơn Thái Bình",
@@ -119282,7 +119282,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDO03",
+      "code": "28CDO03",
       "name": "CTY PHU DAT O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Phú Đạt",
@@ -119291,7 +119291,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDO04",
+      "code": "28CDO04",
       "name": "CTY TRAI DAT XANH O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Trái Đất Xanh",
@@ -119300,7 +119300,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDO05",
+      "code": "28CDO05",
       "name": "TCTY VINACOMIN O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - TCty công nghiệp hoá chất mỏ - Vinacomin",
@@ -119309,7 +119309,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDO06",
+      "code": "28CDO06",
       "name": "CTY NGU KIM FORMOSA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hóa - Cty TNHH công nghiệp Ngũ kim Formosa Việt Nam",
@@ -119318,8 +119318,8 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDOZZ",
-      "name": "DIEM LUU HH XK 03CD",
+      "code": "28CDOZZ",
+      "name": "DIEM LUU HH XK 28CD",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng XK Thái Bình",
       "address": "",
@@ -119327,7 +119327,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDRCD",
+      "code": "28CDRCD",
       "name": "HQ THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Thái Bình quản lý",
@@ -119336,7 +119336,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDS01",
+      "code": "28CDS01",
       "name": "CANG DIEM DIEN 1",
       "cuc": "Hải Phòng",
       "diadiem": "Cảng Diêm Điền-bãi 1 - Ban quản lý Cảng Diêm Điền Thái Bình",
@@ -119345,7 +119345,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDX01",
+      "code": "28CDX01",
       "name": "CTY YAZAKI HP TB X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - CN Cty TNHH YAZAKI Hải Phòng tại Thái Bình",
@@ -119354,7 +119354,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDX02",
+      "code": "28CDX02",
       "name": "CTY SHENG FANG X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp Sheng Fang",
@@ -119363,7 +119363,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDX03",
+      "code": "28CDX03",
       "name": "CTY CN TACTICIAN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp Tactician",
@@ -119372,7 +119372,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDX04",
+      "code": "28CDX04",
       "name": "QTE CONG CU DINH LUC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Quốc tế công cụ Đỉnh Lực",
@@ -119381,7 +119381,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDX05",
+      "code": "28CDX05",
       "name": "CTY JOHOKU HP TAI TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - CN Cty TNHH Johoku Hải Phòng tại Thái Bình",
@@ -119390,7 +119390,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDZ01",
+      "code": "28CDZ01",
       "name": "CTY MINH TRI SMILE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty Cổ phần Minh trí Smile",
@@ -119399,7 +119399,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDZ02",
+      "code": "28CDZ02",
       "name": "CT MINH TRI THAIBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Minh Trí Thái Bình",
@@ -119408,7 +119408,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDZ04",
+      "code": "28CDZ04",
       "name": "CTY TNHH HANUL",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Hanul",
@@ -119417,7 +119417,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDZ05",
+      "code": "28CDZ05",
       "name": "CTY MAY XK DAI DONG",
       "cuc": "Hải Phòng",
       "diadiem": "Cty cổ phần may xuất khẩu Đại Đồng",
@@ -119426,7 +119426,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDZ06",
+      "code": "28CDZ06",
       "name": "CT TNHH BAN TAY VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH bàn tay Việt",
@@ -119435,7 +119435,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDZ07",
+      "code": "28CDZ07",
       "name": "CTY CP XNK THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MTV XNK Tỉnh Thái Bình",
@@ -119444,7 +119444,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03CDZ09",
+      "code": "28CDZ09",
       "name": "CTY SUNGJIN APPAREL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SUNGJIN APPAREL",
@@ -120367,7 +120367,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC03",
+      "code": "03PACEC",
       "name": "LOP BRIDGESTONE C1",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Cty TNHH SX lốp xe Bridgestone Việt Nam",
@@ -120376,7 +120376,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC04",
+      "code": "03PACED",
       "name": "NIPRO PHARMAR VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Cty TNHH Nipro Pharmar Viet Nam",
@@ -120385,7 +120385,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC05",
+      "code": "03PACR0",
       "name": "FUJIKURA COMPOSITES2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty Fujikura Composites Hải Phòng",
@@ -120394,7 +120394,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC06",
+      "code": "03PACW8",
       "name": "GIAY PHONG DAI DL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH giấy Phong Đài Đài Loan",
@@ -120403,7 +120403,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC07",
+      "code": "03PACR2",
       "name": "CTY ESTELLE VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Estelle Việt Nam",
@@ -120412,7 +120412,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC08",
+      "code": "03PACR3",
       "name": "NISHISHIBA VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nishishiba Việt Nam",
@@ -120421,7 +120421,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC09",
+      "code": "03PACR4",
       "name": "TOYOTA BOSHOKU HP C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Toyota Boshoku Hải Phòng",
@@ -120439,7 +120439,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC11",
+      "code": "03PACR5",
       "name": "NICHIAS HAI PHONG C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nichias Hải Phòng",
@@ -120448,7 +120448,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC12",
+      "code": "03PACR6",
       "name": "CTY NAKASHIMA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nakashima Việt Nam",
@@ -120457,7 +120457,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC13",
+      "code": "03PACR7",
       "name": "TETSUGEN VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Tetsugen Việt Nam",
@@ -120466,7 +120466,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC14",
+      "code": "03PACR8",
       "name": "CTY GIAY KONYA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH giấy Konya Việt Nam",
@@ -120475,7 +120475,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC15",
+      "code": "28CDCBQ",
       "name": "TOYODA GOSEI HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Toyoda Gosei Hải Phòng",
@@ -120484,7 +120484,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC16",
+      "code": "03PACS0",
       "name": "TAKAHATA PRECISION C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Takahata Precision Việt Nam",
@@ -120493,7 +120493,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC17",
+      "code": "03PACS1",
       "name": "CTY HI-LEX VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hi -Lex Việt N",
@@ -120502,7 +120502,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC18",
+      "code": "03PACS2",
       "name": "CTY ARAI VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Arai Việt Nam",
@@ -120511,7 +120511,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC19",
+      "code": "03PACS3",
       "name": "CTY YAZAKI HP VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Yazaki Hải Phòng Việt Nam",
@@ -120529,7 +120529,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC22",
+      "code": "03PACS4",
       "name": "CTY SYNZTEC VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Synztec Việt Nam",
@@ -120547,7 +120547,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC25",
+      "code": "03PACS5",
       "name": "CTY MEIHOTECH VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Meihotech Việt Nam",
@@ -120556,7 +120556,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC26",
+      "code": "03PACS6",
       "name": "CTY CO KHI RK C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH cơ khí RK",
@@ -120565,7 +120565,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC28",
+      "code": "03PACS7",
       "name": "CTY TNHH WAYNE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH WAYNE Việt Nam",
@@ -120574,7 +120574,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC29",
+      "code": "03PACS8",
       "name": "TOHOKU PIONEER VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Tohoku Pioneer Việt Nam",
@@ -120592,7 +120592,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC31",
+      "code": "03PACS9",
       "name": "CTY J.K.C VINA C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH J.K.C Vina",
@@ -120601,7 +120601,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC32",
+      "code": "03PACT0",
       "name": "CTY SIK VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SIK Việt Nam",
@@ -120610,7 +120610,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC34",
+      "code": "03PACT1",
       "name": "IKO THOMPSON VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Iko Thompson Việt Nam",
@@ -120619,7 +120619,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC36",
+      "code": "03PACT2",
       "name": "CT MAY HONG YUAN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế tạo may Hong Yuan Việt Nam",
@@ -120628,7 +120628,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC37",
+      "code": "03PACT3",
       "name": "CTY VPP WANLI VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH văn phòng phẩm Wanli Việt nam",
@@ -120637,7 +120637,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC38",
+      "code": "03PACT4",
       "name": "CTY FONG HO C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH FONG H",
@@ -120646,7 +120646,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC39",
+      "code": "03PACT5",
       "name": "CTY FUJI MOLD VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Fuji Mold Việt Nam",
@@ -120664,7 +120664,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC42",
+      "code": "03PACT6",
       "name": "CTY SUMIRUSBBER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Sumirubber Việt Nam",
@@ -120673,7 +120673,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC43",
+      "code": "03PACT7",
       "name": "CHE TAO MAY EBA C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế tạo máy EBA",
@@ -120691,7 +120691,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC45",
+      "code": "03PACT8",
       "name": "CTY VINA BINGO C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vina- Bingo",
@@ -120700,7 +120700,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC46",
+      "code": "03PACT9",
       "name": "CTY AURORA ART C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Aurora Art",
@@ -120709,7 +120709,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC48",
+      "code": "03PACU0",
       "name": "QTE THOI TRANG VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH quốc tế thời trang Việt Nam",
@@ -120718,7 +120718,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC49",
+      "code": "03PACU1",
       "name": "RORZE ROBOTECH C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Rorze Robotech",
@@ -120727,7 +120727,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC50",
+      "code": "03PACU2",
       "name": "CTY SOUGOU VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Sougou Việt Nam",
@@ -120736,7 +120736,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC51",
+      "code": "03PACU3",
       "name": "CTY KOORG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Koorg Việt Nam",
@@ -120745,7 +120745,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC52",
+      "code": "03PACU4",
       "name": "CT MAY CITIZEN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế tạo máy Citizen Việt Nam",
@@ -120754,7 +120754,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC53",
+      "code": "03PACU5",
       "name": "AKITA OIL SEAL VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Akita Oil Seal Việt Nam",
@@ -120763,7 +120763,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC54",
+      "code": "03PACU6",
       "name": "NISSEI ECO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nissei Eco Việt Nam",
@@ -120772,7 +120772,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC56",
+      "code": "03PACU7",
       "name": "YANAGAWA SEIKO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Yanagawa Seiko Việt Nam",
@@ -120781,7 +120781,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC57",
+      "code": "03PACU8",
       "name": "CTY LIHIT LAB VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Lihit Lab Việt Nam",
@@ -120790,7 +120790,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC58",
+      "code": "03PACU9",
       "name": "CTY BUCHENON VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Bucheon Việt Nam",
@@ -120799,7 +120799,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC59",
+      "code": "03PACV0",
       "name": "HUADE HOLDINGS VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Huade Holdings Việt Nam",
@@ -120817,7 +120817,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC61",
+      "code": "03PACV1",
       "name": "CTY INSTANTA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Instanta Việt Nam",
@@ -120826,7 +120826,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC64",
+      "code": "03PACV2",
       "name": "CTY RAYHO VIET NAM C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Rayho Việt Nam",
@@ -120835,7 +120835,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC65",
+      "code": "03PACV3",
       "name": "NIPPON KODO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nippon Kodo Việt nam",
@@ -120844,7 +120844,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC67",
+      "code": "03PACV4",
       "name": "MIKI INDUSTRY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Miki Industry Việt Nam",
@@ -120853,7 +120853,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC68",
+      "code": "03PACV5",
       "name": "CTY LEAR VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Lear Việt Nam",
@@ -120871,7 +120871,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC71",
+      "code": "03PACV6",
       "name": "CTY MEDIKIT VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Medikit Việt Nam",
@@ -120880,7 +120880,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC72",
+      "code": "03PACV7",
       "name": "DAITO RUBBER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Daito Rubber Việt Nam",
@@ -120889,7 +120889,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC73",
+      "code": "03PACV8",
       "name": "ZHONG XI YA TAI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Zhong Xi ya Tai Việt Nam",
@@ -120898,7 +120898,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC74",
+      "code": "03PACV9",
       "name": "IIYAMA SEIKI VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Iiyama Seiki Việt nam",
@@ -120907,7 +120907,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC75",
+      "code": "03PACW0",
       "name": "CTY CN NISHINA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Nishina Việt Nam",
@@ -120916,7 +120916,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC76",
+      "code": "03PACW1",
       "name": "GIAY NAN I VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Giày nan I Việt Nam",
@@ -120934,7 +120934,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC78",
+      "code": "03PACW2",
       "name": "CTY CHENG-V C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Cheng -V",
@@ -120943,7 +120943,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC80",
+      "code": "03PACW3",
       "name": "CTY FEDERAL MOGUL 1",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Cty TNHH Federal - Mogul (Việt Nam)",
@@ -120952,7 +120952,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC86",
+      "code": "03PACW4",
       "name": "CTY FEDERAL MOGUL 2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Federal - Mogul (Việt Nam)",
@@ -120961,7 +120961,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC87",
+      "code": "03PACW5",
       "name": "LOP BRIDGESTONE C2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX lốp xe Bridgestone Việt Nam",
@@ -120970,7 +120970,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC88",
+      "code": "03PACW6",
       "name": "CTY NISHISHIBA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nishishiba Việt Nam",
@@ -120979,7 +120979,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC89",
+      "code": "03PACW7",
       "name": "CTY ESTELLE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Estelle Việt Nam",
@@ -120988,7 +120988,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC91",
+      "code": "03PACW8",
       "name": "GIAY PHONG DAI DL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH giấy Phong Đài Đài Loan",
@@ -121015,7 +121015,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC95",
+      "code": "03PACW9",
       "name": "DAU NHON IDEMITSU VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH dầu nhờn Idemisu Việt Nam",
@@ -121024,7 +121024,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC96",
+      "code": "03PACX0",
       "name": "HOA DAU XO SOI DK",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty CP hóa dầu và xơ sợi dầu khí",
@@ -121033,7 +121033,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC97",
+      "code": "03PACX1",
       "name": "GAS HOA LONG VAN LOC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty CP kinh doanh và XNK khí gas hóa lỏng Vạn Lộc",
@@ -121042,7 +121042,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC98",
+      "code": "03PACX2",
       "name": "JX NIPPON OIL ENERGY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH JX nippon Oil & Energy Việt Nam",
@@ -121051,7 +121051,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKC99",
+      "code": "03PACX3",
       "name": "CTY MAY VP KYOCERA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghệ máy văn phòng Kyocera",
@@ -121060,7 +121060,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAB",
+      "code": "03PACX4",
       "name": "CTY HEESUNG ELECT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Heesung Electronics Việt Nam",
@@ -121069,7 +121069,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAC",
+      "code": "03PACX5",
       "name": "CTY PALOMA VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Paloma Việt Nam",
@@ -121078,7 +121078,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAD",
+      "code": "03PACX6",
       "name": "AICHI TOKEI DENKI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Aichi Tokei Denki Việt Nam",
@@ -121087,7 +121087,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAF",
+      "code": "03PACX7",
       "name": "CTY FU MINH VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH ngành gỗ Fu Minh Việt Nam",
@@ -121096,7 +121096,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAG",
+      "code": "03PACX8",
       "name": "JURARONINDUSTRIES HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Juraron Industries Hải Phòng",
@@ -121105,7 +121105,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAI",
+      "code": "03PACX9",
       "name": "DAU NHON CHERVON VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dầu nhờn Chevron Việt Nam",
@@ -121114,7 +121114,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAJ",
+      "code": "03PACY0",
       "name": "JURARON INDUSTRIES",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Juraron Industries Hải Phòng",
@@ -121123,7 +121123,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAK",
+      "code": "03PACY1",
       "name": "CANADIAN SOLAR VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH chế tạo Canadian Solar Việt Nam",
@@ -121132,7 +121132,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAL",
+      "code": "03PACY2",
       "name": "LG DISPLAY VN HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LG Display Việt Nam Hải Phòng",
@@ -121141,7 +121141,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAM",
+      "code": "03PACY3",
       "name": "DIEN TU CHILISIN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH điện tử Chilisin (Việt Nam)",
@@ -121150,7 +121150,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAO",
+      "code": "03PACY4",
       "name": "CTY TNHH TOP RUN 1",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Top Run Việt Nam Hải Phòng",
@@ -121159,7 +121159,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAP",
+      "code": "03PACY5",
       "name": "CTY OHSUNG VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH OHSUNG VINA",
@@ -121168,7 +121168,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAQ",
+      "code": "03PACY6",
       "name": "CTY V&L PACKAGING VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH V&L Parkaging",
@@ -121177,7 +121177,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAR",
+      "code": "03PACY7",
       "name": "CTY STEEL FLOWER HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Điện tử & Máy móc Steel Flower Hải Phòng",
@@ -121186,7 +121186,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAS",
+      "code": "03PACY8",
       "name": "INFRASTRUCT URE ASIA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH INFRASTRUCT URE ASIA",
@@ -121195,7 +121195,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAT",
+      "code": "03PACY9",
       "name": "LG ELECTRONICS VN HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LG Electronics Việt Nam, Hải Phòng",
@@ -121204,7 +121204,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAV",
+      "code": "03PACZ1",
       "name": "CT LG INNOTEK VN HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LG INNOTEK Việt Nam, Hải phòng",
@@ -121213,7 +121213,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAW",
+      "code": "03PACZ2",
       "name": "K&P ELECTRONICS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH K&P Electronics Việt Nam",
@@ -121222,7 +121222,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAX",
+      "code": "03PACZ3",
       "name": "CTY GO NEW WORLD VN",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Ngành gỗ New World Việt Nam",
@@ -121231,7 +121231,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAY",
+      "code": "03PACZ4",
       "name": "CTY YESUN TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Công ty TNHH Yesun Tech Việt Nam",
@@ -121240,7 +121240,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCAZ",
+      "code": "03PACZ5",
       "name": "CTY TAE SUNG HP VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Công ty TNHH TAE SUNG HAI PHONG VINA",
@@ -121249,7 +121249,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBB",
+      "code": "03PACZ6",
       "name": "CTY CN TAN PHONG AN",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Công ty TNHH công nghiệp Tân Phong An",
@@ -121258,7 +121258,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBC",
+      "code": "03PACZ7",
       "name": "CT DONGDO ELECT HP",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Dongdo Electronics Hải Phòng",
@@ -121267,7 +121267,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBD",
+      "code": "03PACZ8",
       "name": "CTY TNHH TERAI VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Terai Vina",
@@ -121276,7 +121276,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBF",
+      "code": "03PACZ9",
       "name": "CTY PRIMZEN ELECT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Primzen Electronics Việt Nam",
@@ -121294,7 +121294,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBI",
+      "code": "03PACEF",
       "name": "CTY HMT HAI PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Công nghệ vật liệu mới HMT (Hải Phòng)",
@@ -121303,7 +121303,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBJ",
+      "code": "03PACEG",
       "name": "HESTRA MATSUOKA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Hestra Matsuoka Việt Nam",
@@ -121312,7 +121312,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBK",
+      "code": "03PACEH",
       "name": "CTY TNHH SUHIL VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SUHIL VINA",
@@ -121321,7 +121321,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBL",
+      "code": "03PACEP",
       "name": "CTY SANHUA VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Sanhua Việt Nam",
@@ -121330,7 +121330,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBN",
+      "code": "03PACGG",
       "name": "CTY LG CHEM HP EL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LG CHEM Hải Phòng Engineering Lastics",
@@ -121339,7 +121339,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBO",
+      "code": "03PACEI",
       "name": "HANMIFLEXIBLE VINAHP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HANMIFLEXIBLE VINA Hải Phòng",
@@ -121348,7 +121348,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBQ",
+      "code": "03PACEK",
       "name": "CTY GUO XIANG HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH GUO XIANG Hải Phòng",
@@ -121357,7 +121357,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBR",
+      "code": "03PACGH",
       "name": "CTY TNHH TOP RUN 2",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Top Run Việt Nam Hải Phòng",
@@ -121366,7 +121366,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBT",
+      "code": "03PACGS",
       "name": "GROLL PLY CABINETRY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Groll Ply & Cabinetry",
@@ -121375,7 +121375,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCBY",
+      "code": "03PACEL",
       "name": "CT VINATIC HAI PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH VINATIC Hải Phòng",
@@ -121384,7 +121384,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCA",
+      "code": "03PACGK",
       "name": "CTY AMTRAN VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ AMTRAN Việt Nam",
@@ -121402,7 +121402,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCC",
+      "code": "03PACGL",
       "name": "CTY TNHH JCV CORP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH JCV CORP",
@@ -121411,7 +121411,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCD",
+      "code": "03PACGM",
       "name": "TOHOKU PIONEER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TOHOKU PIONEER Việt Nam",
@@ -121420,7 +121420,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCE",
+      "code": "03PACGN",
       "name": "GREENWORKS VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Greenworks Việt Nam",
@@ -121429,7 +121429,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCH",
+      "code": "03PACEM",
       "name": "CTY TNHH HORN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Horn ( Việt Nam)",
@@ -121438,7 +121438,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCI",
+      "code": "03PACEN",
       "name": "CTY LITE ON VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LITE ON Việt Nam",
@@ -121447,7 +121447,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCL",
+      "code": "03PACEO",
       "name": "CTY EVA HAI PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp chính xác Eva Hải Phòng",
@@ -121456,7 +121456,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCM",
+      "code": "03PACEU",
       "name": "CTY CN NHUA KYOWA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp nhựa Kyowa Việt Nam",
@@ -121465,7 +121465,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCN",
+      "code": "03PACEP",
       "name": "CTY SANHUA VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Sanhua (Việt Nam)",
@@ -121474,7 +121474,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCO",
+      "code": "03PACEQ",
       "name": "CTY HECOM VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HECOM (Việt Nam)",
@@ -121483,7 +121483,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCP",
+      "code": "03PACER",
       "name": "HANMIFLEXIBLE VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Hanmiflexible Vina",
@@ -121492,7 +121492,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCQ",
+      "code": "03PACGO",
       "name": "CTY PHI HONG VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH PHI HONG Việt Nam",
@@ -121501,7 +121501,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCR",
+      "code": "03PACGU",
       "name": "SDGI OPTICAL NW TECH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SDGI Optical Network Technology (Việt Nam)",
@@ -121519,7 +121519,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCT",
+      "code": "03PACES",
       "name": "CTY CHEE YUEN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ điện tử CHEE YUEN (Việt Nam)",
@@ -121528,7 +121528,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCU",
+      "code": "03PACGP",
       "name": "CTY TNHH MAPLE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Maple",
@@ -121537,7 +121537,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCW",
+      "code": "03PACGQ",
       "name": "CTY HUDSON VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH chế tạo HUDSON Việt Nam",
@@ -121546,7 +121546,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCCZ",
+      "code": "03PACZA",
       "name": "CTY VIETNAM LIANXIN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH VIETNAM LIANXIN",
@@ -121555,7 +121555,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCDB",
+      "code": "03PACET",
       "name": "CT HT SOLAR VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HT SOLAR Việt Nam",
@@ -121564,7 +121564,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCDD",
+      "code": "03PACGR",
       "name": "CTY NHUA KT VAN LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP nhựa kỹ thuật Vân Long",
@@ -121573,7 +121573,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCDE",
+      "code": "03PACEV",
       "name": "CTY PRO ENTERPRISE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Providence Enterprise (Việt Nam)",
@@ -121582,7 +121582,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCDF",
+      "code": "03PACGS",
       "name": "GROLL PLY CABINETRY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Groll Ply & Cabinetry",
@@ -121591,7 +121591,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCDG",
+      "code": "03PACGT",
       "name": "CTY DIEN TU DEREN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH điện tử DEREN (Việt Nam)",
@@ -121600,7 +121600,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCDH",
+      "code": "03PACGV",
       "name": "CTY POWER 7 TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Power 7 Technology Việt Nam",
@@ -121609,7 +121609,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCE0",
+      "code": "03PACGX",
       "name": "CTY JFE SHOJI HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thép JFE SHOJI Hải Phòng",
@@ -121618,7 +121618,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCE1",
+      "code": "03PACGW",
       "name": "CTY KORG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH KORG Việt Nam",
@@ -121627,7 +121627,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCE2",
+      "code": "03PACGY",
       "name": "CTY LG ELECTRONICS",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Cty TNHH LG Electronics Việt Nam Hải Phòng",
@@ -121636,7 +121636,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCE3",
+      "code": "03PACGZ",
       "name": "CTY Y-TEC VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Y-TEC Việt Nam",
@@ -121645,7 +121645,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCE4",
+      "code": "03PACEX",
       "name": "DONGJIN TECHWIN VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dongjin Techwin Vina",
@@ -121663,7 +121663,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCE7",
+      "code": "03PACEY",
       "name": "CT CP 4P ELECTRONICS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần 4P Electronics",
@@ -121672,7 +121672,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCE8",
+      "code": "03PACEZ",
       "name": "CT TNHH TAMADA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Tamada Việt Nam",
@@ -121681,7 +121681,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCE9",
+      "code": "03PACH1",
       "name": "REGINA MIRACLE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Regina Miracle International Việt Nam",
@@ -121690,7 +121690,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCF0",
+      "code": "03PACGF",
       "name": "CT TNHH ASPIRESUN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH công nghiệp Aspiresun Việt Nam",
@@ -121699,7 +121699,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCF1",
+      "code": "03PACH2",
       "name": "CTY TNHH JASAN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH JASAN Việt Nam",
@@ -121717,7 +121717,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCF3",
+      "code": "03PACH3",
       "name": "CT TNHH DYNAPAC HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH DYNAPAC ( Hải Phòng)",
@@ -121726,7 +121726,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCF4",
+      "code": "03PACH4",
       "name": "HAENGSUNG ELECT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Haengsung Electronics Việt Nam",
@@ -121735,7 +121735,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCF5",
+      "code": "03PACFB",
       "name": "CT NHOM BETA VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Nhôm Beta Việt Nam",
@@ -121753,7 +121753,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCF7",
+      "code": "03PACEU",
       "name": "CTY CN NHUA KYOWA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH công nghiệp nhựa KYOWA ( Việt Nam )",
@@ -121762,7 +121762,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCF8",
+      "code": "03PACBV",
       "name": "GENERAL ELECTRIC HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH General Electric Hải Phòng",
@@ -121780,7 +121780,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCG1",
+      "code": "03PACH5",
       "name": "DIEN TU TONGWEI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Điện tử TONGWEI (Việt Nam)",
@@ -121789,7 +121789,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCG2",
+      "code": "03PACH6",
       "name": "CHE TAO MAY YUEKAI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH chế tạo máy YUEKAI",
@@ -121798,7 +121798,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCG3",
+      "code": "03PACFC",
       "name": "MOONS INDUSTRIES VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MOONS' Industries (Việt Nam)",
@@ -121807,7 +121807,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCG4",
+      "code": "03PAXE4",
       "name": "CTY RORZE ROBOTECH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Rorze Robotech",
@@ -121816,7 +121816,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCG5",
+      "code": "03PACH8",
       "name": "CT DOT DAP MOCHIZUKI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH đột dập MOCHIZUKI",
@@ -121825,7 +121825,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCG6",
+      "code": "03PACFD",
       "name": "CTY INSTANTA VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Instanta Việt Nam",
@@ -121834,7 +121834,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCG7",
+      "code": "03PACFE",
       "name": "CTY TNHH TSKA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TSKA",
@@ -121843,7 +121843,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCGA",
+      "code": "03PACFG",
       "name": "CTY HUADA VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HUADA VIETNAM",
@@ -121852,7 +121852,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCH2",
+      "code": "03PACH9",
       "name": "RISUN TECHNOLOGY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH RiSun Technology Việt Nam",
@@ -121861,7 +121861,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCH3",
+      "code": "03PACFH",
       "name": "CTY CN CX EWISDOM HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp chính xác Ewisdom Hải Phòng",
@@ -121870,7 +121870,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCH4",
+      "code": "03PACCH",
       "name": "CTY SHOP VAC VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Shop-VAC Việt Nam",
@@ -121879,7 +121879,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCH6",
+      "code": "03PACFI",
       "name": "HKT ELECTRONICS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HKT Electronics Việt Nam",
@@ -121888,7 +121888,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCH7",
+      "code": "03PACHA",
       "name": "CN VATLIEUMOI HMT HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ vật liệu mới HMT (Hải Phòng)",
@@ -121906,7 +121906,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCH9",
+      "code": "03PACFK",
       "name": "CT TNHH PHUC TIEN ST",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Phúc Tiến ST",
@@ -121915,7 +121915,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCK1",
+      "code": "03PACFL",
       "name": "CTY COMET VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH COMET Việt Nam",
@@ -121924,7 +121924,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCK5",
+      "code": "03PACHB",
       "name": "NANZHUO HI-TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH NANZHUO HI-TECH Việt Nam",
@@ -121933,7 +121933,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCK6",
+      "code": "03PACHC",
       "name": "QUOC TE VINH THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH đầu tư thương mại quốc tế Vĩnh Thành",
@@ -121942,7 +121942,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCK7",
+      "code": "03PACHD",
       "name": "CTY TNHH TINNO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TINNO Việt Nam",
@@ -121951,7 +121951,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCK8",
+      "code": "03PACFM",
       "name": "CTY TNHH XIONGTAI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH XIONGTAI Việt Nam",
@@ -121960,7 +121960,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCK9",
+      "code": "03PACHE",
       "name": "CT TNHH ZHENG XIN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ZHENG XIN Việt Nam",
@@ -121969,7 +121969,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCL1",
+      "code": "03PACFN",
       "name": "CTY JING SHENG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Jing Sheng Việt Nam",
@@ -121978,7 +121978,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCL2",
+      "code": "03PACGE",
       "name": "CTY CP VINAS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần Vinas",
@@ -121987,7 +121987,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCL3",
+      "code": "03PACFO",
       "name": "CTY Y TE HUIDA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dụng cụ y tế Huida",
@@ -121996,7 +121996,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCL4",
+      "code": "03PACHF",
       "name": "CTY TNHH OKI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH OKI Việt Nam",
@@ -122005,7 +122005,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCL5",
+      "code": "03PACHG",
       "name": "CTY SHENGYUAN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Shengyuan Việt Nam",
@@ -122014,7 +122014,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCL6",
+      "code": "03PACFQ",
       "name": "LONGSTAR LIGHTING",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Longstar Lighting (Việt Nam Hải Phòng)",
@@ -122023,7 +122023,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCL7",
+      "code": "03PACHH",
       "name": "CTY GIAY DAI NAM HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần công nghệ giấy Đại Nam-Chi nhánh Hải Phòng",
@@ -122032,7 +122032,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM0",
+      "code": "03PACHI",
       "name": "POGOR PRECISION",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Pogor Precision Metal (VN)",
@@ -122041,7 +122041,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM1",
+      "code": "03PACFR",
       "name": "VAT LIEU REGALCRAFT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vật liệu mới Regalcraft",
@@ -122050,7 +122050,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM2",
+      "code": "03PACFS",
       "name": "MEIJIAQI MOLD AUTO",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Meijiaqi (Việt Nam) Mold Auto Pats RB & Plastic",
@@ -122059,7 +122059,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM3",
+      "code": "03PACHK",
       "name": "CTY NOI THAT JIAHE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH nội thất thông minh Jiahe Việt Nam",
@@ -122068,7 +122068,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM4",
+      "code": "03PACFT",
       "name": "CT HAIYUE MACHINERY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Haiyue Machinery Manufacturing",
@@ -122077,7 +122077,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM5",
+      "code": "03PACFU",
       "name": "CTY NHUA HANDE HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH nhựa Hande Hải Phòng Việt Nam",
@@ -122086,7 +122086,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM6",
+      "code": "03PACHL",
       "name": "CTY CN STARVISION",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ Starvision",
@@ -122095,7 +122095,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM7",
+      "code": "03PACFV",
       "name": "CTY DA GIAY LUCKY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH da và giày Lucky",
@@ -122104,7 +122104,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM8",
+      "code": "03PACFX",
       "name": "CTY CHE TAO GABRIEL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH chế tạo Gabriel Việt Nam",
@@ -122113,7 +122113,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCM9",
+      "code": "03PACFY",
       "name": "CTY TNHH ORPC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ORPC Việt Nam",
@@ -122122,7 +122122,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCN0",
+      "code": "03PACDI",
       "name": "CTY DA THIEN TUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thương mại và sản xuất đá Thiên Tường",
@@ -122131,7 +122131,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCN1",
+      "code": "03PACDJ",
       "name": "DEXTRA TECHNOLOGY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Dextra Technology (Việt Nam)",
@@ -122140,7 +122140,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCN2",
+      "code": "03PACFW",
       "name": "CTY REVOTOOL VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Revotool Việt Nam",
@@ -122149,7 +122149,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCN3",
+      "code": "03PACFZ",
       "name": "CT MOONS INDUSTRIES",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Moons’ Industries (Việt Nam)",
@@ -122158,7 +122158,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCN4",
+      "code": "03PACHM",
       "name": "CTY MAX VANADIUM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Max Vanadium Việt Nam",
@@ -122167,7 +122167,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCN5",
+      "code": "03PACHN",
       "name": "QUANG DTU YUSHENG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Quang điện tử Yusheng (Việt Nam)",
@@ -122176,7 +122176,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCN6",
+      "code": "03PACGA",
       "name": "CTY VIETNAM LONGLI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Công nghệ VietNam Longli",
@@ -122185,7 +122185,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCN7",
+      "code": "03PACHO",
       "name": "CTY AMC TECHNOLOGY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH AMC Technology Việt Nam",
@@ -122194,7 +122194,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKCNK",
+      "code": "03PACGD",
       "name": "HQ KCX KCN HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ KCX và KCN quản lý",
@@ -122203,7 +122203,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKOZZ",
+      "code": "03PAO01",
       "name": "DIEM LUU HH XK 03NK",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng XK KCX và KCN Hải Phòng",
@@ -122212,7 +122212,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKW01",
+      "code": "03PAW01",
       "name": "VAN TAI VIJACO",
       "cuc": "Hải Phòng",
       "diadiem": "Kho ngoại quan - Cty vận tải quôc tế Nhật - Việt (Vijaco)",
@@ -122221,7 +122221,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKW03",
+      "code": "03PAW03",
       "name": "KNQ LOGIST PANTOS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty TNHH Logistics Pantos Việt Nam",
@@ -122230,7 +122230,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX01",
+      "code": "03PAX01",
       "name": "LOP XE BRIDGESTONE X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH SX lốp xe Bridgestone Việt Nam",
@@ -122239,7 +122239,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX02",
+      "code": "03PAX02",
       "name": "CTY BUCHENON VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Bucheon Việt Nam",
@@ -122248,7 +122248,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX03",
+      "code": "03PAX03",
       "name": "CT MAY CITIZEN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH chế tạo máy Citizen Việt Nam",
@@ -122257,7 +122257,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX04",
+      "code": "03PAX04",
       "name": "NICHIAS HAI PHONG X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Nichias Hải Phòng",
@@ -122266,7 +122266,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX06",
+      "code": "03PAX05",
       "name": "IIYAMA SEIKI VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Iiyama Seiki Việt nam",
@@ -122275,7 +122275,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX07",
+      "code": "03PAX06",
       "name": "CTY GIAY KONYA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH giấy Konya Việt Nam",
@@ -122284,7 +122284,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX08",
+      "code": "03PAX07",
       "name": "CTY SIK VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH SIK Việt Nam",
@@ -122293,7 +122293,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX09",
+      "code": "03PAX08",
       "name": "CTY SOUGOU VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Sougou Việt Nam",
@@ -122311,7 +122311,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX11",
+      "code": "03PAX09",
       "name": "CTY SYNZTEC VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Synztec Việt Nam",
@@ -122320,7 +122320,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX12",
+      "code": "03PAXA0",
       "name": "CTY TOYODA GOSEI HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Toyoda Gosei Hải Phòng",
@@ -122329,7 +122329,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX13",
+      "code": "03PAXA1",
       "name": "ZHONGXIN YATAI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH ZhongXin YaTai Việt Nam",
@@ -122338,7 +122338,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX14",
+      "code": "03PAXA2",
       "name": "HUGE GAIN HOLDINGS X",
       "cuc": "Hải Phòng",
       "diadiem": "Nhà xưởng X3 - Cty TNHH Huge Gain Holdings Việt Nam",
@@ -122347,7 +122347,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX15",
+      "code": "03PAXA3",
       "name": "VPP TIAN JIAO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Văn phòng phẩm Tian Jiao Việt Nam",
@@ -122356,7 +122356,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX16",
+      "code": "03PAXA4",
       "name": "CTY VPP WANLI VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH văn phòng phẩm Wanli Việt nam",
@@ -122365,7 +122365,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX17",
+      "code": "03PAXA5",
       "name": "CTY FUJIF MANUF HP X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Công ty TNHH FujiFilm Manufacturing Hải Phòng",
@@ -122392,7 +122392,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX20",
+      "code": "03PAXA6",
       "name": "IKO THOMPSON VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Iko Thompson Việt Nam",
@@ -122401,7 +122401,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX21",
+      "code": "03PAXA7",
       "name": "CTY INSTANTA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho nội bộ - Cty TNHH Instanta Việt Nam",
@@ -122410,7 +122410,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX23",
+      "code": "03PAXA8",
       "name": "CTY NAKASHIMA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Nakashima Việt Nam",
@@ -122419,7 +122419,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX24",
+      "code": "03PAXA9",
       "name": "NISSEI ECO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Nissei Eco Việt Nam",
@@ -122428,7 +122428,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX25",
+      "code": "03PAXB0",
       "name": "TOHOKU PIONEER VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Tohoku Pioneer Việt Nam",
@@ -122437,7 +122437,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX26",
+      "code": "03PAXB1",
       "name": "YANAGAWA SEIKO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yanagawa Seiko Việt Nam",
@@ -122446,7 +122446,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX29",
+      "code": "03PAXB2",
       "name": "TAKAHATA PRECISION X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho hàng lưu trữ - Cty TNHH Takahata Precision Việt Nam",
@@ -122464,7 +122464,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX31",
+      "code": "03PAXB3",
       "name": "CTY YAZAKI HP VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yazaki Hải Phòng Việt Nam",
@@ -122473,7 +122473,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX32",
+      "code": "03PAXB4",
       "name": "CTY CN NISHINA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp Nishina Việt Nam",
@@ -122482,7 +122482,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX33",
+      "code": "03PAXB5",
       "name": "CTY RAYHO VIET NAM X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Rayho Việt Nam",
@@ -122491,7 +122491,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX34",
+      "code": "03PAXB6",
       "name": "CTY FONG HO X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH FONG H",
@@ -122500,7 +122500,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX35",
+      "code": "03PAXB7",
       "name": "CHUNG YANG FOODS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty tNHH Chung Yang Foods Việt nam",
@@ -122518,7 +122518,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX37",
+      "code": "03PAXB8",
       "name": "MAY VP KYOCERA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Kho hàng nhập và kho hàng xuấtCty TNHH Công nghệ máy Văn phòng Kyocera Việt Nam",
@@ -122536,7 +122536,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX39",
+      "code": "03PAXB9",
       "name": "DAU TU SONG HAO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đầu Tư SONG HAO",
@@ -122545,7 +122545,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX40",
+      "code": "03PAXC0",
       "name": "FUJIKURA COMPOSITES1",
       "cuc": "Hải Phòng",
       "diadiem": "Kho lưu giữ HH XNK. - Cty Fujikura Composites Hải Phòng",
@@ -122554,7 +122554,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX41",
+      "code": "03PAXC1",
       "name": "CTY J.K.C VINA X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH J.K.C Vina",
@@ -122563,7 +122563,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX42",
+      "code": "03PAXC2",
       "name": "CTY KORG VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Kho hàng lưu trữ - Cty TNHH KORG Việt Nam",
@@ -122581,7 +122581,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX45",
+      "code": "03PAXC3",
       "name": "NIPPON KODO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Nhà xưởng - Cty TNHH Nippon Kodo Việt Nam",
@@ -122590,7 +122590,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX46",
+      "code": "03PAXC4",
       "name": "CTY VINA BINGO X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Vina- Bingo",
@@ -122599,7 +122599,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX47",
+      "code": "03PAXC5",
       "name": "CTY TNHH WAYNE VN 2",
       "cuc": "Hải Phòng",
       "diadiem": "Kho nội bộ - Cty TNHH WAYNE Việt Nam",
@@ -122608,7 +122608,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX48",
+      "code": "03PAXC6",
       "name": "CTY CO KHI RK X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH cơ khí RK",
@@ -122626,7 +122626,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX50",
+      "code": "03PAXC7",
       "name": "CTY MEIHOTECH VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Meihotech Việt Nam",
@@ -122635,7 +122635,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX51",
+      "code": "03PAXC8",
       "name": "CHE TAO MAY EBA X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH chế tạo máy EBA",
@@ -122644,7 +122644,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX52",
+      "code": "03PAXC9",
       "name": "CTY SHINYONG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHINYONG Việt Nam",
@@ -122662,7 +122662,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX55",
+      "code": "03PAXD0",
       "name": "HUADE HOLDINGS VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Huade Holdings Việt Nam",
@@ -122671,7 +122671,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX56",
+      "code": "03PAXD1",
       "name": "RORZE ROBOTECH X2",
       "cuc": "Hải Phòng",
       "diadiem": "Kho kiểm hóa số 2 - Cty TNHH Rorze Robotech",
@@ -122680,7 +122680,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX57",
+      "code": "03PAXD2",
       "name": "RORZE ROBOTECH X3",
       "cuc": "Hải Phòng",
       "diadiem": "Kho kiểm hóa số 3 - Cty TNHH Rorze Robotech",
@@ -122689,7 +122689,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX58",
+      "code": "03PAXD3",
       "name": "CTY CP QT VINAMODE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty CP Quốc tế Vinamode",
@@ -122698,7 +122698,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX59",
+      "code": "03PAXD4",
       "name": "CT MAY HONG YUAN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH chế tạo may Hong Yuan Việt Nam",
@@ -122707,7 +122707,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX60",
+      "code": "03PAXD5",
       "name": "CTY HANMIFLEX",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH HANMIFLEX",
@@ -122734,7 +122734,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX63",
+      "code": "03PAXD6",
       "name": "CTY LIHIT LAB VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Lihit Lab Việt Nam",
@@ -122743,7 +122743,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX64",
+      "code": "03PAXD7",
       "name": "AKITA OIL SEAL VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Tại Cty - Cty TNHH Akita Oil Seal Việt Nam",
@@ -122752,7 +122752,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX65",
+      "code": "03PAXD8",
       "name": "GIAY NAN I VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Giày nan I Việt Nam",
@@ -122761,7 +122761,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX66",
+      "code": "03PAXD9",
       "name": "NAM CHAM SHIN ETSU X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Vật Liệu Nam Châm Shin-Etsu Việt Nam",
@@ -122779,7 +122779,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX70",
+      "code": "03PAXE0",
       "name": "CTY MEDIKIT VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho lưu giữ HH XNK. - Cty TNHH Medikit Việt nam",
@@ -122788,7 +122788,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX71",
+      "code": "03PAXE1",
       "name": "CTY AURORA ART X",
       "cuc": "Hải Phòng",
       "diadiem": "Nhà xưởng X2 - Cty TNHH Aurora Art",
@@ -122797,7 +122797,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX72",
+      "code": "03PAXE2",
       "name": "TOYOTA BOSHOKU HP X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Toyota Boshoku Hải Phòng",
@@ -122815,7 +122815,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX74",
+      "code": "03PAXE3",
       "name": "CTY FUJI SEIKO HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH FUJI SEIKO Việt Nam",
@@ -122824,7 +122824,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKX75",
+      "code": "03PAXE4",
       "name": "CTY RORZE ROBOTECH",
       "cuc": "Hải Phòng",
       "diadiem": "Kho kiểm hóa số 1 - Cty TNHH Rorze Robotech",
@@ -122833,7 +122833,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKZ01",
+      "code": "03PAZA0",
       "name": "CTY NU TRANG D-Q",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH nữ trang D&Q",
@@ -122842,7 +122842,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKZ02",
+      "code": "03PAZA1",
       "name": "CTY TNHH SINCHI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Sinchi Việt Nam",
@@ -122860,7 +122860,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKZ04",
+      "code": "03PAZA2",
       "name": "CTY CRYSTAL SWEATER",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Crystal Sweater Việt Nam",
@@ -122869,7 +122869,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKZ06",
+      "code": "03PAZA3",
       "name": "CTY CHUNG YANG FOODS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Chung Yang Foods Việt Nam",
@@ -122878,7 +122878,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKZ08",
+      "code": "03PAZA4",
       "name": "CTY TNHH LITE-ON VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LITE-ON Việt Nam",
@@ -122887,7 +122887,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03NKZ09",
+      "code": "03PAZA5",
       "name": "CTY KANSAI FELT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Kansai Felt (Việt Nam)",
@@ -123337,7 +123337,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAC74",
+      "code": "03PACR6",
       "name": "CTY NAKASHIMA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nakashima Việt Nam",
@@ -123346,7 +123346,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAC76",
+      "code": "03PACT4",
       "name": "CTY FONG HO C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH FONG H",
@@ -123355,7 +123355,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAC77",
+      "code": "03PACT9",
       "name": "CTY AURORA ART C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Aurora Art",
@@ -123364,7 +123364,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAC78",
+      "code": "03PACV0",
       "name": "HUADE HOLDINGS VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Huade Holdings Việt Nam",
@@ -123373,7 +123373,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAC79",
+      "code": "03PACV5",
       "name": "CTY LEAR VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Lear Việt Nam",
@@ -123382,7 +123382,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAC80",
+      "code": "03PACW2",
       "name": "CTY CHENG-V C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Cheng -V",
@@ -123391,7 +123391,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAC81",
+      "code": "03PACW5",
       "name": "LOP BRIDGESTONE C2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX lốp xe Bridgestone Việt Nam",
@@ -123400,7 +123400,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAC82",
+      "code": "03PACW9",
       "name": "DAU NHON IDEMITSU VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH dầu nhờn Idemisu Việt Nam",
@@ -123616,7 +123616,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PACBN",
+      "code": "03PACX7",
       "name": "CTY FU MINH VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ngành gỗ Fu Ming Việt Nam",
@@ -123643,7 +123643,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PACBY",
+      "code": "03PACY6",
       "name": "CTY V&L PACKAGING VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH V&L Parkaging",
@@ -124120,7 +124120,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PACF1",
+      "code": "03PACFU",
       "name": "CTY NHUA HANDE HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty nhựa Hande Hải Phòng",
@@ -124228,7 +124228,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PACPE",
+      "code": "03PACFE",
       "name": "CTY TNHH TSKA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TSKA",
@@ -124885,7 +124885,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PAZ04",
+      "code": "47D3Z43",
       "name": "CTY TNHH PETRONAS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Petronas (Việt Nam)",
@@ -126415,7 +126415,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PJCBG",
+      "code": "28CDCCJ",
       "name": "CTY FARADAY PRODUCTS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Faraday Products",
@@ -126541,7 +126541,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PJCCL",
+      "code": "28CDCH4",
       "name": "CTY JEIL JERSEY VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Jeil Jersey Vina",
@@ -127873,7 +127873,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC01",
+      "code": "28PLCBE",
       "name": "CTY TM TV HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm làm TTHQ ngoài CK - Cty CP TM và tiếp vận Hưng yên",
@@ -127882,7 +127882,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC03",
+      "code": "28PLC03",
       "name": "DIEN KHI JILI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Điện khí Jili Việt nam",
@@ -127891,7 +127891,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC04",
+      "code": "28PLC04",
       "name": "MAY MINH ANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH May Minh Anh",
@@ -127900,7 +127900,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC05",
+      "code": "28PLC05",
       "name": "XE MAY LIFAN JILI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty LD chế tạo phụ tùng xe gắn máy Lifan Jili",
@@ -127909,7 +127909,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC06",
+      "code": "28PLC06",
       "name": "DD QTE DAI LOAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Dinh dưỡng Quốc tế Đài Loan",
@@ -127918,7 +127918,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC08",
+      "code": "28PLC08",
       "name": "CTY MINH HIEU HY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Minh Hiếu Hưng Yên",
@@ -127927,7 +127927,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC09",
+      "code": "28PLC09",
       "name": "DAU QUANG MINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP dầu thực vật Quang Minh",
@@ -127936,7 +127936,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC10",
+      "code": "28PLC10",
       "name": "DIEN TU CANON VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Điện tử Canon Việt nam",
@@ -127945,7 +127945,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC11",
+      "code": "28PLC11",
       "name": "CTY CP ABC VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP ABC Việt Nam",
@@ -127954,7 +127954,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC12",
+      "code": "28PLC12",
       "name": "CTY MAI LAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Mai Lâm",
@@ -127963,7 +127963,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC13",
+      "code": "28PLC13",
       "name": "MAY TRE PHU MINH HY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Mây tre xuất khẩu Phú Minh Hưng Yên",
@@ -127972,7 +127972,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC14",
+      "code": "28PLC14",
       "name": "HAMATETSU VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hamatetsu Việt",
@@ -127981,7 +127981,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC15",
+      "code": "28PLC15",
       "name": "MAY LD KYUNG VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty may LD KYUNG Việt",
@@ -127990,7 +127990,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC16",
+      "code": "28PLC16",
       "name": "LD CT XE MAY LIFAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty LD chế tạo xe máy Lifan Việt nam",
@@ -127999,7 +127999,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC17",
+      "code": "28PLC17",
       "name": "CTY OCHIAI VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Ochiai Việt nam",
@@ -128008,7 +128008,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC18",
+      "code": "28PLC18",
       "name": "KAWAKIN CORE-TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Kawakin Core - Tech Việt Nam",
@@ -128017,7 +128017,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC19",
+      "code": "28PLC19",
       "name": "CTY CN SEIKO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp SEIKO Việt Nam",
@@ -128026,7 +128026,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC20",
+      "code": "28PLC20",
       "name": "CTY KYOCERA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Kyocera Việt Nam",
@@ -128035,7 +128035,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC22",
+      "code": "28PLC22",
       "name": "CTY TAE YANG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Tae Yang Việt nam",
@@ -128053,7 +128053,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC24",
+      "code": "28PLC24",
       "name": "CTY KOSAKA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Kosaka Việt Nam",
@@ -128062,7 +128062,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC25",
+      "code": "28PLC25",
       "name": "CTY 4P",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH 4P",
@@ -128071,7 +128071,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC26",
+      "code": "28PLC26",
       "name": "CTY DENYO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Denyo Việt nam",
@@ -128080,7 +128080,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC27",
+      "code": "28PLC27",
       "name": "CTY GIAY NGOC TE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Giầy Ngọc Tề",
@@ -128107,7 +128107,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC30",
+      "code": "28PLC30",
       "name": "GLOBAL SOURCENET",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty Global Sourcenet LTD",
@@ -128116,7 +128116,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC31",
+      "code": "28PLC31",
       "name": "CTY HAMADEN VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hamaden Việt nam",
@@ -128125,7 +128125,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC32",
+      "code": "28PLC32",
       "name": "CTY DORCO VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dorco Vina",
@@ -128134,7 +128134,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC33",
+      "code": "28PLC33",
       "name": "TBCN TOYOTA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thiết bị công nghiệp TOYOTA Việt Nam",
@@ -128143,7 +128143,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC34",
+      "code": "28PLC34",
       "name": "ONG THEP HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - CN Cty TNHH ống thép Hòa Phát",
@@ -128152,7 +128152,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC35",
+      "code": "28PLC35",
       "name": "CTY CP OTO TMT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP ô tô TMT",
@@ -128161,7 +128161,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC36",
+      "code": "28PLC36",
       "name": "HYUNDAI ALUMINUM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Hyundai Aluminum Vina",
@@ -128170,7 +128170,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC37",
+      "code": "28PLC37",
       "name": "CTY ICAM VIET NAM C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH ICAM Việt nam",
@@ -128179,7 +128179,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC38",
+      "code": "28PLC38",
       "name": "CTY NIKKISO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH NIKKISO Việt Nam",
@@ -128188,7 +128188,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC39",
+      "code": "28PLC39",
       "name": "PANASONIC APPLIANCES",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - CN Cty TNHH Panasonic Appliances Việt Nam tại Hưng Yên",
@@ -128197,7 +128197,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC41",
+      "code": "28PLC41",
       "name": "SEWS-COMPONENTS C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Sews-Components Việt Nam",
@@ -128206,7 +128206,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC42",
+      "code": "28PLC42",
       "name": "MAY TM MY HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP May và Thương mại Mỹ Hưng",
@@ -128215,7 +128215,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC43",
+      "code": "28PLC43",
       "name": "HOYA GLASS DISK VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hoya Glass Disk Việt Nam II",
@@ -128224,7 +128224,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC44",
+      "code": "28PLC44",
       "name": "PALFINGER MARINE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Ned Deck Việt Nam",
@@ -128233,7 +128233,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC45",
+      "code": "28PLC45",
       "name": "CTY NGOC DIEP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Ngọc Diệp",
@@ -128242,7 +128242,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC51",
+      "code": "28PLC51",
       "name": "CY NT HOA PHAT 1",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP nội thất Hoà Phát",
@@ -128251,7 +128251,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC52",
+      "code": "28PLC52",
       "name": "LIEN KET DT LIVABIN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH liên kết đầu tư LIVABIN",
@@ -128260,7 +128260,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC53",
+      "code": "28PLC53",
       "name": "CTY SXTM MINH NGOC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX và Thương mại Minh Ngọc",
@@ -128269,7 +128269,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC54",
+      "code": "28PLC54",
       "name": "CTYCP PTCN NONG THON",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP phát triển công nghệ nông thôn",
@@ -128278,7 +128278,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC55",
+      "code": "28PLC55",
       "name": "THUC AN CN PHAP VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP thức ăn chăn nuôi Pháp Việt",
@@ -128287,7 +128287,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC56",
+      "code": "28PLC56",
       "name": "HOYA GLASS DISK VNII",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hoya Glass Disk Việt Nam II",
@@ -128296,7 +128296,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC58",
+      "code": "28PLO04",
       "name": "CTY LAC HONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Lạc Hồng",
@@ -128305,7 +128305,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC59",
+      "code": "28PLC59",
       "name": "CTY AAB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH AAB",
@@ -128314,7 +128314,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC60",
+      "code": "28PLC60",
       "name": "CY NT HOA PHAT 2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP nội thất Hoà Phát",
@@ -128323,7 +128323,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC61",
+      "code": "28PLC61",
       "name": "CTY BAO HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Bảo Hưng",
@@ -128332,7 +128332,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC62",
+      "code": "28PLC62",
       "name": "CTY DTPT THAI DUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP đầu tư và phát triển Thái Dương",
@@ -128341,7 +128341,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC63",
+      "code": "28PLC63",
       "name": "CTY INOX HOA BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Inox Hòa Bình",
@@ -128350,7 +128350,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC64",
+      "code": "28PLC64",
       "name": "CTY AN CHI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH An Chi",
@@ -128359,7 +128359,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC65",
+      "code": "28PLC65",
       "name": "CTY D&CD NGOC KHANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dây và cáp điện Ngọc Khánh",
@@ -128368,7 +128368,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC66",
+      "code": "28PLC66",
       "name": "CTY DET NHUOM H.YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dệt và nhuộm Hưng Yên",
@@ -128377,7 +128377,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC67",
+      "code": "28PLC67",
       "name": "CTY DONG YANG E&P VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dong Yang E & P Việt Nam",
@@ -128386,7 +128386,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC68",
+      "code": "28PLC68",
       "name": "CTY PIC VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH PIC Việt Nam",
@@ -128395,7 +128395,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC69",
+      "code": "28PLC69",
       "name": "CTY PUYOUNG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Puyoung Việt Nam",
@@ -128404,7 +128404,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC70",
+      "code": "28PLC70",
       "name": "CTY SXTM HOA BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX thương mại Hòa Bình",
@@ -128413,7 +128413,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC71",
+      "code": "28PLC71",
       "name": "CTY SX&TM LAMY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX và thương mại Lamy",
@@ -128422,7 +128422,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC72",
+      "code": "28PLC72",
       "name": "CTY SHINDENGEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Shindengen",
@@ -128431,7 +128431,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC73",
+      "code": "28PLC73",
       "name": "CTY SOC VIET NAM C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SOC Việt Nam",
@@ -128440,7 +128440,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC74",
+      "code": "28PLC74",
       "name": "CTY TOKO VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Toko Việt Nam",
@@ -128449,7 +128449,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC75",
+      "code": "28PLC75",
       "name": "CTY VLDT SHINETSU C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vật liệu điện tử Shin-Etsu Việt Nam",
@@ -128458,7 +128458,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC76",
+      "code": "28PLC76",
       "name": "CTY VIET ANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Việt Anh",
@@ -128467,7 +128467,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC77",
+      "code": "28PLC77",
       "name": "CTY VIKOM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vikom",
@@ -128476,7 +128476,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC78",
+      "code": "28PLC78",
       "name": "CTY BEEAHN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty BEEAHN Việt Nam",
@@ -128485,7 +128485,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC79",
+      "code": "28PLC79",
       "name": "CT CP DTTM HUNG PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP đầu tư thương mại Hưng Phát",
@@ -128494,7 +128494,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC80",
+      "code": "28PLC80",
       "name": "CTY HUNG PHAT T&M",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may Hưng Phát T&M",
@@ -128503,7 +128503,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC81",
+      "code": "28PLC81",
       "name": "CTY MAY DV HUNG LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may và dịch vụ Hưng Long",
@@ -128512,7 +128512,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC82",
+      "code": "28PLC82",
       "name": "CTY PHU HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Phú Hưng",
@@ -128521,7 +128521,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC83",
+      "code": "28PLC83",
       "name": "CTY TIEN HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Tiên Hưng",
@@ -128530,7 +128530,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC84",
+      "code": "02PJW44",
       "name": "CTY VINH THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Vĩnh Thành",
@@ -128539,7 +128539,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC86",
+      "code": "28PLC86",
       "name": "CTY GIAY TIEN THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH giấy Tiến Thành",
@@ -128548,7 +128548,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC87",
+      "code": "28PLCAV",
       "name": "CTY HANESBRANDS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hanesbrands Việt Nam",
@@ -128557,7 +128557,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC88",
+      "code": "28PLC88",
       "name": "CTY HANSUNG HARAM VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hansung Haram Việt Nam",
@@ -128566,7 +128566,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC89",
+      "code": "28PLZ22",
       "name": "CTY JNC FILTER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH JNC Filter Việt Nam",
@@ -128575,7 +128575,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC90",
+      "code": "28PLC90",
       "name": "CTY SMART SHIRT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may mặc dệt kim Smart Shirt (vIệt Nam)",
@@ -128584,7 +128584,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC91",
+      "code": "28PLC91",
       "name": "CTY NGOC THIEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Ngọc Thiên",
@@ -128593,7 +128593,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC92",
+      "code": "28PLC92",
       "name": "CTY QUANG DUC PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Quảng Đức Phong",
@@ -128602,7 +128602,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC93",
+      "code": "28PLC93",
       "name": "CTY TAKAGI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Takagi Việt Nam",
@@ -128611,7 +128611,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC94",
+      "code": "28PLC94",
       "name": "CTY NHAT QUANG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thép Nhật Quang",
@@ -128620,7 +128620,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC96",
+      "code": "28PLC96",
       "name": "CTY DAY&MAY HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Đay và May Hưng Yên",
@@ -128629,7 +128629,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC97",
+      "code": "28PLC97",
       "name": "CTY CP DUC THANG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Đức Thắng",
@@ -128638,7 +128638,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLC98",
+      "code": "28PLC98",
       "name": "CTY GG VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH GG Việt Nam",
@@ -128647,7 +128647,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAB",
+      "code": "28PLCAB",
       "name": "CTY LINEA AQUA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Linea Aqua Việt Nam",
@@ -128656,7 +128656,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAC",
+      "code": "28PLCAC",
       "name": "CTY THIENSON HUNGYEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Thiên Sơn Hưng Yên",
@@ -128665,7 +128665,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAD",
+      "code": "28PLCAD",
       "name": "CTY RODAX VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Rodax Việt Nam",
@@ -128674,7 +128674,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAF",
+      "code": "28PLCAF",
       "name": "CTY MAY MINH ANH KC",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần may Minh Anh Khoái Châu",
@@ -128683,7 +128683,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAG",
+      "code": "28PLCAG",
       "name": "CT MITSUBA M TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Mitsuba M-Tech Việt Nam - Chi nhánh Hưng Yên",
@@ -128692,7 +128692,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAH",
+      "code": "28PLCAH",
       "name": "CTY TOKYO KEISO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH TOKYO KEISO Việt Nam",
@@ -128701,7 +128701,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAJ",
+      "code": "28PLCAJ",
       "name": "CTY MTV TON HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MTV Tôn Hòa Phát",
@@ -128710,7 +128710,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAK",
+      "code": "28PLCAK",
       "name": "CTY NHOM NGOC DIEP",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty CP Nhôm Ngọc Diệp",
@@ -128719,7 +128719,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAL",
+      "code": "28PLCAL",
       "name": "CTY DAIKIN AIR COND",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Chi nhánh Hưng Yên - Công ty CP Daikin Air Conditioning (Việt Nam)",
@@ -128728,7 +128728,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAM",
+      "code": "28PLCAM",
       "name": "THAI THONG HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Thái Thông Hưng Yên",
@@ -128737,7 +128737,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAP",
+      "code": "28PLCAP",
       "name": "CTY THEP NAM PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP thương mại và dịch vụ thép Nam Phát",
@@ -128746,7 +128746,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAQ",
+      "code": "28PLCAQ",
       "name": "CTY KET CAU THEP 568",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH kết cấu thép 568",
@@ -128755,7 +128755,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAU",
+      "code": "28PLCAU",
       "name": "CT ASAHI KASEI AD VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ASAHI KASEI ADVANCE Việt Nam",
@@ -128764,7 +128764,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAV",
+      "code": "28PLCAV",
       "name": "CTY HANESBRANDS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Hanesbrands Việt Nam",
@@ -128773,7 +128773,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAW",
+      "code": "28PLCAW",
       "name": "SEWS COMPONENTS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SEWS COMPONENTS Việt Nam",
@@ -128782,7 +128782,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCAY",
+      "code": "28PLCAY",
       "name": "PIONEER ELASTIC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Pioneer Elastic Việt Nam",
@@ -128791,7 +128791,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB0",
+      "code": "28PLCB0",
       "name": "CTY MAY TM TIEN LU",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may và thương mại Tiên Lữ",
@@ -128800,7 +128800,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB1",
+      "code": "28PLCB1",
       "name": "CTY CP OD TOAN PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP ống đồng Toàn Phát",
@@ -128809,7 +128809,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB3",
+      "code": "28PLCB3",
       "name": "CTY DVNN VAN SON",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dịch vụ nông nghiệp Văn Sơn",
@@ -128818,7 +128818,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB4",
+      "code": "28PLCB4",
       "name": "CTY TM PHU HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thương mại Phú Hưng",
@@ -128827,7 +128827,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB5",
+      "code": "28PLCB5",
       "name": "WASSENBURG MEDICAL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Wassenburg Medical Việt Nam",
@@ -128836,7 +128836,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB6",
+      "code": "28PLCB6",
       "name": "CTY CP NHUA HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP nhựa Hưng Yên",
@@ -128845,7 +128845,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB7",
+      "code": "28PLCB7",
       "name": "CTY CP MAY PHO HIEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty cổ phần may Phố Hiến",
@@ -128854,7 +128854,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB8",
+      "code": "28PLZ03",
       "name": "CTY NHUA TAN PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Nhựa Tân Phong",
@@ -128863,7 +128863,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCB9",
+      "code": "28PLCB9",
       "name": "CTY GIA ANH HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Gia Anh Hưng Yên",
@@ -128872,7 +128872,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBA",
+      "code": "28PLCBA",
       "name": "CTY SX ITO VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH sản xuất Ito Việt Nam",
@@ -128881,7 +128881,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBB",
+      "code": "28PLCBB",
       "name": "CT C&K COMPONENTS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH C&K Components Việt Nam",
@@ -128890,7 +128890,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBC",
+      "code": "28PLCBC",
       "name": "DET MAY LEE HING VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dệt may Lee Hing Việt Nam",
@@ -128899,7 +128899,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBD",
+      "code": "28PLCBD",
       "name": "CTY MEKTEC MANUFACT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Mektec Manufacturing (Việt Nam)",
@@ -128908,7 +128908,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBE",
+      "code": "28PLCBE",
       "name": "CTY TM TV HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP thương mại và tiếp vận Hưng Yên",
@@ -128917,7 +128917,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBG",
+      "code": "28PLCBG",
       "name": "CT YUSUNG ELECT VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Yusung Electronics Vina",
@@ -128926,7 +128926,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBH",
+      "code": "28PLCBH",
       "name": "CTY HAIXIN VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vật liệu mới Haixin Việt Nam",
@@ -128935,7 +128935,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBL",
+      "code": "28PLCBL",
       "name": "REGINA MIRACLE IN HY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Regina Miracle International Hưng Yên",
@@ -128944,7 +128944,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBM",
+      "code": "28PLCBM",
       "name": "DET NHUOM JASAN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dệt nhuộm Jasan (Việt Nam)",
@@ -128953,7 +128953,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCBN",
+      "code": "28PLCBN",
       "name": "ONG THEP MINH NGOC",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Ống thép Minh Ngọc",
@@ -128962,7 +128962,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCD1",
+      "code": "28PLCD1",
       "name": "CTY JP CORELEX VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH JP Corelex (Việt Nam)",
@@ -128971,7 +128971,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCD2",
+      "code": "28PLCD2",
       "name": "SX PC THAI DUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP sản xuất thiết bị PCCC Thái Dương",
@@ -128980,7 +128980,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCD3",
+      "code": "28PLCD3",
       "name": "CTY LIXIL VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Lixil Việt Nam",
@@ -128989,7 +128989,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE0",
+      "code": "28PLCE0",
       "name": "CTY BAO BI VIET HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty TNHH bao bì Việt Hưng",
@@ -128998,7 +128998,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE1",
+      "code": "28PLCE1",
       "name": "CTY CN CHINH DAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty TNHH công nghiệp Chính Đại",
@@ -129007,7 +129007,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE2",
+      "code": "28PLCE2",
       "name": "CT PALFINGER BOATS",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Palfinger Boats Việt Nam",
@@ -129016,7 +129016,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE4",
+      "code": "28PLCE4",
       "name": "CT OTO DONG PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH ô tô Đông Phong",
@@ -129025,7 +129025,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE5",
+      "code": "28PLCE5",
       "name": "CT MTV THEP HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH một thành viên thép Hòa Phát",
@@ -129034,7 +129034,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE6",
+      "code": "28PLCE6",
       "name": "CTY SUNG WON VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Sung Won Vina",
@@ -129043,7 +129043,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE7",
+      "code": "28PLCE7",
       "name": "CTY THEP CAN HOAPHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH thép cán nguội Hòa Phát",
@@ -129052,7 +129052,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE8",
+      "code": "28PLCE8",
       "name": "CTY YOTSUGI VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Yotsugi Việt Nam",
@@ -129061,7 +129061,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCE9",
+      "code": "28PLCE9",
       "name": "LEONG HUP FEEDMILL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Leong Hup Feedmill Việt Nam",
@@ -129070,7 +129070,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF0",
+      "code": "28PLCF0",
       "name": "CTY EIKODO VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Eikodo Việt Nam",
@@ -129079,7 +129079,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF2",
+      "code": "28PLCF2",
       "name": "VATLIEUMOI HAIRONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vật liệu mới HAIRONG",
@@ -129088,7 +129088,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF3",
+      "code": "28PLCF3",
       "name": "YOKOWO ELECTRONIC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Yokowo Electronics Việt Nam",
@@ -129097,7 +129097,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF4",
+      "code": "28PLCF4",
       "name": "GIAY MAX FORTUNE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty sản phẩm giấy Max Fortune VN",
@@ -129106,7 +129106,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF5",
+      "code": "28PLCF5",
       "name": "CTY TM SX HUNG THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần thương mại, sản xuất và xuất nhập khẩu Hưng Thịnh",
@@ -129115,7 +129115,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF6",
+      "code": "28PLCF6",
       "name": "CT DIEN TU VIET NHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH điện tử Việt Nhật",
@@ -129124,7 +129124,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF7",
+      "code": "28PLCF7",
       "name": "CTY YICHANG VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vật liệu mới Yichang Việt Nam",
@@ -129133,7 +129133,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF8",
+      "code": "28PLCF8",
       "name": "CTY TD THEP POSHACO",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần Tập đoàn thép Poshaco",
@@ -129142,7 +129142,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCF9",
+      "code": "28PLCF9",
       "name": "CTY THIET BI LIOA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thiết bị điện Lioa",
@@ -129151,7 +129151,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCG1",
+      "code": "28PLCG1",
       "name": "CTY CN MT LIHUA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ môi trường Lihua (Việt Nam)",
@@ -129160,7 +129160,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCG2",
+      "code": "28PLCG2",
       "name": "XINTAI ALUMINUM VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH XINTAI ALUMINUM Việt Nam",
@@ -129169,7 +129169,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCG3",
+      "code": "28PLCG3",
       "name": "CTY NHUA HUNG PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH sản xuất thương mại và dịch vụ nhựa Hưng Phát",
@@ -129178,7 +129178,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCG4",
+      "code": "28PLCG4",
       "name": "CTY CP VINAUSTEEL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty Cổ phần VINAUSTEEL",
@@ -129187,7 +129187,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLCPL",
+      "code": "28PLCPL",
       "name": "HQ HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Hưng Yên quản lý",
@@ -129196,7 +129196,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO01",
+      "code": "28PLO01",
       "name": "CTY AUSFEED HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá2 - Cty TNHH Austfeed Hưng Yên",
@@ -129205,7 +129205,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO02",
+      "code": "28PLO02",
       "name": "CTY HA DUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Hà Dũng",
@@ -129214,7 +129214,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO03",
+      "code": "28PLO03",
       "name": "CTY AUSFEED VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá1 - Cty CP Austfeed Việt Nam",
@@ -129223,7 +129223,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO04",
+      "code": "28PLO04",
       "name": "CTY LAC HONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Lạc Hồng",
@@ -129232,7 +129232,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO05",
+      "code": "28PLO05",
       "name": "CN CARGILL HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kho, bãi bảo quản hàng hoá - CN Cty TNHH Cargill Việt Nam tại Hưng Yên",
@@ -129241,7 +129241,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO06",
+      "code": "28PLO06",
       "name": "CN ONG THEP HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kho, bãi bảo quản hàng hoá - CN Cty TNHH ống thép Hòa Phát",
@@ -129250,7 +129250,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO07",
+      "code": "28PLO07",
       "name": "CTY ABC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kho, bãi bảo quản hàng hoá - Cty CP ABC Việt Nam",
@@ -129259,7 +129259,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO08",
+      "code": "28PLO08",
       "name": "CTY TACN THAI DUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kho, bãi bảo quản hàng hoá - Cty CP thức ăn chăn nuôi Thái Dương",
@@ -129268,7 +129268,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLO09",
+      "code": "28PLO09",
       "name": "CTY TM HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "",
@@ -129277,8 +129277,8 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLOZZ",
-      "name": "DIEM LUU HH XK 03PL",
+      "code": "28PLOZZ",
+      "name": "DIEM LUU HH XK 28PL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng XK Hưng Yên",
       "address": "",
@@ -129286,7 +129286,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLW01",
+      "code": "28PLW01",
       "name": "KNQ KLN LOGISTICS HY",
       "cuc": "Hải Phòng",
       "diadiem": "Kho ngoại quan - Cty TNHH KLN Integrated Logistics (Hưng Yên)",
@@ -129295,7 +129295,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLW02",
+      "code": "28PLW02",
       "name": "TIEP VAN THANG LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Kho ngoại quan - Cty TNHH Tiếp Vận thăng long",
@@ -129304,7 +129304,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLW03",
+      "code": "28PLW03",
       "name": "KNQ CTY SEBANG VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SeBang Vina",
@@ -129313,7 +129313,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX01",
+      "code": "28PLX01",
       "name": "MIZUNOPRECISI PARTS",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MIZUNOPRECISION PARTS VN",
@@ -129322,7 +129322,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX02",
+      "code": "28PLX02",
       "name": "CTY AKIYAMA-SC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH AKIYAMA-SC VN",
@@ -129331,7 +129331,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX03",
+      "code": "28PLX03",
       "name": "CTY CN SANWA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CN SANWA VN",
@@ -129340,7 +129340,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX04",
+      "code": "28PLX04",
       "name": "CTY CORONA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CORONA VN",
@@ -129349,7 +129349,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX05",
+      "code": "28PLX05",
       "name": "CTY DENYO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Denyo Việt nam",
@@ -129358,7 +129358,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX06",
+      "code": "28PLX06",
       "name": "DIEN TU CANON VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Điện tử Canon Việt nam",
@@ -129367,7 +129367,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX07",
+      "code": "28PLX07",
       "name": "DROSSAPHARM VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Drossapharm (Việt Nam)",
@@ -129376,7 +129376,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX08",
+      "code": "28PLX08",
       "name": "FANCY CREATION VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Fancy Creation Việt Nam",
@@ -129385,7 +129385,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX09",
+      "code": "28PLX09",
       "name": "CTY HAMADEN VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hamaden Việt nam",
@@ -129394,7 +129394,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX10",
+      "code": "28PLX10",
       "name": "HOYA GLASS DISK VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hoya Glass Disk Việt Nam II",
@@ -129403,7 +129403,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX11",
+      "code": "28PLX11",
       "name": "CTY ICAM VIET NAM X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ICAM Việt nam",
@@ -129412,7 +129412,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX12",
+      "code": "28PLX12",
       "name": "CTY KOSAKA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Kosaka Việt Nam",
@@ -129421,7 +129421,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX13",
+      "code": "28PLX13",
       "name": "CTY KYOCERA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Kyocera Việt Nam",
@@ -129430,7 +129430,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX14",
+      "code": "28PLX14",
       "name": "KYOTO BIKEN HN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Kyoto Biken Hà Nội Laboratories",
@@ -129439,7 +129439,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX15",
+      "code": "28PLX15",
       "name": "CTY MG PLASTIC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MG Plastic Việt Nam",
@@ -129448,7 +129448,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX16",
+      "code": "28PLX16",
       "name": "CTY MIKASA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MIKASA Việt Nam",
@@ -129457,7 +129457,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX18",
+      "code": "28PLX18",
       "name": "CTY NIKKISO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH NIKKISO Việt Nam",
@@ -129466,7 +129466,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX19",
+      "code": "28PLX19",
       "name": "CTY OCHIAI VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Ochiai Việt nam",
@@ -129475,7 +129475,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX20",
+      "code": "28PLX20",
       "name": "SEWS-COMPONENTS X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Sews-Components Việt Nam",
@@ -129484,7 +129484,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX21",
+      "code": "28PLX21",
       "name": "CTY SHINEI SEIKO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Shinei Seiko Việt Nam",
@@ -129493,7 +129493,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX22",
+      "code": "28PLX22",
       "name": "CTY SHINJO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHINJO Việt Nam",
@@ -129502,7 +129502,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX23",
+      "code": "28PLX23",
       "name": "CTY SHOEI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHOEI Việt Nam",
@@ -129511,7 +129511,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX24",
+      "code": "28PLX24",
       "name": "CTY SOC VIET NAM X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SOC Việt Nam",
@@ -129520,7 +129520,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX25",
+      "code": "28PLX25",
       "name": "TBCN TOYOTA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Thiết bị công nghiệp TOYOTA Việt Nam",
@@ -129529,7 +129529,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX26",
+      "code": "28PLX26",
       "name": "CTY VLDT SHINETSU X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Vật Liệu Điện Tử SHIN-ETSU Việt Nam",
@@ -129538,7 +129538,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX27",
+      "code": "28PLX27",
       "name": "CTY VIETINAK",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH VIETINAK",
@@ -129547,7 +129547,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX28",
+      "code": "28PLX28",
       "name": "CTY CN SEICO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp Seico",
@@ -129556,7 +129556,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX29",
+      "code": "28PLX29",
       "name": "MITSUBISHI E FP VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Mitshubishi Electric FP Automation Viêt nam",
@@ -129565,7 +129565,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX30",
+      "code": "28PLX30",
       "name": "CTY NIHON LAMY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty CP Nihon Lamy VN",
@@ -129574,7 +129574,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX31",
+      "code": "28PLX31",
       "name": "BAO BI TRI WALL VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Bao bì Tri - Wall Vin",
@@ -129583,7 +129583,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX32",
+      "code": "28PLX32",
       "name": "CTY CAO SU YAMATO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Cao Su Yamato VN",
@@ -129592,7 +129592,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX33",
+      "code": "28PLX33",
       "name": "CTY CN SEIKO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp SEIKO Việt Nam",
@@ -129601,7 +129601,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX34",
+      "code": "28PLX34",
       "name": "DAU NOI DT KYOCERA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đầu Nối Điện Tử Kyocera VN",
@@ -129610,7 +129610,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX35",
+      "code": "28PLX35",
       "name": "CTY HIRAKAWA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hirakawa VN",
@@ -129619,7 +129619,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX36",
+      "code": "28PLX36",
       "name": "CTY SHINEI CORONA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Shinei Corona VN",
@@ -129628,7 +129628,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLX37",
+      "code": "28PLX37",
       "name": "CTY SOLDER COAT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Solder Coat VN",
@@ -129637,7 +129637,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ01",
+      "code": "28PLZ01",
       "name": "CTY GOM SU KUM-HO",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty gốm sứ KUM - HO",
@@ -129646,7 +129646,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ02",
+      "code": "28PLZ02",
       "name": "CT ACECOOK VN TAI HY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Acecook Việt Nam/ Chi nhánh Công ty CP Acecook Việt Nam tại Hưng Yên",
@@ -129655,7 +129655,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ03",
+      "code": "28PLZ03",
       "name": "CTY NHUA TAN PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP nhựa Tân Phong",
@@ -129664,7 +129664,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ04",
+      "code": "28PLZ04",
       "name": "CTY SXXNK THANH HA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP sản xuất xuất nhập khẩu Thanh Hà",
@@ -129673,7 +129673,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ05",
+      "code": "28PLZ05",
       "name": "CTY DET MAY THYGESEN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dệt may Thygesen Việt Nam",
@@ -129682,7 +129682,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ06",
+      "code": "28PLZ06",
       "name": "CT TNHH CK VIET NHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cơ Khí Việt Nhật",
@@ -129691,7 +129691,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ07",
+      "code": "28PLZ07",
       "name": "CTY CP XK VIET HAN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần xuất khẩu Việt Hàn",
@@ -129700,7 +129700,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ08",
+      "code": "28PLZ08",
       "name": "CTY STAVIAN HOA CHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần STAVIAN Hóa Chất",
@@ -129709,7 +129709,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ09",
+      "code": "28PLZ09",
       "name": "CT MAYTHEU KHAI HOAN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH may thêu Khải Hoàn",
@@ -129718,7 +129718,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ10",
+      "code": "28PLZ10",
       "name": "CTY TNHH ANH HONG",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Ánh Hồng",
@@ -129727,7 +129727,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ11",
+      "code": "28PLZ11",
       "name": "CT MTV KOSEI QUOC TE",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH một thành viên Kosei quốc tế",
@@ -129736,7 +129736,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ12",
+      "code": "28PLZ12",
       "name": "CTY CPTM THANH ANH",
       "cuc": "Hải Phòng",
       "diadiem": "Cty CP thương mại Thanh Anh",
@@ -129745,7 +129745,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ13",
+      "code": "28PLZ13",
       "name": "CTY TM-DV HOA AN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH thương mại và dịch vụ Hòa An",
@@ -129754,7 +129754,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ14",
+      "code": "28PLZ14",
       "name": "CTY RONG DONG DUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH xuất nhập khẩu Rồng Đông Dương",
@@ -129763,7 +129763,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ15",
+      "code": "28PLZ15",
       "name": "CTY WATER CONTROL VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Corrosion & Water - Control Việt Nam",
@@ -129772,7 +129772,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ17",
+      "code": "28PLZ26",
       "name": "CTY KT-TM BAN MAI",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH kỹ thuật và thương mại Ban Mai",
@@ -129781,7 +129781,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ18",
+      "code": "28PLZ27",
       "name": "CT TNHH JMS VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH JMS Việt Nam",
@@ -129790,7 +129790,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ20",
+      "code": "28PLZ20",
       "name": "CTY TNHH MSK VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH MSK Vina",
@@ -129799,7 +129799,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ21",
+      "code": "28PLZ21",
       "name": "CTY DVTM NGHIA NGHIA",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH sản xuất và dịch vụ thương mại Nghĩa Nghĩa",
@@ -129808,7 +129808,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ22",
+      "code": "28PLZ22",
       "name": "CTY JNC FILTER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH JNC Filter Việt Nam",
@@ -129817,7 +129817,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ23",
+      "code": "28PLZ23",
       "name": "TCT MAY HUNGYEN-CTCP",
       "cuc": "Hải Phòng",
       "diadiem": "Tổng công ty May Hưng Yên - Công ty cổ phần",
@@ -129826,7 +129826,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ24",
+      "code": "28PLZ24",
       "name": "CTY CP MAY PHU DU",
       "cuc": "Hải Phòng",
       "diadiem": "Cty CP may Phú Dụ",
@@ -129835,7 +129835,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ26",
+      "code": "28PLZ26",
       "name": "CTY KT-TM BAN MAI",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH kỹ thuật và thương mại Ban Mai",
@@ -129844,7 +129844,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ27",
+      "code": "28PLZ27",
       "name": "CT TNHH JMS VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH JMS Việt Nam",
@@ -129853,7 +129853,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ28",
+      "code": "28PLZ28",
       "name": "CTY TEA YANG HN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Tea Yang Hà Nội",
@@ -129862,7 +129862,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ29",
+      "code": "28PLZ29",
       "name": "CTY SXTM HUONG LINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SXTM Hương Linh",
@@ -129871,7 +129871,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ30",
+      "code": "28PLZ30",
       "name": "CTY KTC HA NOI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH KTC Hà Nội",
@@ -129880,7 +129880,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ32",
+      "code": "28PLZ32",
       "name": "CTY UNITEX FASHION",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Unitex Fashion",
@@ -129889,7 +129889,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ33",
+      "code": "28PLZ33",
       "name": "CNCT TAP PHAM SAIGON",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty CP ĐT và TM Tạp phẩm Sài Gòn tại Hà Nội",
@@ -129898,7 +129898,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ34",
+      "code": "28PLZ34",
       "name": "CTY KINH DO MIEN BAC",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH một thành viên Kinh Đô Miền Bắc",
@@ -129907,7 +129907,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ35",
+      "code": "28PLZ35",
       "name": "CTY YSD VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH YSD Việt Nam",
@@ -129916,7 +129916,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ36",
+      "code": "28PLZ36",
       "name": "CTY WORLD MOLD TECH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH World Mold Tech",
@@ -129925,7 +129925,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ37",
+      "code": "28PLZ37",
       "name": "CTY DT-PT CN AN DINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Đầu tư và Phát triển công nghệ An Đình",
@@ -129934,7 +129934,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ38",
+      "code": "28PLZ38",
       "name": "CTY SX-TM NHAT HOA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SX và TM Nhật Hoa",
@@ -129943,7 +129943,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ39",
+      "code": "28PLZ39",
       "name": "CT TPXK TRUNG SON HY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Thực phẩm Xuất khẩu Trung Sơn Hưng Yên",
@@ -129952,7 +129952,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ40",
+      "code": "28PLZ40",
       "name": "CTY CN-TM HAI HA",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH công nghiệp và thương mại Hải Hà",
@@ -129961,7 +129961,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ41",
+      "code": "28PLZ41",
       "name": "CTY SXDT-TM TAAD VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH sản xuất đầu tư và Thương mại TAAD Việt Nam",
@@ -129970,7 +129970,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ42",
+      "code": "28PLZ42",
       "name": "CTY TNHH SUNTEX",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Suntex",
@@ -129979,7 +129979,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ43",
+      "code": "28PLZ43",
       "name": "CTCP DT-PT BACH VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty Cổ phần đầu tư và phát triển Bách Việt",
@@ -129988,7 +129988,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ44",
+      "code": "28PLZ44",
       "name": "CTY CP MAY HNH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần may HNH",
@@ -129997,7 +129997,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ45",
+      "code": "28PLZ45",
       "name": "CTCP MAY 2 HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May II Hưng Yên",
@@ -130006,7 +130006,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ46",
+      "code": "28PLZ46",
       "name": "CNCT NHUA ANPHU VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty TNHH SX và TM Nhựa An Phú Việt tại Hưng Yên",
@@ -130015,7 +130015,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ47",
+      "code": "28PLZ47",
       "name": "CT CS THINH VUONG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MTV Cuộc sống Thịnh vượng VN",
@@ -130024,7 +130024,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ48",
+      "code": "28PLZ48",
       "name": "CT TOPY FASTENERS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TOPY FASTENERS VN",
@@ -130033,7 +130033,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ49",
+      "code": "28PLZ49",
       "name": "CTY CDTDH THAI HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cơ điện tự động hóa Thái Hưng",
@@ -130042,7 +130042,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ50",
+      "code": "28PLZ50",
       "name": "CTY TATSUMI SEIKO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TATSUMI SEIKO VN",
@@ -130051,7 +130051,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ51",
+      "code": "28PLZ51",
       "name": "CTY MAY XK AN BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May Xuất Khẩu An Bình",
@@ -130060,7 +130060,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ52",
+      "code": "28PLZ52",
       "name": "CTY YURA CORPOR VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Yura Corporation Vina",
@@ -130069,7 +130069,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ53",
+      "code": "28PLZ53",
       "name": "CTY TNHH PHUC THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Phúc Thịnh",
@@ -130078,7 +130078,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ54",
+      "code": "28PLZ54",
       "name": "CTY TNHH NGAN HA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Ngân Hà",
@@ -130087,7 +130087,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ55",
+      "code": "28PLZ55",
       "name": "CTCP TM-DT FORIO",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Thương mại và Đầu tư Forio",
@@ -130096,7 +130096,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ56",
+      "code": "28PLZ56",
       "name": "CTY KEIHIN VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Keihin Việt Nam",
@@ -130105,7 +130105,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ57",
+      "code": "28PLZ57",
       "name": "CTY TNHH SX BANDO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Sản Xuất BANDO (Việt Nam)",
@@ -130114,7 +130114,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ58",
+      "code": "28PLZ58",
       "name": "CTY CONG DONG 18/4",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cộng đồng 18/4",
@@ -130123,7 +130123,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ59",
+      "code": "28PLZ59",
       "name": "CT KYOTO BIKEN HANOI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Kyoto Biken Hà Nội Laboratories",
@@ -130132,7 +130132,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ60",
+      "code": "28PLZ60",
       "name": "CTCP MAY KIM DONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May Kim Động",
@@ -130141,7 +130141,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ61",
+      "code": "28PLZ61",
       "name": "CTY TNHH Y-I",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Y&I",
@@ -130150,7 +130150,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ62",
+      "code": "28PLZ62",
       "name": "CTY TNHH BX BUNKA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH BX BUNKA Việt Nam",
@@ -130159,7 +130159,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ63",
+      "code": "28PLZ63",
       "name": "CTCP MAY HO GUOM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May Hồ Gươm",
@@ -130168,7 +130168,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ64",
+      "code": "28PLZ64",
       "name": "CTY TNHH RIXIN GROUP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH RIXIN Group",
@@ -130177,7 +130177,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ65",
+      "code": "28PLZ65",
       "name": "CTCP KS-TM VQB",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP tập đoàn khoáng sản và thương mại VQB",
@@ -130186,7 +130186,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ66",
+      "code": "28PLZ66",
       "name": "CT DET MAY NAM THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Dệt May Nam Thanh",
@@ -130195,7 +130195,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ67",
+      "code": "28PLZ67",
       "name": "CTY TM-SX TUAN MINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thương mại và sản xuất Tuấn Minh",
@@ -130204,7 +130204,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ68",
+      "code": "28PLZ68",
       "name": "CTY DT TUAN MINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Đầu tư Tuấn Minh",
@@ -130213,7 +130213,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ69",
+      "code": "28PLZ69",
       "name": "CTCP SX-XNK PACKEXIM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP SX và XNK Bao Bì (PACKEXIM)",
@@ -130222,7 +130222,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ70",
+      "code": "28PLZ70",
       "name": "CTY SX-XNK BAO BI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SX và XNK Bao Bì",
@@ -130231,7 +130231,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ71",
+      "code": "28PLZ71",
       "name": "CTCP MAY XK AN BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May XK An Bình",
@@ -130240,7 +130240,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ72",
+      "code": "28PLZ72",
       "name": "CTY YOUNGONE HY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Youngone Hưng Yên",
@@ -130249,7 +130249,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ73",
+      "code": "28PLZ73",
       "name": "CTY CKCX DING HONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cơ Khí chính xác DING HONG",
@@ -130258,7 +130258,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ74",
+      "code": "28PLZ74",
       "name": "CTY TBD LIEN GIA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thiết bị điện Liên Gia",
@@ -130267,7 +130267,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ75",
+      "code": "28PLZ75",
       "name": "CNCT COATS PHONG PHU",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty TNHH Coats Phong Phú",
@@ -130276,7 +130276,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ76",
+      "code": "28PLZ76",
       "name": "CTY VLN NHAT QUANG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH một thành viên vật liệu nhiệt Nhật Quang",
@@ -130285,7 +130285,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ77",
+      "code": "28PLZ77",
       "name": "CNCT NIPPON SANSO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần Nippon Sanso Việt Nam chi nhánh Hà Nội",
@@ -130294,7 +130294,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "03PLZ78",
+      "code": "28PLZ78",
       "name": "CT PHU KIEN-NHA THEP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Phụ kiện và Nhà Thép Nhất",
@@ -130906,7 +130906,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "10BBC10",
+      "code": "43NGV63",
       "name": "CTY TNHH BAN MAI",
       "cuc": "Hà Giang",
       "diadiem": "Cty TNHH Ban Mai",
@@ -132121,7 +132121,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "11BEG01",
+      "code": "02PJW43",
       "name": "CTY VIET LONG",
       "cuc": "Cao Bằng",
       "diadiem": "Kho, bãi lưu giữ hàng hóa - Cty TNHH Việt Long",
@@ -132382,7 +132382,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "11PKC12",
+      "code": "18PKC12",
       "name": "CTY SX AN TRUONG SON",
       "cuc": "Cao Bằng",
       "diadiem": "Công ty TNHH sản xuất An Trường Sơn",
@@ -132391,7 +132391,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "11PKC13",
+      "code": "18PKC13",
       "name": "HOP TAC XA HAU NINH",
       "cuc": "Cao Bằng",
       "diadiem": "Hợp tác xã Hậu Ninh",
@@ -132400,7 +132400,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "11PKGPK",
+      "code": "18PKGPK",
       "name": "HQ BAC KAN CB",
       "cuc": "Cao Bằng",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Bắc Kạn quản lý",
@@ -132508,7 +132508,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "12B2GB2",
+      "code": "12B1GB3",
       "name": "DOI TT HUOI PUOC",
       "cuc": "Điện Biên",
       "diadiem": "Địa điểm tập kết hàng do Đội Thủ tục Huổi Puốc quản lý",
@@ -132562,7 +132562,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "12BEGBE",
+      "code": "27BEGBE",
       "name": "HQCK LONG SAP DB",
       "cuc": "Điện Biên",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Lóng Sập quản lý",
@@ -136522,7 +136522,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2C02",
+      "code": "18B1C04",
       "name": "NHIET DIEN AN KHANH",
       "cuc": "Bắc Ninh",
       "diadiem": "Địa điểm kiểm tra - Cty CP Nhiệt điện An Khánh",
@@ -136531,7 +136531,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2C04",
+      "code": "18B1C05",
       "name": "CTY CB KS NUI PHAO",
       "cuc": "Bắc Ninh",
       "diadiem": "Chân công trình - Cty khai thác chế biến khoáng sản Núi Pháo",
@@ -136567,7 +136567,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2Z01",
+      "code": "18B1Z33",
       "name": "DNTN TRUNG THANH",
       "cuc": "Bắc Ninh",
       "diadiem": "DNTN Trung Thành",
@@ -136576,7 +136576,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2Z02",
+      "code": "18B1Z34",
       "name": "CTY CP LOGISTICS ASG",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty cổ phần Logistics ASG",
@@ -136585,7 +136585,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2Z03",
+      "code": "18B1Z35",
       "name": "CT TNHH SAMSUNG TN",
       "cuc": "Bắc Ninh",
       "diadiem": "Cty TNHH Samsung Electronics Việt Nam Thái Nguyên",
@@ -136594,7 +136594,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2Z04",
+      "code": "18B1Z36",
       "name": "CTY CPCK PHO YEN",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty cổ phần cơ khí Phổ Yên",
@@ -136603,7 +136603,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2Z05",
+      "code": "18B1Z37",
       "name": "CTY DOOSUN VIET NAM",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty TNHH Doosun Việt Nam",
@@ -136612,7 +136612,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2Z06",
+      "code": "18B1Z38",
       "name": "CTY TNHH KSD VINA",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty TNHH KSD Vina",
@@ -136621,7 +136621,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18B2Z07",
+      "code": "18B1Z39",
       "name": "CT YOUNG JIN HI-TECH",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty TNHH Young Jin Hi-tech Việt Nam",
@@ -136648,7 +136648,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18BBC02",
+      "code": "18B1C04",
       "name": "NHIET DIEN AN KHANH",
       "cuc": "Bắc Ninh",
       "diadiem": "",
@@ -136666,7 +136666,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "18BBC04",
+      "code": "18B1C05",
       "name": "CTY CB KS NUI PHAO",
       "cuc": "Bắc Ninh",
       "diadiem": "",
@@ -142498,7 +142498,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "27B2G01",
+      "code": "27B1G01",
       "name": "DD KTRA CK TEN TAN",
       "cuc": "Thanh Hóa",
       "diadiem": "Địa điểm kiểm tra Cửa khẩu Tén Tằn",
@@ -142831,7 +142831,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "27F1CAB",
+      "code": "43NGY96",
       "name": "CT TNHH KNB-CSS VINA",
       "cuc": "Thanh Hóa",
       "diadiem": "Công ty TNHH KNB-CSS Vina",
@@ -145657,7 +145657,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "27NJC63",
+      "code": "03PACS2",
       "name": "CTY ARAI VIET NAM",
       "cuc": "Thanh Hóa",
       "diadiem": "Kho - Cty TNHH ARAI Việt Nam",
@@ -146890,7 +146890,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "27NJCHS",
+      "code": "28CDCEH",
       "name": "CTY DM HUNG THINH",
       "cuc": "Thanh Hóa",
       "diadiem": "Kho - Cty TNHH Dệt may H­ng Thịnh",
@@ -148222,7 +148222,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "27PCC02",
+      "code": "28PLC83",
       "name": "CTY TIEN HUNG",
       "cuc": "Thanh Hóa",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Tiến Hưng",
@@ -150895,7 +150895,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "28NJC63",
+      "code": "03PACS2",
       "name": "CTY ARAI VIET NAM",
       "cuc": "Hà Nam Ninh",
       "diadiem": "Kho - Cty TNHH ARAI Việt Nam",
@@ -152128,7 +152128,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "28NJCHS",
+      "code": "28CDCEH",
       "name": "CTY DM HUNG THINH",
       "cuc": "Hà Nam Ninh",
       "diadiem": "Kho - Cty TNHH Dệt may H­ng Thịnh",
@@ -153496,7 +153496,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "28PCC02",
+      "code": "28PLC83",
       "name": "CTY TIEN HUNG",
       "cuc": "Hà Nam Ninh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Tiến Hưng",
@@ -158716,7 +158716,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "30F2C01",
+      "code": "30F1C26",
       "name": "GANG THEP HN FORMOSA",
       "cuc": "Hà Tĩnh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH gang thép Hưng Nghiệp Formusa Hà Tĩnh",
@@ -158725,7 +158725,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "30F2OZZ",
+      "code": "30F1OZY",
       "name": "DIEM LUU HH XK 30F2",
       "cuc": "Hà Tĩnh",
       "diadiem": "Địa điểm tập kết hàng XK Sơn Dương",
@@ -158734,7 +158734,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "30F2S01",
+      "code": "30F1S07",
       "name": "CANG SON DUONG",
       "cuc": "Hà Tĩnh",
       "diadiem": "Cảng Sơn Dương",
@@ -161479,7 +161479,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "32CDX25",
+      "code": "28PLC61",
       "name": "CTY BAO HUNG",
       "cuc": "Quảng Trị",
       "diadiem": "Công ty TNHH MTV Bảo Hùng",
@@ -161821,7 +161821,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "32CDZ31",
+      "code": "54BGC29",
       "name": "CTY VINH TIEN",
       "cuc": "Quảng Trị",
       "diadiem": "Cty TNHH MTV Vĩnh Tiến",
@@ -162514,7 +162514,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "33CCC01",
+      "code": "33CFC10",
       "name": "CTY CBNS VIET BAO KY",
       "cuc": "Thừa Thiên - Huế",
       "diadiem": "Công ty TNHH MTV Chế biến nông sản Việt Bảo Ký",
@@ -162559,7 +162559,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "33CFC01",
+      "code": "33CFC10",
       "name": "CTY CBNS VIET BAO KY",
       "cuc": "Thừa Thiên - Huế",
       "diadiem": "Công ty TNHH MTV Chế biến nông sản Việt Bảo Ký",
@@ -162568,7 +162568,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "33CFC02",
+      "code": "33CFC10",
       "name": "CTY CBNS VIET BAO KY",
       "cuc": "Thừa Thiên - Huế",
       "diadiem": "Công ty TNHH MTV Chế biến nông sản Việt Bảo Ký",
@@ -162937,7 +162937,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "33PDC18",
+      "code": "28PLCAV",
       "name": "CTY HANESBRANDS VN",
       "cuc": "Thừa Thiên - Huế",
       "diadiem": "Kho - Cty TNHH Hanesbrands VN, chi nhánh Huế",
@@ -163792,7 +163792,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC02",
+      "code": "34NGCA1",
       "name": "CTY MAY 29/3 - DD1",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty CP dệt may 29/3",
@@ -163828,7 +163828,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC06",
+      "code": "34NGCA2",
       "name": "CTY TIEN THANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Tiến Thắng",
@@ -163846,7 +163846,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC08",
+      "code": "34NGCA3",
       "name": "CTY GIAI NONG",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Giai Nông",
@@ -163891,7 +163891,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC13",
+      "code": "34NGCA4",
       "name": "DIEN TU FOSTER DN",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Điện tử Foster (Đà Nẵng)",
@@ -163954,7 +163954,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC20",
+      "code": "34NGCA5",
       "name": "CTY APPLE FILM 2",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra tại nơi SX - Công ty TNHH Apple Film Đà Nẵng",
@@ -163963,7 +163963,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC21",
+      "code": "34NGCA6",
       "name": "CTY CP 28 DA NANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra tại nơi SX - Cty CP 28 Đà Nẵng",
@@ -163981,7 +163981,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC23",
+      "code": "34NGCA7",
       "name": "CTY ADVANCE NONWOVEN",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra tại chân công trình - Cty TNHH Advance Nonwoven Việt Nam",
@@ -163999,11 +163999,11 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC25",
+      "code": "34NGCA8",
       "name": "CTY SINARAN VIET NAM",
       "cuc": "Đà Nẵng",
-      "diadiem": "Cty TNHH TNHH Công ty TNHH Sinaran VN Công ty TNHH Sinaran VN",
-      "address": "Lô số 22-28, đường số 5, KCN Đà Nẵng, phường An Hải Bắc, quận Sơn Trà, TP. Đà Nẵng",
+      "diadiem": "Cty TNHH TNHH",
+      "address": "Cty TNHH TNHH",
       "notes": "CV 2268/HQĐNg-GSQL ngày 01/11/2019",
       "category": "Địa Điểm Lưu Kho"
     },
@@ -164026,7 +164026,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC28",
+      "code": "34NGCA9",
       "name": "CT TS TM THUAN PHUOC",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty CP Thủy sản và Thương mại Thuận Phước",
@@ -164044,7 +164044,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC30",
+      "code": "34NGCB1",
       "name": "CTY T.T.T.I DA NANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty TNHH T.T.T.I Đà Nẵng",
@@ -164062,16 +164062,16 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC32",
+      "code": "34NGCB2",
       "name": "CTY CB THUC PHAM D&N",
       "cuc": "Đà Nẵng",
-      "diadiem": "Công ty TNHH chế biến thực phẩm D & N thực phẩm D&N",
-      "address": "Số 01 Nguyễn Phục, quận Sơn Trà, TP. Đà Nẵng",
+      "diadiem": "Công ty TNHH chế biến thực phẩm D & N",
+      "address": "Công ty TNHH chế biến thực phẩm D & N",
       "notes": "CV 2268/HQĐNg-GSQL ngày 01/11/2019",
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC33",
+      "code": "34NGCB4",
       "name": "CTY TNHH HAI THANH",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty TNHH Hải Thanh",
@@ -164080,7 +164080,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC34",
+      "code": "34NGCB3",
       "name": "CT CP VINATEX DANANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty Cổ phần Vinatex Đà Nẵng",
@@ -164089,7 +164089,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCC35",
+      "code": "34NGCB4",
       "name": "CTY TNHH HAI THANH",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty TNHH Hải Thanh",
@@ -164152,7 +164152,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCX01",
+      "code": "34NGX18",
       "name": "CTY VIET NAM TOKAI",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Việt Nam Tokai",
@@ -164161,7 +164161,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCX02",
+      "code": "34NGX19",
       "name": "FUJIKURA AUTOMOTIVE",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Fujikura Automotive Việt Nam",
@@ -164179,7 +164179,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "34CCZ02",
+      "code": "34NGCA6",
       "name": "CTY CP 28 DA NANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Cty CP 28 Đà Nẵng",
@@ -169759,7 +169759,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCC01",
+      "code": "34PDC01",
       "name": "CTY NHAN THANH",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm tập kết, kiểm tra hàng hóa XK, NK - Cty TNHH Nhân Thành",
@@ -169768,7 +169768,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCC02",
+      "code": "34PDC02",
       "name": "QUANG DUC KON TUM",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Công ty CP Quang Đức Kon Tum",
@@ -169786,7 +169786,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCD02",
+      "code": "34PDD02",
       "name": "CTY PHAT THANH VINH",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Công ty TNHH MTV Phát Thành Vinh PT",
@@ -169795,7 +169795,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCD03",
+      "code": "34PDD03",
       "name": "KH MIEN THUE CT BO Y",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Kho hàng miễn thuế - Công ty TNHH MTV Thương mại Bờ Y",
@@ -169804,7 +169804,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCD04",
+      "code": "34PDD04",
       "name": "CH MIENTHUE TM BO Y",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Cửa hàng miễn thuế - Công ty TNHH MTV Thương mại Bờ Y",
@@ -169822,7 +169822,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCGBC",
+      "code": "34PDGBC",
       "name": "HQCK QT BO Y",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Bờ Y quản lý",
@@ -169831,7 +169831,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCGDK",
+      "code": "34PDGDK",
       "name": "DD KTRA DAK KOI",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm kiểm tra Cửa khẩu phụ Đăk Kôi do Chi cục HQ CK Bờ Y quản lý",
@@ -169840,7 +169840,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCGDL",
+      "code": "34PDGDL",
       "name": "DD KTRA DAKLONG",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm kiểm tra Cửa khẩu phụ ĐăkLong",
@@ -169849,7 +169849,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCGDO",
+      "code": "34PDGDO",
       "name": "DD KTRA DAKBLO",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm kiểm tra Cửa khẩu phụ ĐăkBlô",
@@ -169858,7 +169858,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCGHD",
+      "code": "34PDGHD",
       "name": "DD KTRA HO DA",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm kiểm tra Lối mở Hồ Đá",
@@ -169867,7 +169867,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCOZZ",
+      "code": "34PDOZZ",
       "name": "DIEM LUU HH XK 38BC",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm tập kết hàng Bờ Y",
@@ -169876,7 +169876,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38BCW01",
+      "code": "34PDW01",
       "name": "KNQ HOANGANH GIALAI",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Kho ngoại quan - Công ty cổ phần Hoàng Anh Gia Lai",
@@ -169903,7 +169903,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "38PDC02",
+      "code": "34PDC05",
       "name": "CTY CONG DANH",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Kho SX - Cty TNHH Công Danh",
@@ -169966,7 +169966,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1C01",
+      "code": "41B1C01",
       "name": "CTY TNHH HONG DUC",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Hồng Đức",
@@ -169975,7 +169975,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1C02",
+      "code": "41B1C02",
       "name": "CTY NGOC TUYET",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH MTV thương mại Ngọc Tuyết",
@@ -169993,7 +169993,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1C04",
+      "code": "41B1C04",
       "name": "HANSOL HOMEDECO VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Hansol Homedeco Việt Nam",
@@ -170074,7 +170074,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1C13",
+      "code": "41B1C13",
       "name": "HOP TAC XA TIA SANG",
       "cuc": "Đắk Lắk",
       "diadiem": "Hợp tác xã Nông Lâm nghiệp và Thương mại Tia Sáng",
@@ -170110,7 +170110,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1C17",
+      "code": "41B1C17",
       "name": "CHAN NUOI MINH PHU",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH chăn nuôi Minh Phú",
@@ -170119,7 +170119,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1C18",
+      "code": "41B1C18",
       "name": "CHAN NUOI HUNG PHU",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH đầu tư chăn nuôi Hưng Phú",
@@ -170128,7 +170128,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1C19",
+      "code": "41B1C19",
       "name": "CTY TRAN HONG QUAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Luyện kim Trần Hồng Quân",
@@ -170137,7 +170137,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1G01",
+      "code": "41B1G01",
       "name": "CUA KHAU DAKPEUR",
       "cuc": "Đắk Lắk",
       "diadiem": "Cửa khẩu ĐắkPeur",
@@ -170155,7 +170155,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1G03",
+      "code": "41B1G03",
       "name": "XNK DN TN THUY VAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Doanh nghiệp tư nhân Thúy Vân",
@@ -170173,7 +170173,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1G06",
+      "code": "41B1C19",
       "name": "CTY TRAN HONG QUAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH luyện kim Trần Hồng Quân",
@@ -170182,7 +170182,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1GB1",
+      "code": "41B1GB1",
       "name": "DOI NV 1 BUPRANG",
       "cuc": "Đắk Lắk",
       "diadiem": "",
@@ -170191,7 +170191,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40B1OZZ",
+      "code": "41B1OZZ",
       "name": "DIEM LUU HH XK 40B2",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm tập kết hàng XK BupRăng",
@@ -171145,7 +171145,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1A01",
+      "code": "41D1A01",
       "name": "CT CP NLB PETROLIMEX",
       "cuc": "Đắk Lắk",
       "diadiem": "Kho xăng dầu - Công ty Cổ phần nhiên liệu bay Petrolimex",
@@ -171154,7 +171154,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1A02",
+      "code": "41D1A02",
       "name": "XANG DAU LIEN KHUONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Kho xăng dầu hàng không sân bay Liên Khương - Lâm Đồng - Công ty TNHH MTV Nhiên liệu hàng không Việt Nam (Skypec)",
@@ -171163,7 +171163,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C01",
+      "code": "41D1C01",
       "name": "TAP DOAN CN THAN KS",
       "cuc": "Đắk Lắk",
       "diadiem": "Tập đoàn công nghiệp Than - Khoáng sản",
@@ -171280,7 +171280,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C18",
+      "code": "41D1C18",
       "name": "CTY TO TAM A CHAU",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi SX - Cty CP Tơ tằm Á Châu",
@@ -171334,7 +171334,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C24",
+      "code": "41D1C24",
       "name": "TP ATLANTIC VIET NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "",
@@ -171343,7 +171343,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C25",
+      "code": "41D1C25",
       "name": "TO LUA DONG LAM",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi SX - Cty CP Tơ lụa Đông Lâm",
@@ -171352,7 +171352,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C26",
+      "code": "41D1C26",
       "name": "CT TNHH BDH VIETNAM1",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa chỉ kinh doanh tại thôn 7, xã Lộc Quảng, huyện Bảo Lâm, tỉnh Lâm Đồng - Công ty TNHH BDH Việt Nam",
@@ -171361,7 +171361,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C27",
+      "code": "41D1C27",
       "name": "CT TNHH BDH VIETNAM2",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH BDH Việt Nam - Chi nhánh Lâm Đồng",
@@ -171370,7 +171370,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C28",
+      "code": "41D1C28",
       "name": "CTY TP DA LAT NB",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy chế biến rau quả đông lạnh - Cty TNHH thực phẩm Đà Lạt – Nhật Bản",
@@ -171379,7 +171379,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C29",
+      "code": "41D1C29",
       "name": "CTY DA LAT APEX",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đà Lạt APEX",
@@ -171406,7 +171406,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C32",
+      "code": "41D1C32",
       "name": "KS VLXD LD - HIEP AN",
       "cuc": "Đắk Lắk",
       "diadiem": "Hiệp An - Cty CP khoáng sản & VLXD Lâm Đồng",
@@ -171415,7 +171415,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C33",
+      "code": "41D1C33",
       "name": "KS VLXD LD HIEP TIEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Xí nghiệp Hiệp Tiến - Cty CP khoáng sản & VLXD Lâm Đồng",
@@ -171442,7 +171442,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C36",
+      "code": "41D1C36",
       "name": "CTY RAU NHA XANH",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Rau nhà xanh",
@@ -171451,7 +171451,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C37",
+      "code": "41D1C37",
       "name": "CTY APOLLO",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Apollo",
@@ -171469,7 +171469,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C39",
+      "code": "41D1C39",
       "name": "HASFARM DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Hasfarm Đà Lạt - Cty TNHH Agrivina",
@@ -171478,7 +171478,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C40",
+      "code": "41D1C40",
       "name": "HASFARM DON DUONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Hasfarm Đơn Dương - Cty TNHH Agrivina",
@@ -171487,7 +171487,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C41",
+      "code": "41D1C41",
       "name": "CTY TP LAM DONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty CP Thực phẩm Lâm Đồng",
@@ -171505,7 +171505,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C43",
+      "code": "41D1C43",
       "name": "CTY NSTP LAM DONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty CP Nông sản thực phẩm Lâm Đồng",
@@ -171523,7 +171523,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C48",
+      "code": "41D1C48",
       "name": "CTY SUA DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty CP sữa Đà Lạt",
@@ -171550,7 +171550,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C52",
+      "code": "41D1C52",
       "name": "DVTM TRUONG HOANG",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DV&TM Trường Hoàng",
@@ -171559,7 +171559,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C53",
+      "code": "41D1C53",
       "name": "CTY MERKAVA",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Merkava Việt Nam",
@@ -171577,7 +171577,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C55",
+      "code": "41D1C55",
       "name": "DNTN DAI BINH",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - DNTN Đại Bình",
@@ -171604,7 +171604,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C60",
+      "code": "41D1C60",
       "name": "CTY C.U NN LAM DONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy chế biến nông, hải SX khẩu - Cty TNHH cung ứng nông nghiệp Lâm Đồng",
@@ -171622,7 +171622,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C62",
+      "code": "41D1C62",
       "name": "CTY THUY HONG QT",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy SX - Cty TNHH Thụy Hồng Quốc Tế",
@@ -171631,7 +171631,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C63",
+      "code": "41D1C63",
       "name": "CTY TP ASUZAC DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy SX - Cty TNHH Thực phẩm ASUZAC Đà Lạt",
@@ -171640,7 +171640,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C64",
+      "code": "41D1C64",
       "name": "CTY VIEN SON",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy SX - Cty CP Viên Sơn",
@@ -171658,7 +171658,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C67",
+      "code": "41D1C67",
       "name": "CTY RUNG HOA DAT LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty CP công nghệ sinh học Rừng hoa Đà Lạt",
@@ -171667,7 +171667,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C69",
+      "code": "54BGC29",
       "name": "CTY VINH TIEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Vĩnh Tiến",
@@ -171676,7 +171676,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C70",
+      "code": "41D1C70",
       "name": "SX HAT GR LAM DAI",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy SX - Cty TNHH SX hạt giống rau Lâm Đài",
@@ -171694,7 +171694,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C72",
+      "code": "41D1C72",
       "name": "CTY APPOLO VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Kho công trình và nơi SX - Cty TNHH Appolo Việt nam",
@@ -171712,7 +171712,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C74",
+      "code": "41D1C74",
       "name": "CTY HOA TRUONG XUAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi SX - Cty TNHH Hoa Trường Xuân",
@@ -171811,7 +171811,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C85",
+      "code": "41D1C85",
       "name": "CTY TO TAM NAM PHONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi SX - Cty TNHH Tơ tằm Nam Phong",
@@ -171856,7 +171856,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C90",
+      "code": "41D1CBQ",
       "name": "CTY DET LUA NAM DO",
       "cuc": "Đắk Lắk",
       "diadiem": "Chân công trình - Cty TNHH dệt lụa Nam Đô",
@@ -171892,7 +171892,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C94",
+      "code": "41D1C94",
       "name": "CT TNHH BDH VIETNAM4",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kinh doanh tại thôn 1, xã Lộc Lâm - Công ty TNHH BDH Việt Nam",
@@ -171910,7 +171910,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C96",
+      "code": "41D1C96",
       "name": "CTY TRUONG HOANG LD",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Thương mại - Dịch vụ Trường Hoàng Lâm Đồng",
@@ -171928,7 +171928,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C98",
+      "code": "41D1CDF",
       "name": "CTY CP SUA DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty Cổ phần Sữa Đà Lạt",
@@ -171937,7 +171937,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1C99",
+      "code": "41D1C99",
       "name": "CTY NN KTC NHAT VIET",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Trang trại nông nghiệp kỹ thuật cao Nhật Việt",
@@ -171964,7 +171964,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAD",
+      "code": "41D1CAD",
       "name": "CTY TNHH NAM TINH",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Nam Tĩnh",
@@ -171991,7 +171991,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAG",
+      "code": "41D1CAG",
       "name": "CT DET MAY & VO APEX",
       "cuc": "Đắk Lắk",
       "diadiem": "Chân công trình và tại Nơi sản xuất - Công ty TNHH Dệt may & vớ APEX",
@@ -172000,7 +172000,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAH",
+      "code": "41D1CAH",
       "name": "CTY CP CG CAO NGUYEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty CP cây giống Cao Nguyên",
@@ -172009,7 +172009,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAI",
+      "code": "41D1CAI",
       "name": "CTY CONG NGHE F1",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty TNHH Công nghệ F1",
@@ -172018,7 +172018,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAJ",
+      "code": "41D1CAJ",
       "name": "CTY MERCAFE AGRI INC",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty TNHH Mercafe Agri products Inc",
@@ -172036,7 +172036,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAL",
+      "code": "41D1CAL",
       "name": "CTY DALAT EVERGREEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty TNHH Dalat Evergreen",
@@ -172045,7 +172045,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAM",
+      "code": "41D1CAM",
       "name": "CTY TNHH WZIO",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty TNHH WZIO",
@@ -172054,7 +172054,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAN",
+      "code": "41D1CAN",
       "name": "DNTN PHUONG NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "DNTN Phương Nam",
@@ -172072,7 +172072,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAP",
+      "code": "41D1CAP",
       "name": "CTY CP GOLDEN COFFEE",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty Cổ phần Golden Coffee",
@@ -172126,7 +172126,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CAX",
+      "code": "41D1CAX",
       "name": "CTY SUNFEEL VIET NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Sunfeel Việt Nam",
@@ -172153,7 +172153,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBA",
+      "code": "41D1CBA",
       "name": "CTY TNHH VMV CHAU A",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH VMV Châu Á",
@@ -172162,7 +172162,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBB",
+      "code": "41D1CBB",
       "name": "CTY TNHH SOI DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Sợi Đà Lạt",
@@ -172171,7 +172171,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBC",
+      "code": "41D1CBC",
       "name": "CTY MAY XNK AN THAI",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty may xuất nhập khẩu An Thái",
@@ -172198,7 +172198,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBF",
+      "code": "41D1CBF",
       "name": "CTY REBEAU GOWN VINA",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Rebeau Gown Vina",
@@ -172225,7 +172225,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBI",
+      "code": "41D1CBI",
       "name": "CT TNHH BDH VIETNAM3",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kinh doanh tại thôn 4, xã Lộc lâm, huyện Bảo Lộc, tỉnh Lâm Đồng - Công ty TNHH BDH Việt Nam",
@@ -172252,7 +172252,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBL",
+      "code": "41D1CBL",
       "name": "THUC PHAM DA LAT TN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty CP chế biến thực phẩm Đà Lạt Tự Nhiên",
@@ -172261,7 +172261,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBM",
+      "code": "41D1CBM",
       "name": "CTY TO LUC BAO LOC",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty CP Tơ lụa Bảo Lộc",
@@ -172270,7 +172270,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBN",
+      "code": "41D1CBN",
       "name": "TCT TIN NGHI - CN BL",
       "cuc": "Đắk Lắk",
       "diadiem": "Tổng Công ty Tín Nghĩa - Chi nhánh Bảo Lộc",
@@ -172297,7 +172297,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBQ",
+      "code": "41D1CBQ",
       "name": "CTY DET LUA NAM DO",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH dệt lụa Nam Đô",
@@ -172324,7 +172324,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBT",
+      "code": "41D1CBT",
       "name": "CT YOSHI MUSHROOM VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Yoshimoto Mushroom Việt Nam",
@@ -172360,7 +172360,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBY",
+      "code": "41D1CBY",
       "name": "CTY DALAT HASFARM",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Dalat Hasfarm",
@@ -172369,7 +172369,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CBZ",
+      "code": "41D1CBZ",
       "name": "CTY MAY MAC TIEN AN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH May mặc Tiến An",
@@ -172405,7 +172405,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCD",
+      "code": "41D1CCD",
       "name": "CTY CP PAN HULIC 1",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty Cổ phần Pan-Hulic",
@@ -172414,7 +172414,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCE",
+      "code": "41D1CCE",
       "name": "CTY CP PAN HULIC 2",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty Cổ phần Pan-Hulic",
@@ -172423,7 +172423,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCF",
+      "code": "41D1CCF",
       "name": "CTY TNHH AGRIEX",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH AGRIEX",
@@ -172486,7 +172486,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCN",
+      "code": "41D1CCN",
       "name": "CT NTRANG HOA BI DUP",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Nông trang hoa Bi đúp",
@@ -172504,7 +172504,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCP",
+      "code": "41D1CCP",
       "name": "CTY TO TAM BA MINH",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Tơ tằm Ba Minh",
@@ -172513,7 +172513,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCQ",
+      "code": "41D1CCQ",
       "name": "CT TO LUA HUALONG LD",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Tơ lụa Hualong Lâm Đồng",
@@ -172531,7 +172531,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCS",
+      "code": "41D1CBZ",
       "name": "CTY MAY MAC TIEN AN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH may mặc Tiến An",
@@ -172540,7 +172540,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCT",
+      "code": "41D1CCT",
       "name": "CTY LQ JOTON LAMDONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty cổ phần L.Q JOTON Lâm Đồng",
@@ -172558,7 +172558,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCV",
+      "code": "41D1CCV",
       "name": "MATSUMURA VN BAO LOC",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH MATSUMURA VN Bảo Lộc",
@@ -172576,7 +172576,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCY",
+      "code": "41D1CCY",
       "name": "CTY CP OKIS VIET NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty cổ phần OKIS Việt Nam",
@@ -172585,7 +172585,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CCZ",
+      "code": "41D1CCZ",
       "name": "CTY TNHH TRIEU MINH",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Triệu Minh",
@@ -172603,7 +172603,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CD2",
+      "code": "41D1CD2",
       "name": "CTY TNHH SING AN VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Sing An Việt Nam",
@@ -172612,7 +172612,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CD3",
+      "code": "41D1CD3",
       "name": "CTY TNHH BO SUA VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Một thành viên Bò Sữa Việt Nam",
@@ -172630,7 +172630,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CDB",
+      "code": "41D1CDB",
       "name": "NONG SAN NHAT VIET",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Nông sản Nhật Việt Đài",
@@ -172639,7 +172639,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CDC",
+      "code": "41D1CDC",
       "name": "CTY TNHH MINH CHAU",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Minh Châu",
@@ -172648,7 +172648,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1CDD",
+      "code": "41D1CDD",
       "name": "CTY TRA VIET VUONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Trà Việt Vương",
@@ -172657,7 +172657,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1OZZ",
+      "code": "41D1OZZ",
       "name": "DIEM LUU HH XK 40D2",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm tập kết hàng XK Đội Nghiệp vụ Đà Lạt",
@@ -172666,7 +172666,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1W01",
+      "code": "41D1W01",
       "name": "TCT TIN NGHIA CP",
       "cuc": "Đắk Lắk",
       "diadiem": "KNQ Công ty Cổ phần Tổng công ty Tín Nghĩa",
@@ -172810,7 +172810,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1Z16",
+      "code": "41D1C74",
       "name": "CTY HOA TRUONG XUAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Cty TNHH Hoa Trường Xuân",
@@ -172891,7 +172891,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1Z25",
+      "code": "01M1ZD7",
       "name": "DNTN CAPHE MINH TIEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Doanh nghiệp tư nhân cà phê Minh Tiến",
@@ -172936,7 +172936,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D1Z30",
+      "code": "41D1Z30",
       "name": "CTY THEU HUU HANH",
       "cuc": "Đắk Lắk",
       "diadiem": "Cty TNHH Thêu nghệ thuật và mỹ nghệ Hữu Hạnh",
@@ -172999,7 +172999,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D2C24",
+      "code": "41D1C24",
       "name": "TP ATLANTIC VIET NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "",
@@ -173017,7 +173017,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "40D2OZZ",
+      "code": "41D1OZZ",
       "name": "DIEM LUU HH XK 40D2",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm tập kết hàng XK Đội Nghiệp vụ 2 Đà Lạt",
@@ -176968,7 +176968,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43K1V12",
+      "code": "49CGZ36",
       "name": "CTY EMIVEST FEEDMILL",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH EMIVEST FEEDMILL ViỆT NAM",
@@ -184438,7 +184438,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43NGZ07",
+      "code": "43NGV61",
       "name": "CTY YOUNG WOO VINA",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Young Woo Vina II",
@@ -185284,7 +185284,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBC03",
+      "code": "43NGC03",
       "name": "MARUICHI SUN STEEL",
       "cuc": "Bình Dương",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Maruichi Sun Steel",
@@ -185293,7 +185293,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBCPB",
+      "code": "43NGCPB",
       "name": "HQQL NGOAI KCN BD",
       "cuc": "Bình Dương",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Quản lý hàng hóa XNK ngoài KCN quản lý",
@@ -185401,7 +185401,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBQ11",
+      "code": "43NGQ11",
       "name": "CT CA PHE QUANG MINH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty Cổ Phần Thương Mại Cà Phê Quang Minh",
@@ -185617,7 +185617,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBT24",
+      "code": "43NGT24",
       "name": "CTY KOMAX VIET NAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Komax Việt Nam",
@@ -185653,7 +185653,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBT28",
+      "code": "43NGT28",
       "name": "CTY TNHH LIEN THANH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Liên Thanh",
@@ -185761,7 +185761,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBT40",
+      "code": "43NGT40",
       "name": "CTY TNHH TRIEN TRIEU",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Triển Triệu (Việt Nam)",
@@ -185788,7 +185788,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBT43",
+      "code": "43NGT43",
       "name": "CT MAY QT VIET HSING",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH May Mặc Quốc Tế Việt Hsing",
@@ -185878,7 +185878,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBT53",
+      "code": "43NGT53",
       "name": "CTY TNHH DAIM VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH DAIM Việt Nam",
@@ -185959,7 +185959,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBT62",
+      "code": "43NGT62",
       "name": "CTY TNHH GIAI SAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Giai Sâm",
@@ -186130,7 +186130,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBT81",
+      "code": "43NGT81",
       "name": "CTY TAN CONG QUANG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH SX-TM-DV Tân Công Quang",
@@ -186310,7 +186310,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV02",
+      "code": "43NGV02",
       "name": "CTY TM-SX SAO NAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH TM-SX Sao Nam",
@@ -186319,7 +186319,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV03",
+      "code": "43NGV10",
       "name": "CT EVER TECH PLASTIC",
       "cuc": "Bình Dương",
       "diadiem": "Chi nhánh Công ty TNHH Ever tech Plastic Việt Nam",
@@ -186382,7 +186382,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV10",
+      "code": "43NGV10",
       "name": "CT EVER TECH PLASTIC",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ever Tech Plastic Việt Nam",
@@ -186400,7 +186400,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV12",
+      "code": "43NGV12",
       "name": "CTY TNHH TMV VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH TMV ViNa",
@@ -186454,7 +186454,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV18",
+      "code": "43NGV18",
       "name": "CT TNHH KIM THANH A",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Kim Thành A",
@@ -186472,7 +186472,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV20",
+      "code": "43NGV20",
       "name": "CTY TNHH GRITTI VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHh Gritti (Việt Nam)",
@@ -186499,7 +186499,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV23",
+      "code": "43NGV23",
       "name": "CT CHUNSHIN PRECISIO",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chunshin Precision Vina",
@@ -186526,7 +186526,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV26",
+      "code": "43NGV26",
       "name": "CTY TIGER TEAM INDUS",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Tiger Team Industries",
@@ -186589,7 +186589,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV33",
+      "code": "43NGV33",
       "name": "CTY SHERWIN-WILLIAMS",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Sherwin-Williams (Việt Nam)",
@@ -186652,7 +186652,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV40",
+      "code": "43NGV40",
       "name": "CTY TNHH KHAI HONG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Khải Hồng",
@@ -186778,7 +186778,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV54",
+      "code": "01M1ZD5",
       "name": "CTY TNHH MINH TRI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Minh Trí",
@@ -186787,7 +186787,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV55",
+      "code": "43NGV55",
       "name": "CTCP THUC PHAM XANH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty CP Thực Phẩm Xanh",
@@ -186841,7 +186841,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV61",
+      "code": "43NGV61",
       "name": "CTY YOUNG WOO VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Young Woo Vina",
@@ -186859,7 +186859,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV63",
+      "code": "43NGV63",
       "name": "CTY TNHH BAN MAI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ban Mai",
@@ -187012,7 +187012,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV80",
+      "code": "43NGV80",
       "name": "CT GREEN RIVER FURNI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty CP Green River Furniture",
@@ -187093,7 +187093,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV89",
+      "code": "43NGV89",
       "name": "CTY TNHH TELLBE VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Tellbe Việt Nam",
@@ -187129,7 +187129,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBV93",
+      "code": "43NGV93",
       "name": "DNTN KIEN TIN",
       "cuc": "Bình Dương",
       "diadiem": "DNTN Kiến Tín",
@@ -187201,7 +187201,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY02",
+      "code": "43NGY59",
       "name": "CTY LY LONG BRUSH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ly Long Brush",
@@ -187219,7 +187219,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY04",
+      "code": "43NGY60",
       "name": "CT FRIESLAND CAMPINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Friesland Campina Việt Nam",
@@ -187228,7 +187228,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY05",
+      "code": "43NGY61",
       "name": "CTY SX-TM VIET CUONG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH SX-TM-DV Việt Cường",
@@ -187246,7 +187246,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY07",
+      "code": "43NGY62",
       "name": "CT JIN LONG PRINTING",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Jin Long Printing Việt Nam",
@@ -187255,7 +187255,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY08",
+      "code": "43NGY63",
       "name": "CT HOMEPOLY INDUSTRI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Homepoly Industries",
@@ -187273,7 +187273,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY10",
+      "code": "43NGY64",
       "name": "CTY TNHH PHON VINH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Phồn Vinh",
@@ -187291,7 +187291,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY12",
+      "code": "43NGY65",
       "name": "CTY TNHH CUONG PHAT",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Cường Phát",
@@ -187300,7 +187300,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY13",
+      "code": "43NGY66",
       "name": "CTY KUENG SHYENG VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHh Kueng Shyeng VN",
@@ -187309,7 +187309,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY14",
+      "code": "43NGY67",
       "name": "CT U-HOUSE ENTERPRIS",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHh U-House Enterprise",
@@ -187336,7 +187336,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY17",
+      "code": "43NGY68",
       "name": "CTY TNHH INNI HOME",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH INNI HOME",
@@ -187345,7 +187345,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY18",
+      "code": "43NGY69",
       "name": "CTY YME VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty YME Vina",
@@ -187363,7 +187363,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY20",
+      "code": "43NGY70",
       "name": "CTY TNHH ENS FOAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ens Foam",
@@ -187417,7 +187417,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY26",
+      "code": "43NGY71",
       "name": "CTY TNHH YURO VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Yuro Vina",
@@ -187426,7 +187426,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY27",
+      "code": "43NGY72",
       "name": "CTY TNHH TIMBERLAND",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Timberland",
@@ -187435,7 +187435,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY28",
+      "code": "43NGY73",
       "name": "CTY ENTIRE COUPLING",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Entire Coupling",
@@ -187444,7 +187444,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY29",
+      "code": "43NGY74",
       "name": "CTY BAO BI CUU DUC",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Bao Bì Cửu Đức",
@@ -187453,7 +187453,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY30",
+      "code": "43NGY75",
       "name": "CTY TNHH MINH LONG 1",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Minh Long I",
@@ -187471,7 +187471,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY32",
+      "code": "43NGY76",
       "name": "CTY WAN LI HANG VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Wan Li Hang VN",
@@ -187507,7 +187507,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY36",
+      "code": "43NGY77",
       "name": "CTY CB GO PHU SAN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chế Biến Gỗ Phú Sản",
@@ -187534,7 +187534,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY39",
+      "code": "43NGY78",
       "name": "CTY TNHH ANH SAO MAI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ánh Sao Mai",
@@ -187579,7 +187579,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY44",
+      "code": "43NGY79",
       "name": "DNTN TRUONG KHANH",
       "cuc": "Bình Dương",
       "diadiem": "DNTN Trường Khánh",
@@ -187588,7 +187588,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY45",
+      "code": "43NGY80",
       "name": "CTY TNHH FOTAI VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Fotai VN",
@@ -187597,7 +187597,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY46",
+      "code": "43NGY81",
       "name": "CTY TNHH CU HUNG 2",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Cự Hùng II",
@@ -187606,7 +187606,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY47",
+      "code": "43NGY82",
       "name": "CT HWA SUNG VIET NAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Hwa Sung Việt Nam",
@@ -187615,7 +187615,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY48",
+      "code": "43NGY83",
       "name": "CT WOODPARK FURNITUR",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Woodpark Furniture VN",
@@ -187642,7 +187642,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY51",
+      "code": "43NGY84",
       "name": "CT NGHETHUAT XINRONG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Nghệ Thuật Xin Rong",
@@ -187651,7 +187651,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY52",
+      "code": "43NGY85",
       "name": "CTY CB GO MOC XUYEN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chế Biến Gỗ Mộc Xuyên",
@@ -187696,7 +187696,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY57",
+      "code": "43NGY86",
       "name": "CT GREATREE INDUSTRI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty CP Greatree Industrial",
@@ -187723,7 +187723,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY60",
+      "code": "43NGY87",
       "name": "CTY DAE YOUNG VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Dae Young Vina",
@@ -187759,7 +187759,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY64",
+      "code": "43NGY88",
       "name": "CTY TNHH DOANH DUC",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Doanh Đức",
@@ -187822,7 +187822,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY71",
+      "code": "43NGY89",
       "name": "CT DAEDUCK MESH VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Daeduck Mesh Vina",
@@ -187849,7 +187849,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY74",
+      "code": "43NGY90",
       "name": "CTY MTV SAO MAI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH MTV Sao Mai",
@@ -187876,7 +187876,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY77",
+      "code": "43NGY91",
       "name": "CTY WISE VISION VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Wise Vision Việt Nam",
@@ -187948,7 +187948,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY85",
+      "code": "43NGY92",
       "name": "CTY GO XK THAI BINH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Gỗ XK Thái Bình",
@@ -187957,7 +187957,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY86",
+      "code": "43NGY93",
       "name": "CT GOL-FRIENDS INTER",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Golden Friends International LLC(Việt Nam)",
@@ -187984,7 +187984,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY89",
+      "code": "43NGY94",
       "name": "CTY SG FABRICATION",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Sài Gòn Fabrication",
@@ -187993,7 +187993,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY90",
+      "code": "43NGY95",
       "name": "CTY VINA CHANG TAI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Vina Chang Tai",
@@ -188056,7 +188056,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY97",
+      "code": "43NGY96",
       "name": "CT TNHH KNB-CSS VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH KNB-CSS Vina",
@@ -188074,7 +188074,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBY99",
+      "code": "43NGY97",
       "name": "CTY WONDO SAI GON",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Wondo Sài Gòn",
@@ -188083,7 +188083,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ01",
+      "code": "43NGZA1",
       "name": "CTY CP HUNG VUONG",
       "cuc": "Bình Dương",
       "diadiem": "Cty CP Hưng Vượng",
@@ -188092,7 +188092,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ02",
+      "code": "43NGZA2",
       "name": "CTY TNHH DK VINA",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH DK Vina",
@@ -188119,7 +188119,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ05",
+      "code": "43NGZA3",
       "name": "CTY YAZAKI EDS VN",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Yazaki EDS VN",
@@ -188128,7 +188128,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ06",
+      "code": "43NGZA4",
       "name": "CT SHYANG HUNG CHENG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Shyang Hung Cheng",
@@ -188137,7 +188137,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ07",
+      "code": "43NGZA4",
       "name": "CT SHYANG HUNG CHENG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Shyang Hung Cheng",
@@ -188146,7 +188146,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ08",
+      "code": "43NGZA5",
       "name": "CTY TNHH KIM HUY",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Kim Huy",
@@ -188155,7 +188155,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ09",
+      "code": "43NGZA6",
       "name": "CT FOUR SEASONS VINA",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Four Seasons Vina",
@@ -188164,7 +188164,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ10",
+      "code": "43NGZA7",
       "name": "CT HAI MY-NHA MAY SG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Hài Mỹ- Nhà máy Sài Gòn",
@@ -188182,7 +188182,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ12",
+      "code": "43NGZA8",
       "name": "CTY TNHH THIEN PHU",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Thiên Phú",
@@ -188191,7 +188191,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ13",
+      "code": "43NGZA9",
       "name": "CTY SUNGJIN INC VN",
       "cuc": "Bình Dương",
       "diadiem": "CÔNG TY TNHH SUNGJIN INC VINA",
@@ -188200,7 +188200,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ14",
+      "code": "43NGZB1",
       "name": "CTY TNHH HAI AN",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Hải Ân",
@@ -188209,7 +188209,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ15",
+      "code": "43NGZB2",
       "name": "CT SMITH MFG VIETNAM",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Smith MFG Việt Nam",
@@ -188218,7 +188218,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ16",
+      "code": "43NGZB3",
       "name": "CTY GO KHANH VIET",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Gỗ Khánh Việt",
@@ -188236,7 +188236,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ18",
+      "code": "43NGZB4",
       "name": "CT GHEP HINH PRO-CON",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH ván lạng mỏng ghép hình nghệ thuật Pro-concepts",
@@ -188254,7 +188254,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ20",
+      "code": "43NGZB5",
       "name": "CT INTERWOOD VIETNAM",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH INTERWOOD Việt Nam",
@@ -188263,7 +188263,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ21",
+      "code": "43NGZB6",
       "name": "CTY TNHH DAT THANH",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Đạt Thành",
@@ -188272,7 +188272,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ22",
+      "code": "43NGZB7",
       "name": "CT GO HAN NGUYEN KY",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Chế Biến Gỗ Hân Nguyên Ký",
@@ -188281,7 +188281,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ23",
+      "code": "43NGZB8",
       "name": "CTY LEADER ONE VN",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Leader One VN",
@@ -188290,7 +188290,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ24",
+      "code": "43NGZB9",
       "name": "CTY TNHH CHI HUNG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Chí Hùng",
@@ -188299,7 +188299,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ25",
+      "code": "43NGZC1",
       "name": "CTY MEDJONSON INDUST",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Medjonson Industrial VN",
@@ -188317,7 +188317,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ27",
+      "code": "43NGZC2",
       "name": "CTY TNHH VISON VINA",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Vison Vina",
@@ -188326,7 +188326,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ28",
+      "code": "43NGZC3",
       "name": "CT PEPRO INTERNATION",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Pepro International VN",
@@ -188353,7 +188353,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ31",
+      "code": "43NGZC4",
       "name": "CTY PHUOC DU LONG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Phước Dũ Long",
@@ -188371,7 +188371,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ33",
+      "code": "43NGZC5",
       "name": "CT CBLS-TM HIEU DUC",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH CBLS & TM Hiểu Đức",
@@ -188380,7 +188380,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ34",
+      "code": "43NGZC6",
       "name": "CT MAY MAC BINHDUONG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH MTV May Mặc Bình Dương",
@@ -188389,7 +188389,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ35",
+      "code": "43NGZC7",
       "name": "CT CLEAR WATER METAL",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Clear Water Metal VN",
@@ -188416,7 +188416,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ38",
+      "code": "43NGZC8",
       "name": "CTY TNHH SAMHO",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH SAMHO",
@@ -188443,7 +188443,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ41",
+      "code": "43NGZC9",
       "name": "CTY TNHH BAO HUNG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Bảo Hưng",
@@ -188470,7 +188470,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ44",
+      "code": "43NGZD1",
       "name": "CT GIAVI NEDSPICE VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chế Biến Gia Vị Nedspice VN",
@@ -188488,7 +188488,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ46",
+      "code": "43NGZD2",
       "name": "CTY CP SANG TAO BD",
       "cuc": "Bình Dương",
       "diadiem": "Công ty Cổ Phần Sáng Tạo Bình Dương",
@@ -188497,7 +188497,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ47",
+      "code": "43NGZD3",
       "name": "CTY QT RETURN GOLD",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Quốc Tế Return Gold",
@@ -188551,7 +188551,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ53",
+      "code": "43NGZD4",
       "name": "CTY GLORY OCEANIC VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Glory Oceanic Việt Nam",
@@ -188569,7 +188569,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ55",
+      "code": "43NGZD5",
       "name": "CT KY THUAT CN YACHT",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Kỹ Thuật Công Nghệ Yacht (VN)",
@@ -188578,7 +188578,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ56",
+      "code": "43NGZD6",
       "name": "CTY CAP BANKS VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Cap Banks Vina",
@@ -188587,7 +188587,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ57",
+      "code": "43NGZD7",
       "name": "CTY CN GO HSIN YA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Công Nghiệp Gỗ Hsin Ya",
@@ -188623,7 +188623,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ61",
+      "code": "43NGZD8",
       "name": "CT ELECTRIC WIRE-CAB",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ta Hsing Electric Wire & Cable (Việt Nam)",
@@ -188659,7 +188659,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ65",
+      "code": "43NGZD9",
       "name": "CTY MTV TRAN DUC 1",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH MTV Trần Đức I",
@@ -188668,7 +188668,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ66",
+      "code": "43NGZE1",
       "name": "CTY TNHH TRAN DUC",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Trần Đức",
@@ -188677,7 +188677,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ67",
+      "code": "43NGZE2",
       "name": "CTY CP LAM VIET",
       "cuc": "Bình Dương",
       "diadiem": "Công ty CP Lâm Việt",
@@ -188695,7 +188695,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ69",
+      "code": "43NGZE3",
       "name": "CTY DO GO PHU NGUYEN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Đồ Gỗ Phú Nguyên",
@@ -188713,7 +188713,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ71",
+      "code": "43NGZE4",
       "name": "CTY TNHH QT DI HUNG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Quốc tế Di Hưng",
@@ -188722,7 +188722,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ72",
+      "code": "43NGZE5",
       "name": "CT DAISHENG ENTERPRI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty Daisheng Enterprisre",
@@ -188731,7 +188731,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ73",
+      "code": "43NGZE6",
       "name": "CTY TNHH Y THIEN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ý Thiên",
@@ -188758,7 +188758,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ76",
+      "code": "43NGZE7",
       "name": "CTY TNHH KISOO VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Kisoo Vina",
@@ -188803,7 +188803,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ81",
+      "code": "43NGZE8",
       "name": "CTY TNHH THUAN PHONG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Thuận Phong",
@@ -188830,7 +188830,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ84",
+      "code": "43NGZE9",
       "name": "CTY TNHH TIEN HUNG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Tiến Hưng",
@@ -188848,7 +188848,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ86",
+      "code": "43NGZF1",
       "name": "CTY CB GO KHANH PHAT",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chế Biến Gỗ Khánh Phát",
@@ -188884,7 +188884,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ90",
+      "code": "43NGZF2",
       "name": "CTY THUY MY TU VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Thúy Mỹ Tư Việt Nam",
@@ -188920,7 +188920,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ94",
+      "code": "28PLZ67",
       "name": "CTY TM-SX TUAN MINH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH TM-SX-XNK Tuấn Linh",
@@ -188938,7 +188938,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ96",
+      "code": "43NGZF3",
       "name": "CTY THOI TRANG Y-K",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Thời Trang Y&K",
@@ -188947,7 +188947,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "43PBZ97",
+      "code": "43NGZF4",
       "name": "CTY TNHH C-H VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH C & H ViNa",
@@ -190045,7 +190045,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45C2G01",
+      "code": "45C1G01",
       "name": "CTY MINH TAM NGUYEN",
       "cuc": "Tây Ninh",
       "diadiem": "Địa điểm tập kếp, kiểm tra hàng hoá XNK - Công ty TNHH XNK Minh Tâm Nguyễn",
@@ -190054,7 +190054,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45C2GC2",
+      "code": "45C1GC7",
       "name": "DOI TT CHANG RIEC",
       "cuc": "Tây Ninh",
       "diadiem": "Địa điểm tập kết hàng do Đội thủ tục Hải quan Chàng Riệc quản lý",
@@ -191656,7 +191656,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45F2C01",
+      "code": "45F1C04",
       "name": "CTY SAILUN VIET NAM",
       "cuc": "Tây Ninh",
       "diadiem": "Kho - Cty TNHH SAILUN VIỆT NAM",
@@ -191665,7 +191665,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45F2C02",
+      "code": "45F1ZA3",
       "name": "CTY LOP XE H.A VINA",
       "cuc": "Tây Ninh",
       "diadiem": "Kho - Cty TNHH Lốp xe H.A Vina",
@@ -191692,7 +191692,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45F2X01",
+      "code": "45F1ZA2",
       "name": "CTY BROTEX VN",
       "cuc": "Tây Ninh",
       "diadiem": "Kho - Cty TNHH Brotex (Việt Nam)",
@@ -191701,7 +191701,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45F2X02",
+      "code": "45F1X41",
       "name": "CTY GAIN LUCKY",
       "cuc": "Tây Ninh",
       "diadiem": "Kho - Cty TNHH GainLucky",
@@ -191710,7 +191710,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45F2Z01",
+      "code": "45F1ZA1",
       "name": "CTY GAIN LUCKY VN",
       "cuc": "Tây Ninh",
       "diadiem": "Cty TNHH Gain Lucky (Việt Nam) (3901166775)",
@@ -191719,7 +191719,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45F2Z02",
+      "code": "45F1ZA2",
       "name": "CTY BROTEX VN",
       "cuc": "Tây Ninh",
       "diadiem": "Cty TNHH Brotex Việt Nam",
@@ -191728,7 +191728,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45F2Z03",
+      "code": "45F1ZA3",
       "name": "CTY LOP XE H.A VINA",
       "cuc": "Tây Ninh",
       "diadiem": "Cty TNHH Lốp xe H.A Vina",
@@ -191737,7 +191737,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "45F2Z04",
+      "code": "45F1ZA4",
       "name": "CTY POULI VN",
       "cuc": "Tây Ninh",
       "diadiem": "Công ty TNHH Pouli Việt Nam (3900911265)",
@@ -191863,7 +191863,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1C01",
+      "code": "47D3C04",
       "name": "CT REGION INDUSTRIES",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Region Industries",
@@ -191872,7 +191872,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1C02",
+      "code": "47D3C02",
       "name": "CTY GOM SU TOAN QUOC",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Gốm sứ Toàn Quốc",
@@ -191881,7 +191881,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1C03",
+      "code": "47D3C03",
       "name": "CTY SUPER GAS",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Super Gas",
@@ -191890,7 +191890,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1OZZ",
+      "code": "47D3OZY",
       "name": "DIEM LUU HH XK 47D1",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm tập kết hàng XK Đội NV - Long Thành",
@@ -191899,7 +191899,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1RD1",
+      "code": "47D3RD1",
       "name": "HQ LONG THANH NV",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm tập kết hàng do Đội NV - Chi cục HQ Long Thành quản lý",
@@ -191908,7 +191908,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S01",
+      "code": "47D3S01",
       "name": "CT CANG DONGNAI CDS1",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu A1 - Cty CP Cảng Đồng Nai",
@@ -191917,7 +191917,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S02",
+      "code": "47D3S02",
       "name": "CT CANG DONGNAI CDS2",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu A2 - Cty CP Cảng Đồng Nai",
@@ -191926,7 +191926,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S03",
+      "code": "47D3S03",
       "name": "CT CANG DONGNAI CDS3",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu A3 - Cty CP Cảng Đồng Nai",
@@ -191935,7 +191935,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S04",
+      "code": "47D3S04",
       "name": "CT CANG DONGNAI CDS4",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu B1 - Cty CP Cảng Đồng Nai",
@@ -191944,7 +191944,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S05",
+      "code": "47D3S05",
       "name": "CT CANG DONGNAI CDS5",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu B2 - Cty CP Cảng Đồng Nai",
@@ -191953,7 +191953,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S06",
+      "code": "47D3S06",
       "name": "CT CANG DONGNAI CDS6",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu B3 - Cty CP Cảng Đồng Nai",
@@ -191962,7 +191962,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S07",
+      "code": "47D3S07",
       "name": "CT PHAN BON MIEN NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng chuyên dùng - Cty Phân bón Miền Nam",
@@ -191971,7 +191971,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S08",
+      "code": "47D3S08",
       "name": "CTY MOBIL UNIQUE",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng chuyên dùng - Cty TNHH Mobil Unique",
@@ -191980,7 +191980,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S09",
+      "code": "47D3S09",
       "name": "CTY VEDAN",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng chuyên dùng - Cty CP HH Vedan",
@@ -191989,7 +191989,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S10",
+      "code": "47D3S10",
       "name": "CT CANG DONG NAI",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty Cổ phần Cảng Đồng Nai",
@@ -191998,7 +191998,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1S11",
+      "code": "47D3S11",
       "name": "CTY SCT GAS",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty Cổ phần Khí V GAS",
@@ -192007,7 +192007,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1W01",
+      "code": "47D3W09",
       "name": "KNQ NIPPON EXPRES VN",
       "cuc": "Đồng Nai",
       "diadiem": "Kho ngoại quan - Công ty Liên doanh TNHH Nippon Express ( Việt Nam)",
@@ -192016,7 +192016,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1W02",
+      "code": "47D3W10",
       "name": "KNQ CANG DONG NAI",
       "cuc": "Đồng Nai",
       "diadiem": "Kho ngoại quan - Công ty Cổ phần Cảng Đồng Nai",
@@ -192025,7 +192025,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1W03",
+      "code": "47D3W11",
       "name": "KNQ THAN NAM VIET",
       "cuc": "Đồng Nai",
       "diadiem": "Bãi ngoại quan - Công ty Cổ phần Than Nam Việt",
@@ -192034,7 +192034,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z01",
+      "code": "47D3Z41",
       "name": "CTY OLYMPUS VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Cty TNHH Olympus Việt Nam",
@@ -192043,7 +192043,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z02",
+      "code": "47D3Z42",
       "name": "CTY TNHH WORLD VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH World Vina",
@@ -192052,7 +192052,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z03",
+      "code": "47D3Z43",
       "name": "CTY TNHH PETRONAS VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH PETRONAS (Việt Nam)",
@@ -192061,7 +192061,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z04",
+      "code": "47D3Z44",
       "name": "CTY TNHH MERCAFE VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH MERCAFE VIỆT NAM",
@@ -192070,7 +192070,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z05",
+      "code": "47D3Z45",
       "name": "CTY VINH TRUONG PHAT",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH SX-TM Vĩnh Trường Phát",
@@ -192079,7 +192079,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z06",
+      "code": "47D3Z46",
       "name": "CTY TNHH VFC FARMS",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH VFC Farms",
@@ -192088,7 +192088,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z07",
+      "code": "47D3Z07",
       "name": "CTY HB TBD DESJOYAUX",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Hồ bơi Châu Á Thái Bình Dương Desjoyaux",
@@ -192097,7 +192097,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z08",
+      "code": "47D3Z08",
       "name": "CTY QT DESIGNLIVE",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Quốc tế Designlive",
@@ -192106,7 +192106,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z09",
+      "code": "47D3Z09",
       "name": "TDCN THAN KS VIETNAM",
       "cuc": "Đồng Nai",
       "diadiem": "Tập đoàn Công nghiệp than-khoáng sản Việt Nam",
@@ -192115,7 +192115,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z10",
+      "code": "47D3Z10",
       "name": "CTY DAEWON CHEMICAL",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Daewon Chemical Vina",
@@ -192124,7 +192124,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z11",
+      "code": "47D3Z11",
       "name": "CTCP NGO HAN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty Cổ phần Ngô Han",
@@ -192133,7 +192133,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z12",
+      "code": "47D3Z12",
       "name": "CTY CPHH VEDAN VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty cổ phần hữu hạn Vedan Việt Nam",
@@ -192142,7 +192142,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z13",
+      "code": "47D3Z13",
       "name": "CTCP GOM SU TAICERA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty CP Công nghiệp gốm sứ Taicera",
@@ -192151,7 +192151,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z14",
+      "code": "47D3Z14",
       "name": "CTCP QT PANCERA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty CP Quốc tế Pancera",
@@ -192169,7 +192169,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D1Z16",
+      "code": "47D3Z16",
       "name": "CTY TNHH THANH BINH",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Thanh Bình",
@@ -192178,7 +192178,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C01",
+      "code": "47D3C36",
       "name": "BAO BI NGK CROWN VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Bao bì nước giải khát Crown Đồng Nai",
@@ -192187,7 +192187,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C02",
+      "code": "47D3C37",
       "name": "CANOVA ROSTAING VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Canova Rostaing Việt Nam",
@@ -192196,7 +192196,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C03",
+      "code": "47D3C38",
       "name": "CT QT KIM BAO SON VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Quốc tế Kim Bảo Sơn Việt Nam",
@@ -192205,7 +192205,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C04",
+      "code": "47D3C39",
       "name": "CT THINH NGUYEN PHAT",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SX-Thương mại-Dịch vụ Thịnh Nguyên Phát",
@@ -192214,7 +192214,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C05",
+      "code": "47D3C05",
       "name": "CTY A FIRST VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH A First Vina",
@@ -192223,7 +192223,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C06",
+      "code": "47D3C06",
       "name": "CTY ACROWEL VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Acrowel Việt Nam",
@@ -192232,7 +192232,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C07",
+      "code": "47D3C07",
       "name": "CTY CAFECO VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Cafeco Việt Nam",
@@ -192241,7 +192241,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C08",
+      "code": "47D3C08",
       "name": "CTY CN DAIMOSA VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Công nghệ Daimosa Việt Nam",
@@ -192250,7 +192250,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C09",
+      "code": "47D3C09",
       "name": "CTY CN DIING JYUO",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Công nghiệp Diing Jyuo",
@@ -192259,7 +192259,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C10",
+      "code": "47D3C10",
       "name": "CTY DONG VIET THANH",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Đồng Việt Thành",
@@ -192268,7 +192268,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C11",
+      "code": "47D3C11",
       "name": "CTY GACH MEN Y MY",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Gạch men Ý Mỹ",
@@ -192277,7 +192277,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C12",
+      "code": "47D3C12",
       "name": "CTY GC KIM LOAI NIC",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Gia công kim loại NIC",
@@ -192286,7 +192286,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C13",
+      "code": "47D3C13",
       "name": "CTY GLOBAL DYEING",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Global Dyeing",
@@ -192295,7 +192295,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C14",
+      "code": "47D3C14",
       "name": "CTY GO HANH PHUC",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Gỗ Hạnh Phúc",
@@ -192304,7 +192304,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C15",
+      "code": "47D3C15",
       "name": "CTY GO LEE FU VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Gỗ Lee Fu Việt Nam",
@@ -192313,7 +192313,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C16",
+      "code": "47D3C16",
       "name": "CTY HEERA VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Heera Vina",
@@ -192322,7 +192322,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C17",
+      "code": "47D3C17",
       "name": "CTY HO BOI JD D/NAI",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Hồ bơi JD Đồng Nai",
@@ -192331,7 +192331,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C18",
+      "code": "47D3C18",
       "name": "CTY HOME VOYAGE VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Home Voyage Việt Nam",
@@ -192340,7 +192340,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C19",
+      "code": "47D3C19",
       "name": "CTY HUADA FURNITURE",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Huada Furniture",
@@ -192349,7 +192349,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C20",
+      "code": "47D3C20",
       "name": "CTY ILSAM VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Ilsam Việt Nam",
@@ -192358,7 +192358,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C21",
+      "code": "47D3C21",
       "name": "CTY JOHNSON WOOD",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Johnson Wood",
@@ -192367,7 +192367,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C22",
+      "code": "47D3C22",
       "name": "CTY K VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KCC Việt Nam",
@@ -192376,7 +192376,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C23",
+      "code": "47D3C23",
       "name": "CTY MERA VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MERA Việt Nam",
@@ -192385,7 +192385,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C24",
+      "code": "47D3C24",
       "name": "CTY MOC NGHE THUAT",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Mộc Nghệ Thuật",
@@ -192394,7 +192394,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C25",
+      "code": "47D3Z41",
       "name": "CTY OLYMPUS VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Olympus Việt Nam",
@@ -192403,7 +192403,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C26",
+      "code": "47D3C26",
       "name": "CTY SAMIL VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Samil Vina",
@@ -192412,7 +192412,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C27",
+      "code": "47D3C27",
       "name": "CTY SHYANGE PAINT",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Shyange Paint",
@@ -192421,7 +192421,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C28",
+      "code": "47D3C28",
       "name": "CTY TNHH FARBEZ",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - CôNG TY TNHH FARBEZ",
@@ -192430,7 +192430,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C29",
+      "code": "47D3C29",
       "name": "CTY SUHEUUNG VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Suheung Việt Nam",
@@ -192439,7 +192439,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C30",
+      "code": "47D3C30",
       "name": "CTY TON TRANG KEM VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Tôn Tráng Kẽm Việt Nam",
@@ -192448,7 +192448,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C31",
+      "code": "47D3C31",
       "name": "HIANG KIE INDUSTRIES",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hiang Kie Industries",
@@ -192457,7 +192457,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C32",
+      "code": "47D3C32",
       "name": "ROBERT BOSCH VN DN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Chi nhánh Cty Robert Bosch Việt Nam tại Đồng Nai",
@@ -192466,7 +192466,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C33",
+      "code": "47D3C33",
       "name": "SX DO MOC CHIEN VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SX Đồ Mộc Chien Việt Nam",
@@ -192475,7 +192475,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C34",
+      "code": "47D3C34",
       "name": "THUOC DA ROSTAING VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Một thành viên thuộc da Rostaing Việt Nam",
@@ -192484,7 +192484,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2C35",
+      "code": "47D3C35",
       "name": "TIMBER INSDUSTRIES",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Timber Industries",
@@ -192520,7 +192520,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z01",
+      "code": "47D3Z17",
       "name": "CTY CHOSUN VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH CHOSUN Vina",
@@ -192529,7 +192529,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z02",
+      "code": "47D3Z18",
       "name": "CTY TNHH ARMAJARO VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Armajaro Việt Nam",
@@ -192538,7 +192538,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z03",
+      "code": "47D3Z19",
       "name": "CT NHANBAOBI VINA UC",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH nhãn bao bì Vina Úc",
@@ -192547,7 +192547,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z04",
+      "code": "47D3Z20",
       "name": "CTY TNHH GOLDEN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Golden",
@@ -192556,7 +192556,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z05",
+      "code": "47D3Z21",
       "name": "CTY TNHH UNIRED VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH UNIRED Việt Nam",
@@ -192565,7 +192565,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z06",
+      "code": "47D3Z22",
       "name": "CTY DTPT VIET A CHAU",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty cổ phần đầu tư và phát triển Việt Á Châu",
@@ -192574,7 +192574,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z07",
+      "code": "47D3Z23",
       "name": "CTY LUC QUAN CN NHUA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Lực Quán (VN) Công nghiệp nhựa",
@@ -192583,7 +192583,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z08",
+      "code": "47D3Z24",
       "name": "CT CARIYAN WOODEN VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Cariyan Wooden Việt Nam.",
@@ -192592,7 +192592,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z09",
+      "code": "47D3Z25",
       "name": "CTY TNHH ANYWEAR",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Anywear",
@@ -192601,7 +192601,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z10",
+      "code": "47D3Z26",
       "name": "CTY TNHH KOTOP VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH KOTOP Vina",
@@ -192610,7 +192610,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z11",
+      "code": "47D3Z27",
       "name": "CT SHEN PHAT FURNITU",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Shen Phat Furniture",
@@ -192619,7 +192619,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z12",
+      "code": "47D3Z28",
       "name": "CT YOUNG MARCH CANDL",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Young March Candle",
@@ -192628,7 +192628,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z13",
+      "code": "47D3Z29",
       "name": "CTY SHIN HEUNG VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Shin Heung Vina",
@@ -192637,7 +192637,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z14",
+      "code": "47D3Z30",
       "name": "CT ASABA VN MANUFACT",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH ASABA VIET NAM Manufacturing",
@@ -192646,7 +192646,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z15",
+      "code": "47D3Z31",
       "name": "CTY TNHH MAO BAO VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Mao Bảo Việt Nam",
@@ -192655,7 +192655,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z16",
+      "code": "47D3Z32",
       "name": "CTY HAYAMIZU VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Hayamizu Việt Nam",
@@ -192664,7 +192664,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z17",
+      "code": "47D3Z33",
       "name": "CTCP TRUNG DONG",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty Cổ phần Trung Đông",
@@ -192673,7 +192673,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z18",
+      "code": "47D3Z34",
       "name": "CTY TNHH ANSELL VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Ansell Vina",
@@ -192682,7 +192682,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z19",
+      "code": "47D3Z35",
       "name": "CTY TNHH QT GRANDE",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH quốc tế Grande",
@@ -192691,7 +192691,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z20",
+      "code": "47D3Z36",
       "name": "CT LASER PLATE MAKIN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Yuncheng Laser Plate Making",
@@ -192700,7 +192700,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z21",
+      "code": "47D3Z37",
       "name": "CTY TNHH CN TECO VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Công nghệ Teco VN",
@@ -192709,7 +192709,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z22",
+      "code": "47D3Z38",
       "name": "CTY KUMSUNG VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Kumsung Vina",
@@ -192718,7 +192718,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47D2Z23",
+      "code": "47D3Z39",
       "name": "CTY GREAT PROSPERITY",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Hóa dầu Great Prosperity",
@@ -193681,7 +193681,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NBC65",
+      "code": "03PACS2",
       "name": "CTY ARAI VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Arai Việt Nam",
@@ -193834,7 +193834,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NBS04",
+      "code": "47D3S11",
       "name": "CTY SCT GAS",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng chuyên dùng - Cty CP SCT Gas",
@@ -193843,7 +193843,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NBW01",
+      "code": "47D3W10",
       "name": "KNQ CANG DONG NAI",
       "cuc": "Đồng Nai",
       "diadiem": "Kho ngoại quan - Cty CP Cảng Đồng Nai",
@@ -195706,7 +195706,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC01",
+      "code": "41NMC01",
       "name": "CTY MAY PHU LONG",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH May Phú Long",
@@ -195715,7 +195715,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC02",
+      "code": "41NMC02",
       "name": "CTY IST VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH IST Việt Nam",
@@ -195769,7 +195769,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC08",
+      "code": "41NMC08",
       "name": "CTY HAI NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hải Nam",
@@ -195814,7 +195814,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC13",
+      "code": "41NMC13",
       "name": "CT MAY XK PHAN THIET",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP may XK Phan Thiết",
@@ -195832,7 +195832,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC15",
+      "code": "41NMC15",
       "name": "CT MAY BINH THUAN-NB",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP May Bình Thuận - Nhà Bè",
@@ -195841,7 +195841,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC16",
+      "code": "41NMC16",
       "name": "CTY XNK BINH THUAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty XNK Bình Thuận",
@@ -195859,7 +195859,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC18",
+      "code": "41NMC18",
       "name": "CTY HAI THUAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hải Thuận",
@@ -195895,7 +195895,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC22",
+      "code": "41NMC22",
       "name": "CB THUY HAI SANKYLAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP chế biến thủy hải sản Kỳ Lân",
@@ -195922,7 +195922,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC25",
+      "code": "41NMC25",
       "name": "CTY NAKAGAWA MFG VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Nakagawa MFG Việt Nam",
@@ -195940,7 +195940,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC27",
+      "code": "41NMC27",
       "name": "THUY HAI SAN HAIWANG",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Thuỷ hải sản Hai Wang",
@@ -195949,7 +195949,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC28",
+      "code": "41NMC28",
       "name": "CTY QT RIGHT RICH",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Quốc tế Right Rich",
@@ -195994,7 +195994,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMC33",
+      "code": "41NMC33",
       "name": "KHO XANG DUONG DONG",
       "cuc": "Đồng Nai",
       "diadiem": "Kho trung chuyển xăng dầu Hòa Phú - Công ty TNHH Dương Đông - Bình Thuận",
@@ -196003,7 +196003,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMCNM",
+      "code": "41NMCNM",
       "name": "HQ BINH THUAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ QL KCN Bình Thuận quản lý",
@@ -196021,7 +196021,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMS01",
+      "code": "41NMS01",
       "name": "DD KTRA CANG VINHTAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cảng tổng hợp Vĩnh Tân",
@@ -196030,7 +196030,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMS02",
+      "code": "41NMS02",
       "name": "CANG NDIEN VINHTAN 2",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Bến cảng nhà máy nhiệt điện Vĩnh Tân 2",
@@ -196039,7 +196039,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMS03",
+      "code": "41NMS03",
       "name": "CANG NDIEN VINHTAN 4",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Bến cảng nhà máy nhiệt điện Vĩnh Tân 4",
@@ -196048,7 +196048,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMS04",
+      "code": "41NMS04",
       "name": "CANG PHU MY DNAI",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cảng biển Phú Mỹ",
@@ -196057,7 +196057,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMS05",
+      "code": "41NMS05",
       "name": "CTY CANG QT VINH TAN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty CP cảng quốc tế Vĩnh Tân",
@@ -196066,7 +196066,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMZ01",
+      "code": "41NMZ01",
       "name": "CT DUONGDONG HOA PHU",
       "cuc": "Đồng Nai",
       "diadiem": "Cty CP Dương Đông Hòa Phú",
@@ -196075,7 +196075,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMZ02",
+      "code": "41NMZ02",
       "name": "CTY GPM BINH THUAN",
       "cuc": "Đồng Nai",
       "diadiem": "Cty TNHH MTV GPM Bình Thuận",
@@ -196084,7 +196084,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMZ03",
+      "code": "41NMZ03",
       "name": "CTY FINE FRUIT ASIA",
       "cuc": "Đồng Nai",
       "diadiem": "Cty TNHH Fine Fruit ASIA",
@@ -196093,7 +196093,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47NMZ04",
+      "code": "41NMZ04",
       "name": "CTY TNHH KIM DO",
       "cuc": "Đồng Nai",
       "diadiem": "Cty TNHH Kim Đô",
@@ -196210,7 +196210,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "47XEC09",
+      "code": "01M1ZC9",
       "name": "CTY SHINHAN VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Shinhan Vina",
@@ -197164,7 +197164,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC01",
+      "code": "54BGC01",
       "name": "CT MAY TINH CUU LONG",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Máy tính Cửu Long",
@@ -197173,7 +197173,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC02",
+      "code": "54BGC02",
       "name": "CTY DONG HAI BEN TRE",
       "cuc": "Long An",
       "diadiem": "Cty CP Đông Hải Bến Tre",
@@ -197182,7 +197182,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC03",
+      "code": "54BGC03",
       "name": "CTY DT BINH DIEN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Điện tử Bình Điền",
@@ -197191,7 +197191,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC04",
+      "code": "54BGC04",
       "name": "CTY UNISOLL VINA",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Unisoll Vina",
@@ -197200,7 +197200,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC05",
+      "code": "54BGC05",
       "name": "CTY CORONET VN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Coronet Việt Nam",
@@ -197209,7 +197209,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC06",
+      "code": "49CGZ66",
       "name": "CTY JACOBI CARBONS",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV Jacobi Carbons Việt Nam",
@@ -197299,7 +197299,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC16",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -197308,7 +197308,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC17",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -197317,7 +197317,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC18",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -197326,7 +197326,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC19",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -197371,7 +197371,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC24",
+      "code": "49CGZ60",
       "name": "CTY XK NON VIET",
       "cuc": "Long An",
       "diadiem": "Công ty Xuất khẩu Non Việt",
@@ -197389,7 +197389,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC26",
+      "code": "54BGC26",
       "name": "CB DUA LUONG QUOI",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Chế Biến Dừa Lương Quới",
@@ -197398,7 +197398,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC27",
+      "code": "54BGC27",
       "name": "CTY TS HAI HUONG",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Thuỷ sản Hải Hương",
@@ -197407,7 +197407,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC28",
+      "code": "54BGC28",
       "name": "THUOC LA BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV THUỐC LÁ BẾN TRE",
@@ -197416,7 +197416,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC29",
+      "code": "54BGC29",
       "name": "CTY VINH TIEN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Vĩnh Tiến",
@@ -197425,7 +197425,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC30",
+      "code": "54BGC30",
       "name": "CTY MAY THANH KIEU",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MAY MẶC THÀNH KIỀU",
@@ -197470,7 +197470,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC35",
+      "code": "49CGC80",
       "name": "MOI TRUONG VIET UC",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP MÔI TRƯỜNG VIỆT ÚC",
@@ -197479,7 +197479,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC36",
+      "code": "54BGC36",
       "name": "CP CHAN NUOI BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP CHĂN NUÔI C.P VIỆT NAM - CN ĐÔNG LẠNH BẾN TRE",
@@ -197488,7 +197488,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC37",
+      "code": "54BGC37",
       "name": "CTY MINWIE VIET NAM",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MINWIE VIỆT NAM",
@@ -197497,7 +197497,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC38",
+      "code": "54BGC38",
       "name": "CTY THE GIOI VIET",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH THẾ GIỚI VIỆT",
@@ -197506,7 +197506,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC39",
+      "code": "54BGC39",
       "name": "NIDEC TOSOK PREC1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Nidec Tosok Precision VN",
@@ -197515,7 +197515,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC40",
+      "code": "54BGC40",
       "name": "MAY MAC ALLIANCE ONE",
       "cuc": "Long An",
       "diadiem": "Kho xưởng 1, 2,3 Cty - Cty TNHH May Mặc Alliance one",
@@ -197524,7 +197524,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC41",
+      "code": "54BGC41",
       "name": "FURUKAWA A SYSTEM1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Furukawa Automotive system VN",
@@ -197533,7 +197533,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC42",
+      "code": "54BGC42",
       "name": "MTV GO DANG BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH MTV Gò Đàn Bến Tre",
@@ -197542,7 +197542,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC43",
+      "code": "54BGC43",
       "name": "CTY XNK TS BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY CP XNK Thuỷ sản Bến Tre",
@@ -197551,7 +197551,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC44",
+      "code": "54BGC44",
       "name": "CTY CP TS BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY CP TS Bến Tre",
@@ -197560,7 +197560,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC45",
+      "code": "54BGC45",
       "name": "TRUC GIANG BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TM Trúc Giang Bến Tre",
@@ -197641,7 +197641,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC54",
+      "code": "54BGC54",
       "name": "CTY PUNGKOOK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV PUNGKOOK BẾN TRE",
@@ -197659,7 +197659,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC56",
+      "code": "54BGC56",
       "name": "TAN CANG GIAO LONG",
       "cuc": "Long An",
       "diadiem": "Công ty CP Tân Cảng Giao Long",
@@ -197668,7 +197668,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC57",
+      "code": "54BGC57",
       "name": "CTY GENOVA GROUP",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Genova Group",
@@ -197677,7 +197677,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC58",
+      "code": "54BGC58",
       "name": "CT EVERGREEN APPAREL",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Great Evergreen Apparel Việt Nam",
@@ -197686,7 +197686,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGC59",
+      "code": "54BGC59",
       "name": "CTY KIM VINH TUONG",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV Thương mại Dịch vụ Xuất nhập khẩu Kim Vĩnh Tường",
@@ -197695,7 +197695,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGOBG",
+      "code": "54BGOBG",
       "name": "DD KTRA BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra thuộc Chi cục Hải quan Bến Tre",
@@ -197704,7 +197704,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BGW01",
+      "code": "54BGW01",
       "name": "KNQ MIA DUONG BENTRE",
       "cuc": "Long An",
       "diadiem": "Kho ngoại quan - Công ty Cổ phần mía đường Bến Tre",
@@ -197785,7 +197785,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48BIC09",
+      "code": "02PJW44",
       "name": "CTY VINH THANH",
       "cuc": "Long An",
       "diadiem": "",
@@ -199909,7 +199909,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CFC51",
+      "code": "49CGZ04",
       "name": "CTY HANSAE TG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Hansae TG",
@@ -200485,7 +200485,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CFCB5",
+      "code": "49CGZ15",
       "name": "CTY MASTER C&D VN",
       "cuc": "Long An",
       "diadiem": "Kho - CTy TNHH MASTER C&D (Việt Nam)",
@@ -201016,7 +201016,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CFCI1",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "Long An",
       "diadiem": "",
@@ -201691,7 +201691,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CFZ12",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "Long An",
       "diadiem": "Cty TNHH MTV VINA ASTEC",
@@ -202483,7 +202483,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC01",
+      "code": "49CGC01",
       "name": "CTY GO DANG",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - Cty CP Gò Đàng",
@@ -202501,7 +202501,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC03",
+      "code": "54BGC42",
       "name": "MTV GO DANG BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH MTV Gò Đàn Bến Tre",
@@ -202510,7 +202510,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC04",
+      "code": "49CGC04",
       "name": "LI CHUAN FOOD P VN",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH MTV Li chuan Food Products Việt Nam",
@@ -202528,7 +202528,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC06",
+      "code": "49CGC06",
       "name": "CTY CB TS MINH QUY2",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH CB TS Minh Quý",
@@ -202537,7 +202537,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC07",
+      "code": "54BGC26",
       "name": "CB DUA LUONG QUOI",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Chế Biến Dừa Lương Quới",
@@ -202555,7 +202555,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC09",
+      "code": "54BGC43",
       "name": "CTY XNK TS BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY CP XNK Thuỷ sản Bến Tre",
@@ -202573,7 +202573,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC11",
+      "code": "49CGC11",
       "name": "CTY BADAVINA",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Badavina",
@@ -202582,7 +202582,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC12",
+      "code": "49CGC12",
       "name": "CTY CBTP TM NGOC HA",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH chế biến thực phẩm TM Ngọc Hà",
@@ -202591,7 +202591,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC13",
+      "code": "49CGC13",
       "name": "CTY DAI THANH 02",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Đại Thành",
@@ -202600,7 +202600,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC14",
+      "code": "49CGC14",
       "name": "CTY TS NGOC XUAN",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH TS Ngọc Xuân",
@@ -202609,7 +202609,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC15",
+      "code": "49CGC15",
       "name": "CTY TS DAI DAI THANH",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Thuỷ sản Đại Đại Thành",
@@ -202618,7 +202618,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC16",
+      "code": "49CGC16",
       "name": "CTY TS SONG TIEN",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - Cty CP Thủy sản Sông Tiền",
@@ -202627,7 +202627,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC17",
+      "code": "49CGC17",
       "name": "XNK THUC PHAM A CHAU",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH XNK Thực phẩm Á Châu",
@@ -202636,7 +202636,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC19",
+      "code": "49CGC19",
       "name": "GC DONG HAI LUONG 2",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Gia công Đồng Hải Lượng",
@@ -202645,7 +202645,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC20",
+      "code": "49CGC20",
       "name": "DIEN CO FANG ZHENG 2",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH điện cơ FANG ZHENG VN",
@@ -202654,7 +202654,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC22",
+      "code": "49CGC22",
       "name": "BAO BI JIANG NAN VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Bao Bì Jiang Nan VN",
@@ -202681,7 +202681,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC25",
+      "code": "49CGC25",
       "name": "CTY CB TS KIM SON",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH chế biến TS Kim Sơn",
@@ -202690,7 +202690,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC26",
+      "code": "49CGC26",
       "name": "CTY DONG HAI LUONG",
       "cuc": "Long An",
       "diadiem": "",
@@ -202699,7 +202699,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC27",
+      "code": "54BGC44",
       "name": "CTY CP TS BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY CP TS Bến Tre",
@@ -202708,7 +202708,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC29",
+      "code": "54BGC27",
       "name": "CTY TS HAI HUONG",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Thuỷ sản Hải Hương",
@@ -202717,7 +202717,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC30",
+      "code": "49CGC30",
       "name": "DUOC PHAM TIPHARCO",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP DƯỢC PHẨM TIPHARCO",
@@ -202726,7 +202726,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC31",
+      "code": "49CGC31",
       "name": "CTY NHUA MEKONG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP NHỰA MÊKÔNG",
@@ -202735,7 +202735,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC32",
+      "code": "49CGC32",
       "name": "SX TMDV HOAN VINH",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH SX TMDV HOAN VINH",
@@ -202753,7 +202753,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC34",
+      "code": "49CGC34",
       "name": "CTY XNK TS AN PHAT",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH XNK thủy sản An Phát",
@@ -202780,7 +202780,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC37",
+      "code": "49CGC37",
       "name": "THIEN NHIEN VIET",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH THIÊN NHIÊN VIỆT",
@@ -202798,7 +202798,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC39",
+      "code": "49CGC39",
       "name": "DNTN NON HUNG THINH",
       "cuc": "Long An",
       "diadiem": "Kho - DNTN NÓN BÀNG NUÔNG HƯNG THỊNH",
@@ -202807,7 +202807,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC40",
+      "code": "49CGC40",
       "name": "CTY MTV WONDO VINA",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV WONDO VINA",
@@ -202816,7 +202816,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC41",
+      "code": "49CGC41",
       "name": "CTY HONG AN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH NT-HỒNG ÂN",
@@ -202825,7 +202825,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC42",
+      "code": "49CGC42",
       "name": "CTY MAY TIEN TIEN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP may Tiền Tiến",
@@ -202834,7 +202834,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC43",
+      "code": "49CGC43",
       "name": "CTY TEX GIANG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP TEX-GIANG",
@@ -202843,7 +202843,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC44",
+      "code": "49CGC44",
       "name": "CTY MINH HUNG TG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MINH HƯNG TIỀN GIANG",
@@ -202879,7 +202879,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC48",
+      "code": "49CGC48",
       "name": "CTY TONG WEI VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH TONG WEI VIỆT NAM",
@@ -202888,7 +202888,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC49",
+      "code": "49CGC49",
       "name": "TS NAM THIEN PHAT",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH THUỶ SẢN NAM THIÊN PHÁT",
@@ -202897,7 +202897,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC50",
+      "code": "54BGC28",
       "name": "THUOC LA BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV THUỐC LÁ BẾN TRE",
@@ -202906,7 +202906,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC51",
+      "code": "54BGC45",
       "name": "TRUC GIANG BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TM Trúc Giang Bến Tre",
@@ -202924,7 +202924,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC53",
+      "code": "54BGC29",
       "name": "CTY VINH TIEN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Vĩnh Tiến",
@@ -202978,7 +202978,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC59",
+      "code": "54BGC30",
       "name": "CTY MAY THANH KIEU",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MAY MẶC THÀNH KIỀU",
@@ -203086,7 +203086,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC71",
+      "code": "49CGC71",
       "name": "CB TP XK VAN DUC",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV CB TP Xk Vạn Đức",
@@ -203095,7 +203095,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC72",
+      "code": "49CGC72",
       "name": "CTY DTXDTM QUOC TE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty ĐTXD&TM QUỐC TẾ",
@@ -203140,7 +203140,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC77",
+      "code": "49CGC77",
       "name": "SXTM MOI TRUONG XANH",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH SXDVTM MÔI TRƯỜNG XANH",
@@ -203167,7 +203167,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC7Z",
+      "code": "49CGC7Z",
       "name": "CTY MTV THAO SON",
       "cuc": "Long An",
       "diadiem": "",
@@ -203176,7 +203176,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC80",
+      "code": "49CGC80",
       "name": "MOI TRUONG VIET UC",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP MÔI TRƯỜNG VIỆT ÚC",
@@ -203266,7 +203266,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC8Z",
+      "code": "49CGC8Z",
       "name": "DOANH NGHIEP TN SD",
       "cuc": "Long An",
       "diadiem": "",
@@ -203293,7 +203293,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC92",
+      "code": "54BGC36",
       "name": "CP CHAN NUOI BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP CHĂN NUÔI C.P VIỆT NAM - CN ĐÔNG LẠNH BẾN TRE",
@@ -203302,7 +203302,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC93",
+      "code": "49CGC93",
       "name": "MOI TRUONG XANH VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP MÔI TRƯỜNG XANH VN",
@@ -203320,7 +203320,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC95",
+      "code": "49CGC95",
       "name": "CTY ROYAL FOOD",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH ROYAL FOOD",
@@ -203329,7 +203329,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC96",
+      "code": "49CGC96",
       "name": "CTY T.C UNION VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH T.C UNION VN",
@@ -203338,7 +203338,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC97",
+      "code": "49CGC97",
       "name": "DAU AN HONOROAD VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH DẦU ĂN HONOROAD VIET NAM",
@@ -203347,7 +203347,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC98",
+      "code": "49CGC98",
       "name": "FREEVIEW INDUSTRIAL",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH FREEVIEW INDUSTRIAL VN",
@@ -203356,7 +203356,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC99",
+      "code": "54BGC37",
       "name": "CTY MINWIE VIET NAM",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MINWIE VIỆT NAM",
@@ -203365,7 +203365,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGC9Z",
+      "code": "49CGZ17",
       "name": "CTY COUNT VINA",
       "cuc": "Long An",
       "diadiem": "",
@@ -203374,7 +203374,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGCA0",
+      "code": "49CGZ02",
       "name": "CTY MAY SONG TIEN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP MAY SÔNG TIỀN",
@@ -203392,7 +203392,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGCA2",
+      "code": "54BGC38",
       "name": "CTY THE GIOI VIET",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH THẾ GIỚI VIỆT",
@@ -203410,7 +203410,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGCA4",
+      "code": "54BGC54",
       "name": "CTY PUNGKOOK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV PUNGKOOK BẾN TRE",
@@ -203455,7 +203455,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGCA9",
+      "code": "49CGCA9",
       "name": "XANG DAU SOAI RAP HP",
       "cuc": "Long An",
       "diadiem": "Tổng kho xăng dầu Soài Rạp - Hiệp Phước - Công ty cổ phần kho cảng ngoại quan và thương mại dầu khí Nam Sông Hậu Gò Công",
@@ -203473,7 +203473,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGOZZ",
+      "code": "49CGOZZ",
       "name": "DIEM LUU HH XK 48CG",
       "cuc": "Long An",
       "diadiem": "Địa điểm tập kết hàng XK Mỹ Tho",
@@ -203482,7 +203482,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGR01",
+      "code": "49CGR01",
       "name": "CTY CANG MY THO",
       "cuc": "Long An",
       "diadiem": "Kho (Cảng Mỹ Tho) - Cty CP Cảng Mỹ Tho",
@@ -203491,7 +203491,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGR02",
+      "code": "49CGR02",
       "name": "CTY TM HIEP PHUOC",
       "cuc": "Long An",
       "diadiem": "Kho (Cảng Xăng dầu Xoài Rạp Hiệp Phước) - Cty CP Thương Mại Hiệp Phước",
@@ -203500,7 +203500,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGR03",
+      "code": "49CGR03",
       "name": "CANG SOAI RAP",
       "cuc": "Long An",
       "diadiem": "Cảng Soài Rạp - Cảng Soài Rạp - Hiệp Phước",
@@ -203509,7 +203509,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGRCG",
+      "code": "49CGRCG",
       "name": "HQCK CANG MY THO",
       "cuc": "Long An",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Cảng Mỹ Tho quản lý",
@@ -203527,7 +203527,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGS01",
+      "code": "49CGS01",
       "name": "NAM SONG HAU GO CONG",
       "cuc": "Long An",
       "diadiem": "Địa điểm lưu kho - Công ty Cổ phần Kho cảng ngoại quan và Thương mại dầu khí Nam Sông Hậu Gò Công",
@@ -203536,7 +203536,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX01",
+      "code": "54BGC39",
       "name": "NIDEC TOSOK PREC1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Nidec Tosok Precision VN",
@@ -203545,7 +203545,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX02",
+      "code": "49CGX02",
       "name": "GC DONG HAI LUONG 1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Gia Công Đồng Hải Lượng VN",
@@ -203554,7 +203554,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX03",
+      "code": "49CGX03",
       "name": "CTY BAO BI CN BELLA",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH bao bì công nghệ BELLA VN",
@@ -203563,7 +203563,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX04",
+      "code": "49CGX04",
       "name": "HANG TC XINDONGYA VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH hàng thủ công XINDONGYA VN",
@@ -203572,7 +203572,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX05",
+      "code": "54BGC40",
       "name": "MAY MAC ALLIANCE ONE",
       "cuc": "Long An",
       "diadiem": "Kho xưởng 1, 2,3 Cty - Cty TNHH May Mặc Alliance one",
@@ -203590,7 +203590,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX07",
+      "code": "49CGX07",
       "name": "DIEN CO FANG ZHENG1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH điện cơ FANG ZHENG VN",
@@ -203599,7 +203599,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX08",
+      "code": "49CGX08",
       "name": "NISSEI ELECT MY THO",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Nissei Electric MyTho",
@@ -203608,7 +203608,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX09",
+      "code": "54BGC41",
       "name": "FURUKAWA A SYSTEM1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Furukawa Automotive system VN",
@@ -203617,7 +203617,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX10",
+      "code": "49CGX10",
       "name": "CTY TOYONAGA",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Toyonaga (Mekong)",
@@ -203626,7 +203626,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX11",
+      "code": "49CGX11",
       "name": "KING HAMM INDUSTRIAL",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MAY MẶC KING HAMM INDUSTRIAL",
@@ -203635,7 +203635,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX12",
+      "code": "49CGX12",
       "name": "CTY EBISUYA VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH EBISUYA VIỆT NAM",
@@ -203644,7 +203644,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGX13",
+      "code": "49CGX13",
       "name": "LOC HOA DAU VN",
       "cuc": "Long An",
       "diadiem": "",
@@ -203653,7 +203653,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ01",
+      "code": "49CGZ01",
       "name": "CTY TUI SIMONE TG",
       "cuc": "Long An",
       "diadiem": "Cty TNHH Túi xách Simone Việt Nam TG",
@@ -203662,7 +203662,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ02",
+      "code": "49CGZ02",
       "name": "CTY MAY SONG TIEN",
       "cuc": "Long An",
       "diadiem": "Cty CP May Sông Tiền",
@@ -203671,7 +203671,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ03",
+      "code": "49CGZ03",
       "name": "CTY RAUQUA TIENGIANG",
       "cuc": "Long An",
       "diadiem": "Cty Cổ phần Rau Quả Tiền Giang",
@@ -203680,7 +203680,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ04",
+      "code": "49CGZ04",
       "name": "CTY HANSAE TG",
       "cuc": "Long An",
       "diadiem": "Cty TNHH HANSAE TG",
@@ -203689,7 +203689,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ05",
+      "code": "49CGZ05",
       "name": "CTY CN MINH HUNG",
       "cuc": "Long An",
       "diadiem": "Cty TNHH Công nghiệp Minh Hưng",
@@ -203698,7 +203698,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ06",
+      "code": "49CGZ06",
       "name": "CTY ROYAL CAN",
       "cuc": "Long An",
       "diadiem": "Cty TNHH Royal Can Industries (Việt Nam)",
@@ -203761,7 +203761,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ13",
+      "code": "49CGZ13",
       "name": "CTY DET KANG NA VN",
       "cuc": "Long An",
       "diadiem": "Cty TNHH Thực nghiệp Dệt Kang Na Việt Nam",
@@ -203770,7 +203770,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ14",
+      "code": "49CGZ14",
       "name": "CTY THAO SON",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV Thảo Sơn",
@@ -203779,7 +203779,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ15",
+      "code": "49CGZ15",
       "name": "CTY MASTER C&D VN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Master C&D (Việt Nam)",
@@ -203788,7 +203788,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ16",
+      "code": "49CGZ16",
       "name": "DNTN SD",
       "cuc": "Long An",
       "diadiem": "Doanh nghiệp tư nhân SD",
@@ -203797,7 +203797,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ17",
+      "code": "49CGZ17",
       "name": "CTY COUNT VINA",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Count Vina",
@@ -203833,7 +203833,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ21",
+      "code": "54BGC01",
       "name": "CT MAY TINH CUU LONG",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Máy tính Cửu Long",
@@ -203842,7 +203842,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ22",
+      "code": "49CGZ22",
       "name": "CT THEP QUANG THUONG",
       "cuc": "Long An",
       "diadiem": "Cty TNHH thép không gỉ Quảng Thượng, Việt Nam",
@@ -203851,7 +203851,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ23",
+      "code": "54BGC02",
       "name": "CTY DONG HAI BEN TRE",
       "cuc": "Long An",
       "diadiem": "Cty CP Đông Hải Bến Tre",
@@ -203914,7 +203914,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ30",
+      "code": "49CGZ30",
       "name": "CTY DU DUC VN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Dụ Đức Việt Nam",
@@ -203923,7 +203923,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ31",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -203932,7 +203932,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ32",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -203941,7 +203941,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ33",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -203950,7 +203950,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ34",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -203968,7 +203968,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ36",
+      "code": "49CGZ36",
       "name": "CTY EMIVEST FEEDMILL",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH EMIVEST FEEDMILL (TG) VIỆT NAM",
@@ -203977,7 +203977,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ37",
+      "code": "54BGC03",
       "name": "CTY DT BINH DIEN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Điện tử Bình Điền",
@@ -203986,7 +203986,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ38",
+      "code": "49CGZ38",
       "name": "CTY CBTPXK VAN DUC",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV CBTPXK Vạn Đức Tiền Giang",
@@ -203995,7 +203995,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ39",
+      "code": "49CGZ39",
       "name": "CTY MT",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MT",
@@ -204004,7 +204004,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ40",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -204013,7 +204013,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ41",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -204022,7 +204022,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ42",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -204031,7 +204031,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ43",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -204040,7 +204040,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ44",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -204049,7 +204049,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ45",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -204058,7 +204058,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ46",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -204067,7 +204067,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ47",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -204076,7 +204076,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ48",
+      "code": "49CGZ48",
       "name": "CTY TS VINH QUANG",
       "cuc": "Long An",
       "diadiem": "Công ty cổ phần thủy sản Vinh Quang",
@@ -204085,7 +204085,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ49",
+      "code": "49CGZ49",
       "name": "CTY THUAN PHONG",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH sản xuất chế biến nông thủy sản xuất khẩu Thuận Phong",
@@ -204184,7 +204184,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ60",
+      "code": "49CGZ60",
       "name": "CTY XK NON VIET",
       "cuc": "Long An",
       "diadiem": "",
@@ -204193,7 +204193,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ61",
+      "code": "54BGC05",
       "name": "CTY CORONET VN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Coronet Việt Nam",
@@ -204202,7 +204202,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ62",
+      "code": "49CGZ62",
       "name": "CY GIANG MAY VIET",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Giang Mây Việt",
@@ -204220,7 +204220,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ64",
+      "code": "54BGC04",
       "name": "CTY UNISOLL VINA",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Unisoll Vina",
@@ -204238,7 +204238,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48CGZ66",
+      "code": "49CGZ66",
       "name": "CTY JACOBI CARBONS",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV Jacobi Carbons Việt Nam",
@@ -204373,7 +204373,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48F1C15",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "Long An",
       "diadiem": "",
@@ -204715,7 +204715,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48F1Z12",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "Long An",
       "diadiem": "Cty TNHH MTV VINA ASTEC",
@@ -205597,7 +205597,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48F2C51",
+      "code": "49CGZ04",
       "name": "CTY HANSAE TG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Hansae TG",
@@ -206155,7 +206155,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "48F2CB5",
+      "code": "49CGZ15",
       "name": "CTY MASTER C&D VN",
       "cuc": "Long An",
       "diadiem": "Kho - CTy TNHH MASTER C&D (Việt Nam)",
@@ -207748,7 +207748,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49BEGBE",
+      "code": "49BBGBE",
       "name": "DOI NV SO THUONG DT",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng do Đội nghiệp vụ Sở Thượng - Chi cục HQ CK Thường Phước quản lý",
@@ -207757,7 +207757,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49BEOZZ",
+      "code": "49BBOZY",
       "name": "DIEM LUU HH XK 49BE",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng XK Sở Thượng",
@@ -207766,7 +207766,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49BFGBF",
+      "code": "49BGGBF",
       "name": "DOI NV THONG BINH DT",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng do Đội nghiệp vụ Thông Bình - Chi cục HQ CK Dinh Bà quản lý",
@@ -207775,7 +207775,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49BFOZZ",
+      "code": "49BGOZY",
       "name": "DIEM LUU HH XK 49BF",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng XK Thông Bình",
@@ -207829,7 +207829,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C01",
+      "code": "49C2C20",
       "name": "CTY XNK Y TE DOMESCO",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm KTTT HH XNK - Cty CP XNK y tế Domesco nhập khẩu",
@@ -207838,7 +207838,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C02",
+      "code": "49C2C21",
       "name": "CTY TS PHAT TIEN",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm KTTT HH XK - Cty TNHH Thuỷ sản Phát Tiến",
@@ -207847,7 +207847,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C03",
+      "code": "49C2C22",
       "name": "CTY CP TO CHAU",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm KTTT HH XK - Cty CP Tô Châu",
@@ -207856,7 +207856,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C04",
+      "code": "49C2C23",
       "name": "CTY T.A TS HUNG CA",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm KTTT HH XK - Cty CP thức ăn TS Hùng Cá",
@@ -207865,7 +207865,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C05",
+      "code": "49C2C24",
       "name": "CTY TS PHAT TIEN 2",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty CP Thủy sản Phát Tiến 2",
@@ -207874,7 +207874,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C06",
+      "code": "49C2C25",
       "name": "CTY TACN PHAT TIEN 3",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty CP Thức ăn Chăn nuôi Phát Tiến 3",
@@ -207883,7 +207883,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C07",
+      "code": "49C2C26",
       "name": "CTY MAY PHUNG NGUYEN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH MTV may mặc Phụng Nguyên",
@@ -207892,7 +207892,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C08",
+      "code": "49C2C27",
       "name": "CTY THUY SAN HAI NAM",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH thủy sản Hải Nắm",
@@ -207901,7 +207901,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C09",
+      "code": "49C2C28",
       "name": "FASHI GARMENT MEKONG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Fashion Garment Mekong",
@@ -207910,7 +207910,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C10",
+      "code": "49C2C29",
       "name": "CTY XNK XUAN HOANG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH thương mại dịch vụ xuất nhập khẩu Xuân Hoàng",
@@ -207919,7 +207919,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C11",
+      "code": "49C2C30",
       "name": "CTY DET MAY DAI NAM",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH dệt may Đại Nam",
@@ -207928,7 +207928,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C12",
+      "code": "49C2C31",
       "name": "CTY TNHH SOLETECH",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Soletech",
@@ -207937,7 +207937,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C13",
+      "code": "49C2C32",
       "name": "CT THUY SAN FEED ONE",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH thức ăn thủy sản Feed One",
@@ -207946,7 +207946,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C14",
+      "code": "49C2C33",
       "name": "CTY DAIPHAT GARMENTS",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Đại Phát GARMENTS",
@@ -207955,7 +207955,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C15",
+      "code": "49C2C34",
       "name": "THUC PHAM ONE ONE MN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần thực phẩm One One Miền Nam",
@@ -207973,7 +207973,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C18",
+      "code": "49C2C36",
       "name": "CTY CP HUNG CA 6",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Hùng Cá 6",
@@ -207982,7 +207982,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1C19",
+      "code": "49C2C37",
       "name": "CTY PHUONG ANH DTHAP",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Phương Anh Đồng Tháp",
@@ -207991,7 +207991,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1OZZ",
+      "code": "49C2OZ1",
       "name": "DIEM LUU HH XK 49C1",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng XK Cao Lãnh",
@@ -208000,7 +208000,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1RC1",
+      "code": "49C2RC1",
       "name": "HQ CANG CAO LANH",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Cảng Đồng Tháp - KV Cao Lãnh quản lý",
@@ -208009,7 +208009,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1S01",
+      "code": "49C2S05",
       "name": "CTY DAU KHI DT",
       "cuc": "Đồng Tháp",
       "diadiem": "Cảng xăng dầu chuyên dùng Đồng Tháp - Cty Dầu khí Đồng Tháp",
@@ -208018,7 +208018,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1S02",
+      "code": "49C2S06",
       "name": "TAN CANG-CAO LANH",
       "cuc": "Đồng Tháp",
       "diadiem": "Cảng Tân Cảng - Cao Lãnh, Cty CP vận tải thủy Tân Cảng",
@@ -208036,7 +208036,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1S04",
+      "code": "49C2S07",
       "name": "CTY LD NGHI PHONG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Liên Doanh Nghị Phong",
@@ -208045,7 +208045,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1S05",
+      "code": "49C2S08",
       "name": "CTY CP PT HUNG CA 2",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty CP Phát triển Hùng Cá",
@@ -208054,7 +208054,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1S06",
+      "code": "49C2S09",
       "name": "KHO XD TQT PETIMEX",
       "cuc": "Đồng Tháp",
       "diadiem": "Tổng kho xăng dầu Trần Quốc Toản - Công ty CP Thương mại Đồng Tháp (Petimex)",
@@ -208063,7 +208063,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z01",
+      "code": "49C2Z21",
       "name": "DNTN MY HIEP",
       "cuc": "Đồng Tháp",
       "diadiem": "Doanh nghiệp tư nhân Mỹ Hiệp",
@@ -208072,7 +208072,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z02",
+      "code": "49C2Z22",
       "name": "CTY TMDK DONG THAP",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH MTV thương mại dầu khí Đồng Tháp",
@@ -208081,7 +208081,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z03",
+      "code": "49C2Z23",
       "name": "CTY TATS VINH HOAN 1",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần thức ăn thủy sản Vĩnh Hoàn 1",
@@ -208090,7 +208090,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z04",
+      "code": "49C2Z33",
       "name": "CTCP SAO MAI",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Sao Mai",
@@ -208099,7 +208099,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z05",
+      "code": "49C2Z33",
       "name": "CTCP SAO MAI",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Sao Mai",
@@ -208108,7 +208108,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z06",
+      "code": "49C2Z26",
       "name": "CT KDXXLG CAM NGUYEN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH MTV kinh doanh và xay xát lúa gạo Cẩm Nguyên",
@@ -208117,7 +208117,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z07",
+      "code": "49C2Z07",
       "name": "CTCP YTE DOMESCO",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần XNK y tế DOMESCO",
@@ -208126,7 +208126,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z08",
+      "code": "49C2Z08",
       "name": "CTCP TMTS A CHAU",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần thương mại thủy sản Á Châu",
@@ -208135,7 +208135,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z09",
+      "code": "49C2Z09",
       "name": "CTCP TATS HUNG CA",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần thức ăn thủy sản Hùng Cá",
@@ -208144,7 +208144,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z10",
+      "code": "49C2Z10",
       "name": "CT MAYMAC KHANGTHINH",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH may mặc Khang Thịnh",
@@ -208153,7 +208153,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z11",
+      "code": "49C2Z28",
       "name": "CTCP VINH HOAN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Vĩnh Hoàn",
@@ -208162,7 +208162,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z12",
+      "code": "49C2Z28",
       "name": "CTCP VINH HOAN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Vĩnh Hoàn",
@@ -208171,7 +208171,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z13",
+      "code": "49C2Z28",
       "name": "CTCP VINH HOAN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Vĩnh Hoàn",
@@ -208180,7 +208180,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z16",
+      "code": "49C2Z29",
       "name": "CTY CBTS HOANG LONG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH MTV chế biến thủy sản Hoàng Long",
@@ -208189,7 +208189,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z17",
+      "code": "49C2Z30",
       "name": "CTY TNHH HUNG CA",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Hùng Cá",
@@ -208198,7 +208198,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z18",
+      "code": "49C2Z31",
       "name": "CTY CO PHAN VAN Y",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty Cổ phần Vạn Ý",
@@ -208207,7 +208207,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z19",
+      "code": "49C2Z32",
       "name": "CTY MAY AN LONG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH May An Long",
@@ -208216,7 +208216,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "49C1Z20",
+      "code": "49C2Z20",
       "name": "CTY TNHH TY THAC",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Tỷ Thạc",
@@ -210664,7 +210664,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C1W06",
+      "code": "51C1W10",
       "name": "KNQ THO VI LOGISTICS",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Công ty TNHH Thoresen - Vinama Logistics",
@@ -211033,7 +211033,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2C02",
+      "code": "51C1C74",
       "name": "CTY GOM GRANITE VTC",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Công ty Cổ phần Gốm sứ Granite VTC",
@@ -211042,7 +211042,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2C03",
+      "code": "51C1C75",
       "name": "TCT BA SON",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Tổng công ty Ba Sơn",
@@ -211087,7 +211087,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2R01",
+      "code": "51C1S11",
       "name": "CANG TH THI VAI",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Cảng tổng hợp Thị Vải",
@@ -211096,7 +211096,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2S01",
+      "code": "51C1S09",
       "name": "CANG CONTAINER SITV",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "CFS/ Bãi containr - Cảng container SITV",
@@ -211105,7 +211105,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2S02",
+      "code": "51C1S10",
       "name": "CANG QT SP-PSA",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Bãi Container - Cảng Quốc tế SP-PSA",
@@ -211114,7 +211114,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2S03",
+      "code": "51C1S11",
       "name": "CANG TH THI VAI",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Cảng Tổng hợp Thị Vải",
@@ -211123,7 +211123,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2S04",
+      "code": "51C1S12",
       "name": "CANG QT THI VAI",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Công Ty TNHH Cảng Quốc tế Thị Vải",
@@ -211159,7 +211159,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2W03",
+      "code": "51C1W11",
       "name": "DAU KHI PHU MY PTSC",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Cảng DV dầu khí Phú Mỹ tổng hợp PTSC ( cảng biển)",
@@ -211204,7 +211204,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2W08",
+      "code": "51C1W12",
       "name": "CTY CP LEC GROUP",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Công ty cổ phần LEC Group",
@@ -211213,7 +211213,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2W09",
+      "code": "51C1W09",
       "name": "KNQ CTY DV KV PTL",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Cty TNHH dịch vụ kho vận PTL",
@@ -211222,7 +211222,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2W10",
+      "code": "51C1W10",
       "name": "KNQ THO VI LOGISTICS",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Công ty TNHH Thoresen - Vinama Logistics",
@@ -211231,7 +211231,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "51C2W13",
+      "code": "51C1W13",
       "name": "KNQ CTY C QTE SP PSA",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Công ty TNHH Cảng quốc tế SP-PSA",
@@ -212725,7 +212725,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "53BKGBK",
+      "code": "53BCGBK",
       "name": "HQCK GIANG THANH",
       "cuc": "Kiên Giang",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Giang Thành quản lý",
@@ -212734,7 +212734,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "53BKOZZ",
+      "code": "53BCOZY",
       "name": "DIEM LUU HH XK 53BK",
       "cuc": "Kiên Giang",
       "diadiem": "Địa điểm tập kết hàng XK Giang Thành",
@@ -212743,7 +212743,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "53CDC01",
+      "code": "53BCC14",
       "name": "CTY BAO BI HA TIEN",
       "cuc": "Kiên Giang",
       "diadiem": "Địa điểm kiểm tra - Cty CP Bao bì Hà Tiên",
@@ -212761,7 +212761,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "53CDS02",
+      "code": "53BCS02",
       "name": "CTY XI MANG HOLCIM",
       "cuc": "Kiên Giang",
       "diadiem": "Kho thạch cao, than đá - Cty TNHH Xi măng HOLCIM",
@@ -213301,7 +213301,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "54CDC13",
+      "code": "49CGC01",
       "name": "CTY GO DANG",
       "cuc": "Cần Thơ",
       "diadiem": "Chân công trình của Nhà máy SX thức ăn thủy sản - Cty TNHH Một thành viên Gò Đàng",
@@ -213436,7 +213436,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "54CDC30",
+      "code": "43NGZA3",
       "name": "CTY YAZAKI EDS VN",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yazaki Eds Việt Nam",
@@ -214552,7 +214552,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "54CEC12",
+      "code": "34NGCB4",
       "name": "CTY TNHH HAI THANH",
       "cuc": "Cần Thơ",
       "diadiem": "Nơi sản xuất - Công ty TNHH Hải Thanh",
@@ -214885,7 +214885,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "54CFC08",
+      "code": "43NGZA3",
       "name": "CTY YAZAKI EDS VN",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yazaki Eds Việt Nam",
@@ -215839,7 +215839,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "54PHC57",
+      "code": "28PLC82",
       "name": "CTY PHU HUNG",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Phú Hưng",
@@ -216127,7 +216127,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "54PHC93",
+      "code": "49CGC48",
       "name": "CTY TONG WEI VN",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH TONG WEI Việt Nam",
@@ -216370,7 +216370,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "54PHCAM",
+      "code": "34NGCB4",
       "name": "CTY TNHH HAI THANH",
       "cuc": "Cần Thơ",
       "diadiem": "Nơi sản xuất - Công ty TNHH Hải Thanh",
@@ -216766,7 +216766,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "54PHCE3",
+      "code": "28PLC83",
       "name": "CTY TIEN HUNG",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SX TM DV Đầu Tư Tiến Hưng",
@@ -219691,7 +219691,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "60C1CC8",
+      "code": "47D3Z16",
       "name": "CTY TNHH THANH BINH",
       "cuc": "Quảng Nam",
       "diadiem": "Công ty TNHH Thanh Bình",
@@ -220060,7 +220060,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "60C2GC2",
+      "code": "60C1GC2",
       "name": "DOI NV TAY GIANG",
       "cuc": "Quảng Nam",
       "diadiem": "Địa điểm tập kết hàng do Đội Tây Giang quản lý",
@@ -220069,7 +220069,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Lưu Kho"
     },
     {
-      "code": "60C2OZZ",
+      "code": "60C1OZY",
       "name": "DIEM LUU HH XK 60C2",
       "cuc": "Quảng Nam",
       "diadiem": "Địa điểm tập kết hàng XK Đội Tây Giang Điện Nam - Điện Ngọc",
@@ -224340,6 +224340,177 @@ const LOCATION_DATABASE = {
       "cuc": "Cục HQ thử nghiệm",
       "diadiem": "Địa điểm kiểm tra - Chi cục Hải quan thử nghiệm 2",
       "address": "TCHQ",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "03PACFF",
+      "name": "CTY CP THEP NGU PHUC",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty cổ phần thép Ngũ Phúc",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "03PACGB",
+      "name": "CTY SINCERITE VN",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty TNHH Sincerite Việt Nam",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "03PACGC",
+      "name": "WISDOM INTELLIGENCE",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty TNHH Wisdom Intelligence Technology",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "03PACZ0",
+      "name": "CTY CN NISHINA VN",
+      "cuc": "Hải Phòng",
+      "diadiem": "",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "27BIG01",
+      "name": "CK CHIENG KHUONG",
+      "cuc": "Điện Biên",
+      "diadiem": "Địa điểm tập kết hàng do HQ Sơn La quản lý (Cửa khẩu Chiềng Khương)",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "27BIG02",
+      "name": "HQ SON LA",
+      "cuc": "Điện Biên",
+      "diadiem": "Địa điểm tập kết hàng do HQ Sơn La quản lý",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "28CDCAZ",
+      "name": "CTY TNHH GIANG CUONG",
+      "cuc": "Hà Nam Ninh",
+      "diadiem": "Công ty Giang Cường",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "28PLCG5",
+      "name": "THUC AN CHAN NUOI HN",
+      "cuc": "Hà Nam Ninh",
+      "diadiem": "Công ty Cổ phần thức ăn chăn nuôi Hà Nội",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "41D1CDE",
+      "name": "TO LUA DONG PHUONG",
+      "cuc": "Khánh Hòa",
+      "diadiem": "Công ty TNHH Con đường Tơ lụa Đông Phương",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "41D1CDG",
+      "name": "CTY TBK GREEN FOOD",
+      "cuc": "Khánh Hòa",
+      "diadiem": "Công ty Cổ phần TBK Green Food",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "49C2C35",
+      "name": "CTY MAY MAC BOTHWIN",
+      "cuc": "Đồng Tháp",
+      "diadiem": "Công ty Cổ phần may mặc BOTHWIN Việt Nam",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "49C2C38",
+      "name": "NGOAI TROI HUASHUO",
+      "cuc": "Đồng Tháp",
+      "diadiem": "Công ty TNHH Thiết bị sản phẩm ngoài trời HUASHUO",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "49CGW01",
+      "name": "KNQ DK NSH GO CONG",
+      "cuc": "Đồng Tháp",
+      "diadiem": "Kho ngoại quan - Công ty CP kho cảng ngoại quan và thương mại Dầu khí Nam Sông Hậu Gò Công",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "03PACZB",
+      "name": "CTY DONG SIN VINA",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty TNHH Dong Sin Vina",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "03PACZC",
+      "name": "CTY VIET NAM INNOVA",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty TNHH Việt Nam Innova",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "28PLCG6",
+      "name": "THUC AN CHAN NUOI HN",
+      "cuc": "Hà Nam Ninh",
+      "diadiem": "Công ty Cổ phần thức ăn chăn nuôi Hà Nội",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "41D1CDH",
+      "name": "CTY TBK GREEN FOOD",
+      "cuc": "Khánh Hòa",
+      "diadiem": "Công ty Cổ phần TBK Green Food",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "41D1CDI",
+      "name": "CTY TBK GREEN FOOD 2",
+      "cuc": "Khánh Hòa",
+      "diadiem": "Công ty Cổ phần TBK Green Food 2",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho"
+    },
+    {
+      "code": "54BGC60",
+      "name": "CTY NANG LUONG VPL",
+      "cuc": "Cần Thơ",
+      "diadiem": "Công ty Cổ phần Năng lượng VPL",
+      "address": "",
       "notes": "",
       "category": "Địa Điểm Lưu Kho"
     }
@@ -224859,7 +225030,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01BTC04",
+      "code": "13BTC04",
       "name": "CT THIEN AN VIET NAM",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH ngành gỗ Thiên An Việt Nam",
@@ -224886,7 +225057,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01BTC07",
+      "code": "13BTC07",
       "name": "CTY CP DA BINH MINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP Đá Bình Minh",
@@ -224913,7 +225084,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01BTC10",
+      "code": "13BTC10",
       "name": "CTY DA TRANG BAO LAI",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH MTV Đá trắng Bảo Lai",
@@ -224931,7 +225102,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01BTC12",
+      "code": "13BTC12",
       "name": "CT CP XNK VANPHUC YB",
       "cuc": "Hà Nội",
       "diadiem": "Công ty cổ phần XNK Vạn Phúc Yên Bái",
@@ -224967,7 +225138,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01BTC16",
+      "code": "13BTC16",
       "name": "CTY DA CAU VONG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP thương mại Đá Cầu Vồng",
@@ -224985,7 +225156,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01BTC18",
+      "code": "13BTC18",
       "name": "CTY CP AN TIEN INDS",
       "cuc": "Hà Nội",
       "diadiem": "Công ty cổ phần An Tiến Industries",
@@ -229035,7 +229206,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01M1Z01",
+      "code": "01M1CF4",
       "name": "CT B.BRAUN VIET NAM",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH B.Braun Việt Nam",
@@ -231843,7 +232014,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01NVZ31",
+      "code": "02PJX09",
       "name": "CTY DAIWA PLASTICS",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Daiwa Plastics Th¨ng Long",
@@ -233616,7 +233787,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC01",
+      "code": "01M1CE2",
       "name": "CTY VINAFCO",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra tập trung Cty Vinafco",
@@ -233625,7 +233796,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC02",
+      "code": "01M1CE3",
       "name": "CTY MSA HAPRO",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Msa Hapro",
@@ -233643,7 +233814,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC04",
+      "code": "01M1CE4",
       "name": "PHICH NUOC RANG DONG",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Bóng đèn phích nước Rạng Đông",
@@ -233688,7 +233859,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC09",
+      "code": "01M1CE5",
       "name": "CTY DIANA",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Diana",
@@ -233697,7 +233868,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC10",
+      "code": "01M1CE6",
       "name": "YAMAHA MOTOR VN",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Yamaha Motor VN",
@@ -233715,7 +233886,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC12",
+      "code": "01M1CE7",
       "name": "CTY SUMI-HANEL",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Sumi Hanel",
@@ -233724,7 +233895,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC13",
+      "code": "01M1CE8",
       "name": "CTY HINO MOTORS VN",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Hino Motors Việt Nam",
@@ -233733,7 +233904,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC14",
+      "code": "01M1CE9",
       "name": "DET KIM DONG XUAN",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Dệt kim Đông Xuân",
@@ -233742,7 +233913,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC15",
+      "code": "01M1CF1",
       "name": "CTY GIAY NGOC HA",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Giầy Ngọc Hà",
@@ -233751,7 +233922,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC16",
+      "code": "01M1CF2",
       "name": "CTY GIAY THUONG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Giầy Thượng Đình",
@@ -233760,7 +233931,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC17",
+      "code": "01M1CF3",
       "name": "THUOC LA THANG LONG",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra Cty Thuốc lá Thăng Long",
@@ -233769,7 +233940,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC18",
+      "code": "01M1CE4",
       "name": "PHICH NUOC RANG DONG",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm kiểm tra - Công ty CP Bóng đèn Phích nước Rạng Đông",
@@ -233778,7 +233949,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC19",
+      "code": "01M1CF4",
       "name": "CT B.BRAUN VIET NAM",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH B.Braun Việt Nam",
@@ -233805,7 +233976,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC23",
+      "code": "01M1CF5",
       "name": "DEAJIN SANUP VIETNAM",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH MTV Deajin Sanup Việt Nam",
@@ -233832,7 +234003,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC26",
+      "code": "01M1CF6",
       "name": "CTY SX VINH QUANG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Sản xuất Vinh Quang",
@@ -233859,7 +234030,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC29",
+      "code": "01M1CF6",
       "name": "CTY SX VINH QUANG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Sản xuất Vinh Quang",
@@ -233895,7 +234066,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC33",
+      "code": "01M1CF7",
       "name": "CTY THEP MITSUI TL",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Kết cấu Thép Mitsui Thăng Long",
@@ -233922,7 +234093,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLC36",
+      "code": "01M1ZE4",
       "name": "CTY GIAY THANG LONG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty cổ phần Giầy Thăng Long",
@@ -233949,7 +234120,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLCPL",
+      "code": "01M1CF9",
       "name": "HQ QL HANG DTGC",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Đầu tư - Gia công quản lý",
@@ -233958,7 +234129,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLOZZ",
+      "code": "01M1O01",
       "name": "DIEM LUU HH XK 01PL",
       "cuc": "Hà Nội",
       "diadiem": "Địa điểm tập kết hàng XK Đầu tư - Gia công",
@@ -233967,7 +234138,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ01",
+      "code": "01M1ZC9",
       "name": "CTY SHINHAN VINA",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Shinhan Vina",
@@ -233976,7 +234147,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ02",
+      "code": "01M1ZD1",
       "name": "CTY MAY CHIEN THANG",
       "cuc": "Hà Nội",
       "diadiem": "Cty cổ phần May Chiến thắng",
@@ -233985,7 +234156,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ03",
+      "code": "01M1ZD2",
       "name": "CTY CP ARKSUN VN",
       "cuc": "Hà Nội",
       "diadiem": "Cty Cổ phần Arksun Việt Nam",
@@ -234003,7 +234174,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ05",
+      "code": "01M1ZD3",
       "name": "CTY VAN LAACH ASIA",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Van Laach Asia",
@@ -234012,7 +234183,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ06",
+      "code": "01M1ZD4",
       "name": "CTY GOLDSUN VIET NAM",
       "cuc": "Hà Nội",
       "diadiem": "Cty CP Goldsun Việt Nam",
@@ -234048,7 +234219,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ10",
+      "code": "01M1ZD5",
       "name": "CTY TNHH MINH TRI",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Minh Trí",
@@ -234093,7 +234264,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ15",
+      "code": "01M1ZD6",
       "name": "CTY NETWORK CABLE VN",
       "cuc": "Hà Nội",
       "diadiem": "Cty TNHH Network Cable Việt Nam",
@@ -234120,7 +234291,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ18",
+      "code": "01M1ZD7",
       "name": "DNTN CAPHE MINH TIEN",
       "cuc": "Hà Nội",
       "diadiem": "Doanh nghiệp tư nhân Cà phê Minh Tiến",
@@ -234174,7 +234345,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ24",
+      "code": "01M1ZD8",
       "name": "CTY TNHH TISO FOOD",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH TISO FOOD",
@@ -234201,7 +234372,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ27",
+      "code": "01M1ZD9",
       "name": "CTY TNHH CHUNG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Chung Đỉnh",
@@ -234210,7 +234381,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ28",
+      "code": "01M1ZD9",
       "name": "CTY TNHH CHUNG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Chung Đỉnh",
@@ -234219,7 +234390,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ29",
+      "code": "01M1ZD9",
       "name": "CTY TNHH CHUNG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Chung Đỉnh",
@@ -234228,7 +234399,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ30",
+      "code": "01M1ZD9",
       "name": "CTY TNHH CHUNG DINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Chung Đỉnh",
@@ -234255,7 +234426,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ33",
+      "code": "01M1ZE1",
       "name": "CTY THU CONG MY NGHE",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP XNK Thủ công mỹ nghệ",
@@ -234282,7 +234453,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ36",
+      "code": "01M1ZE2",
       "name": "CT CPTM KHANGVINH PP",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP thương mại Khang Vĩnh Phong Phú",
@@ -234336,7 +234507,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ42",
+      "code": "01M1ZE3",
       "name": "CTY TNHH C-C VINA",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH C&C VINA",
@@ -234354,7 +234525,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ44",
+      "code": "01M1ZE4",
       "name": "CTY GIAY THANG LONG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP Giầy Thăng Long",
@@ -234399,7 +234570,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ49",
+      "code": "01M1ZE5",
       "name": "CTY CANYON CHAU A",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Canyon Châu Á",
@@ -234417,7 +234588,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ51",
+      "code": "01M1ZE6",
       "name": "CTY MTV CO KHI Z179",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH MTV cơ khí Z179",
@@ -234426,7 +234597,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ52",
+      "code": "01M1ZE7",
       "name": "CT MYNGHE THANG LONG",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP XNK Mỹ nghệ Thăng Long",
@@ -234435,7 +234606,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ53",
+      "code": "01M1ZE8",
       "name": "CTY PLNC VAN DIEN",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP Phân lân nung chảy Văn Điển",
@@ -234444,7 +234615,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ54",
+      "code": "01M1ZE9",
       "name": "CTY TOYOTA TSUSHO VN",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Toyota Tsusho Việt Nam",
@@ -234462,7 +234633,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ56",
+      "code": "01M1ZF1",
       "name": "CTCP BANH KEO HAI HA",
       "cuc": "Hà Nội",
       "diadiem": "Công ty CP Bánh kẹo Hải Hà",
@@ -234543,7 +234714,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ65",
+      "code": "01M1ZF2",
       "name": "CTY BAOBI-TM ANH DUC",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH bao bì và Thương mại Anh Đức",
@@ -234570,7 +234741,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ68",
+      "code": "01M1ZF3",
       "name": "CTY XNK TMTH AN BINH",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH XNK Thương mại tổng hợp An Bình",
@@ -234597,7 +234768,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ71",
+      "code": "01M1ZF4",
       "name": "CT YAMAGATA SOLUTION",
       "cuc": "Hà Nội",
       "diadiem": "Công ty TNHH Yamagata Solutions Việt Nam",
@@ -234705,7 +234876,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ84",
+      "code": "01M1ZF5",
       "name": "CTCP PIN HA NOI",
       "cuc": "Hà Nội",
       "diadiem": "Công ty Cổ phần Pin Hà Nội",
@@ -234750,7 +234921,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ89",
+      "code": "01M1ZF6",
       "name": "CTCP XNK TOAN TAM",
       "cuc": "Hà Nội",
       "diadiem": "Công ty Cổ phần XNK Toàn Tâm",
@@ -234759,7 +234930,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "01PLZ90",
+      "code": "01M1ZF7",
       "name": "CTCP IN HA NOI",
       "cuc": "Hà Nội",
       "diadiem": "Công ty Cổ phần in Hà Nội",
@@ -238332,7 +238503,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS02",
+      "code": "02H1S25",
       "name": "LD PT TIEP VAN SO 1",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238440,7 +238611,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS14",
+      "code": "02H1S17",
       "name": "CTY GAS PETROLIMEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238449,7 +238620,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS15",
+      "code": "02H1S18",
       "name": "HOA DAU PETROLIMEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238458,7 +238629,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS16",
+      "code": "02H1S27",
       "name": "CASTROL BP PETRO LTD",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238467,7 +238638,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS17",
+      "code": "02H1S22",
       "name": "TM SP HD LAMTAICHANH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238476,7 +238647,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS18",
+      "code": "02H1S21",
       "name": "NHUA DUONG PERTRO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238485,7 +238656,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS19",
+      "code": "02H1S20",
       "name": "MTV DAU KHI TP.HCM 1",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238494,7 +238665,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS20",
+      "code": "02H1S23",
       "name": "XANG DAU NHA BE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238503,7 +238674,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CHS21",
+      "code": "02H1S19",
       "name": "KHO VK102/CUC HC/QK7",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -238701,7 +238872,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02CIY05",
+      "code": "43NGZA8",
       "name": "CTY TNHH THIEN PHU",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "CTy TNHH Thiên phú",
@@ -240690,7 +240861,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F1Z02",
+      "code": "02F1X30",
       "name": "CTY MAY MAC KIM HONG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Công ty TNHH may mặc Kim Hồng",
@@ -240969,7 +241140,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2OZZ",
+      "code": "02F1OZY",
       "name": "DIEM LUU HH XK 02F2",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm tập kết hàng XK Linh Trung 2",
@@ -240978,7 +241149,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X01",
+      "code": "02F1X22",
       "name": "GREYSTONE DATA SYS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty Greystone Data sysytems Việt Nam",
@@ -240987,7 +241158,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X02",
+      "code": "02F1X23",
       "name": "CTY BUILD UP VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH BUILD UP VIỆT NAM",
@@ -240996,7 +241167,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X03",
+      "code": "02F1X24",
       "name": "CTY CN DA XAY DUNG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CN Đá Xây Dựng Việt Nam",
@@ -241005,7 +241176,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X04",
+      "code": "02F1X25",
       "name": "CTY DI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH D.I",
@@ -241014,7 +241185,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X05",
+      "code": "02F1X26",
       "name": "CTY DAI PHAT",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đài Phát",
@@ -241023,7 +241194,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X06",
+      "code": "02F1X27",
       "name": "CTY DID ELECTRONICS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DID Electronics Việt Nam",
@@ -241032,7 +241203,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X07",
+      "code": "02F1X28",
       "name": "CTY FREETREND A",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Freetrend A",
@@ -241059,7 +241230,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X10",
+      "code": "02F1X29",
       "name": "CTY IWASAKI ELECTRIC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH IWASAKI ELECTRIC Việt Nam",
@@ -241068,7 +241239,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X11",
+      "code": "02F1X30",
       "name": "CTY MAY MAC KIM HONG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH may mặc Kim Hồng",
@@ -241077,7 +241248,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X12",
+      "code": "02F1X31",
       "name": "CTY MEINAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MEINAN (VIỆT NAM)",
@@ -241104,7 +241275,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X15",
+      "code": "02F1X32",
       "name": "SADEV DECOLLETAGE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Sadev Decolletage Việt Nam (LT2)",
@@ -241113,7 +241284,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X16",
+      "code": "02F1X33",
       "name": "CTY SAP VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SAP Việt Nam",
@@ -241122,7 +241293,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X17",
+      "code": "02F1X34",
       "name": "CTY SPRINTA VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Sprinta Việt Nam",
@@ -241140,7 +241311,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X19",
+      "code": "02F1X35",
       "name": "THEODORE ALEXANDER",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Theodore Alexander",
@@ -241158,7 +241329,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X21",
+      "code": "02F1X36",
       "name": "CTY VDH SAFES SAIGON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH VDH SAFES SAI GON",
@@ -241167,7 +241338,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X22",
+      "code": "02F1X37",
       "name": "CTY VINA WOOD",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Vina Wood",
@@ -241176,7 +241347,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X23",
+      "code": "02F1X38",
       "name": "CTY YESUM VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yesum Vina",
@@ -241185,7 +241356,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2X24",
+      "code": "02F1X39",
       "name": "CTY YOUYOUWING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Youyouwing",
@@ -241194,7 +241365,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2XF2",
+      "code": "02F1XF2",
       "name": "KCX LINH TRUNG II",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm tập kết hàng do HQ KCX Linh Trung II quản lý",
@@ -241212,7 +241383,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2Z02",
+      "code": "02F1Z33",
       "name": "CTY KIM LOAI SAI GON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Công ty TNHH gia công kim loại Sài Gòn",
@@ -241293,7 +241464,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2Z11",
+      "code": "02F1X34",
       "name": "CTY SPRINTA VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Sprinta VN",
@@ -241329,7 +241500,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02F2Z15",
+      "code": "02F1X39",
       "name": "CTY YOUYOUWING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Youyouwing",
@@ -241878,7 +242049,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2OZZ",
+      "code": "02H1OZY",
       "name": "DIEM LUU HH XK 02H2",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm tập kết hàng XK xăng dầu",
@@ -241887,7 +242058,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S01",
+      "code": "02H1S27",
       "name": "CASTROL BP PETRO LTD",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Nhà máy Nhà Bè - Castrol BP Petro Ltd",
@@ -241896,7 +242067,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S02",
+      "code": "02H1S17",
       "name": "CTY GAS PETROLIMEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Tổng kho xăng dầu Nhà Bè - Tổng Cty Gas Petrolimex CTCP",
@@ -241905,7 +242076,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S03",
+      "code": "02H1S18",
       "name": "HOA DAU PETROLIMEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Nhà máy dầu nhờn Nhà Bè – Tổng Cty hóa dầu Petrolimex",
@@ -241914,7 +242085,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S04",
+      "code": "02H1S19",
       "name": "KHO VK102/CUC HC/QK7",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho VK 102/Cục Hậu cần/- QK7",
@@ -241923,7 +242094,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S05",
+      "code": "02H1S20",
       "name": "MTV DAU KHI TP.HCM 1",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Nhà máy lọc dầu Cát Lái – Cty TNHH MTV Dầu khí TP.HCM (Saigon Petro)",
@@ -241932,7 +242103,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S06",
+      "code": "02H1S21",
       "name": "NHUA DUONG PERTRO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho Nhà Bè - Cty TNHH Nhựa đường Petrolimex",
@@ -241941,7 +242112,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S07",
+      "code": "02H1S22",
       "name": "TM SP HD LAMTAICHANH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho Lataca - Cty TNHH TM SP hóa dầu Lâm Tài Chánh",
@@ -241959,7 +242130,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S09",
+      "code": "02H1S23",
       "name": "XANG DAU NHA BE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Tổng kho xăng dầu Nhà Bè",
@@ -241968,7 +242139,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H2S10",
+      "code": "02H1S24",
       "name": "THANHLE - KHO VK 102",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Tổng kho xăng dầu VK 102 Nhà Bè - Tổng Công ty Thương mại XNK Thanh Lễ TNHH MTV",
@@ -241995,7 +242166,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H3S01",
+      "code": "02H1S25",
       "name": "LD PT TIEP VAN SO 1",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cảng Container Quốc tế Việt Nam-VICT, Cty LD Phát triển tiếp vận số 1",
@@ -242004,7 +242175,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02H3S02",
+      "code": "02H1S26",
       "name": "KHO CFS VICT",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho CFS Cty Liên Doanh Phát Triển Tiếp Vận số I",
@@ -248277,7 +248448,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW02",
+      "code": "02PJW02",
       "name": "CTY KT PT KV TAN TAO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248286,7 +248457,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW03",
+      "code": "02PJW03",
       "name": "CTY ALWAYS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248313,7 +248484,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW06",
+      "code": "02PJW06",
       "name": "CTY CHUBU RIKA VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248322,7 +248493,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW07",
+      "code": "02PJW07",
       "name": "CTY QT DAIWA LANCE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248349,7 +248520,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW10",
+      "code": "02PJW10",
       "name": "CTY DET G.R.VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248358,7 +248529,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW11",
+      "code": "02PJW11",
       "name": "CTY GUNZE VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248376,7 +248547,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW13",
+      "code": "02PJW13",
       "name": "CTY HATCHANDO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248385,7 +248556,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW14",
+      "code": "02PJW14",
       "name": "CTY HOP VU",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248394,7 +248565,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW15",
+      "code": "02PJZB5",
       "name": "CTY HSIEHS BIOTECH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248403,7 +248574,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW16",
+      "code": "02PJW16",
       "name": "CT VP PHAM TOMBOW VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248412,7 +248583,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW17",
+      "code": "02PJW17",
       "name": "CTY KAKUSHO METAL VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248430,7 +248601,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW19",
+      "code": "02PJW19",
       "name": "CTY MATAI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248439,7 +248610,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW20",
+      "code": "02PJW20",
       "name": "CTY MEKELONG VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248448,7 +248619,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW21",
+      "code": "02PJW21",
       "name": "CTY MTEX",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248457,7 +248628,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW22",
+      "code": "02PJW22",
       "name": "CTY NEWLONDON VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248466,7 +248637,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW23",
+      "code": "02PJW23",
       "name": "CTY NISSEY VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248475,7 +248646,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW24",
+      "code": "02PJW24",
       "name": "CTY OKAYA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248493,7 +248664,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW26",
+      "code": "02PJW26",
       "name": "THIET KE RENESAS VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248502,7 +248673,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW27",
+      "code": "02PJW27",
       "name": "CTY S&HV",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248511,7 +248682,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW28",
+      "code": "02PJW28",
       "name": "CTY NHUA SON VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248520,7 +248691,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW29",
+      "code": "02PJW29",
       "name": "CTY STAR ELEC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248529,7 +248700,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW30",
+      "code": "02PJW30",
       "name": "CTY STRONGMAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248538,7 +248709,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW31",
+      "code": "02PJW31",
       "name": "CTY QT SWENEO VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248547,7 +248718,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW32",
+      "code": "02PJW32",
       "name": "CTY T.T.T.I HCM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248565,7 +248736,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW34",
+      "code": "02PJW34",
       "name": "CTY TAI VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248574,7 +248745,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW35",
+      "code": "02PJW35",
       "name": "CTY TANAKA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248592,7 +248763,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW37",
+      "code": "02PJW37",
       "name": "CTY TF",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248601,7 +248772,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW38",
+      "code": "02PJW38",
       "name": "TY GANG TAY TOAN MY",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248610,7 +248781,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW39",
+      "code": "02PJW39",
       "name": "CTY TOYO PRECISION",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248619,7 +248790,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW40",
+      "code": "02PJW40",
       "name": "CTY UNIKA VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248637,7 +248808,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW42",
+      "code": "02PJW42",
       "name": "CTY VIET HUNG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248646,7 +248817,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW43",
+      "code": "02PJW43",
       "name": "CTY VIET LONG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248655,7 +248826,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW44",
+      "code": "02PJW44",
       "name": "CTY VINH THANH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248673,7 +248844,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW46",
+      "code": "02PJW46",
       "name": "CTY MAY WONDERFUL SG",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248691,7 +248862,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW48",
+      "code": "02PJW48",
       "name": "CTY MASUOKA VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248700,7 +248871,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW49",
+      "code": "02PJW49",
       "name": "CTY SEIWA ELECTRIC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248709,7 +248880,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW50",
+      "code": "02PJW50",
       "name": "CTY EIDAI KAKO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "",
@@ -248718,7 +248889,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEW51",
+      "code": "02PJW51",
       "name": "KNQ CTY TAN THUAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Kho ngoại quan - Công ty TNHH Tân Thuận",
@@ -248727,7 +248898,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX01",
+      "code": "02PJX01",
       "name": "CTY GIVEN IMAGING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH GIVEN IMAGING",
@@ -248745,7 +248916,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX03",
+      "code": "02PJX03",
       "name": "CTY TP ASUZAC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH THỰC PHẨM ASUZAC",
@@ -248754,7 +248925,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX04",
+      "code": "02PJX04",
       "name": "CTY BAO BI NHAT BAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH BAO BÌ NHẬT BẢN",
@@ -248763,7 +248934,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX05",
+      "code": "02PJX05",
       "name": "CTY H TOP",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CCH TOP (VN)",
@@ -248772,7 +248943,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX06",
+      "code": "02PJX06",
       "name": "CTY CP CX TECHNOLOGY",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty CP CX TECHNOLOGY (VN)",
@@ -248781,7 +248952,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX07",
+      "code": "02PJX07",
       "name": "CTY QT CHAN VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH QUỐC TẾ CHẤN VIỆT",
@@ -248790,7 +248961,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX08",
+      "code": "02PJX08",
       "name": "D&Y TECHNOLOGY VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH D&Y TECHNOLOGY VIỆT NAM",
@@ -248799,7 +248970,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX09",
+      "code": "02PJX09",
       "name": "CTY DAIWA PLASTICS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DAIWA PLASTICS",
@@ -248808,7 +248979,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX10",
+      "code": "02PJX10",
       "name": "CTY DAI TAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ĐẠI TÂN",
@@ -248817,7 +248988,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX11",
+      "code": "02PJX11",
       "name": "CTY DAT VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ĐẠT VIỆT",
@@ -248826,7 +248997,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX12",
+      "code": "02PJX12",
       "name": "CTY DET DONG MINH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DỆT ĐÔNG MINH (VIỆT NAM)",
@@ -248835,7 +249006,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX13",
+      "code": "02PJX13",
       "name": "CTY CN DUC BON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CÔNG NGHIỆP ĐỨC BỔN",
@@ -248844,7 +249015,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX14",
+      "code": "02PJX14",
       "name": "FURUKAWA AUTOMOTIVE",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH FURUKAWA AUTOMOTIVE PARTS (VIỆT NAM)",
@@ -248853,7 +249024,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX15",
+      "code": "02PJX15",
       "name": "CTY FUTABA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH FUTABA",
@@ -248871,7 +249042,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX17",
+      "code": "02PJX17",
       "name": "CTY BAO BI GIA PHU",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH BAO BÌ GIA PHÚ",
@@ -248880,7 +249051,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX18",
+      "code": "02PJZA5",
       "name": "CTY QT HOANG VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH QUỐC TẾ HOẰNG VIỆT",
@@ -248889,7 +249060,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX19",
+      "code": "02PJX19",
       "name": "CTY HONG IK VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH HONG IK VINA",
@@ -248898,7 +249069,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX20",
+      "code": "02PJX20",
       "name": "CTY I.G.M",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH I.G.M",
@@ -248907,7 +249078,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX21",
+      "code": "02PJX21",
       "name": "CTY INAHVINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH INAHVINA",
@@ -248916,7 +249087,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX22",
+      "code": "02PJX22",
       "name": "CTY INOX SAIGON BENZ",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH INOX SAIGON BENZ",
@@ -248925,7 +249096,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX23",
+      "code": "02PJX23",
       "name": "CTY JUKI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH JUKI (VIỆT NAM)",
@@ -248934,7 +249105,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX24",
+      "code": "02PJX24",
       "name": "DAY KHOA KEEN CHING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DÂY KHÓA KÉO KEEN CHING",
@@ -248943,7 +249114,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX25",
+      "code": "02PJX25",
       "name": "CTY TRANG SUC KP",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH TRANG SỨC KP",
@@ -248952,7 +249123,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX26",
+      "code": "02PJX26",
       "name": "CTY INNOVA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH INNOVA",
@@ -248961,7 +249132,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX27",
+      "code": "02PJX27",
       "name": "CTY KTC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KTC (VIỆT NAM)",
@@ -248970,7 +249141,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX28",
+      "code": "02PJX28",
       "name": "CTY KYOSHIN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KYOSHIN",
@@ -248979,7 +249150,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX29",
+      "code": "02PJX29",
       "name": "CTY KHAI THUAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KHẢI THUẬN",
@@ -248997,7 +249168,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX31",
+      "code": "02PJX31",
       "name": "CTY LECIEN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH LECIEN (VIỆT NAM)",
@@ -249006,7 +249177,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX32",
+      "code": "02PJX32",
       "name": "CTY M.E.K",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH M.E.K",
@@ -249033,7 +249204,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX35",
+      "code": "02PJX35",
       "name": "CTY MK SEIKO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MK SEIKO (VIỆT NAM)",
@@ -249042,7 +249213,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX36",
+      "code": "02PJX36",
       "name": "CTY NAGATA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH NAGATA (VIỆT NAM)",
@@ -249051,7 +249222,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX37",
+      "code": "02PJX37",
       "name": "CTY NIDEC COPAL",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH NIDEC COPAL (VIỆT NAM)",
@@ -249069,7 +249240,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX39",
+      "code": "02PJX39",
       "name": "CTY NIKKISO VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH NIKKISO VIỆT NAM",
@@ -249078,7 +249249,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX40",
+      "code": "02PJX40",
       "name": "KIM MAY ORGAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KIM MAY ORGAN (VIỆT NAM)",
@@ -249087,7 +249258,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX41",
+      "code": "02PJX41",
       "name": "CTY HUNG WAY",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH HUNG WAY",
@@ -249096,7 +249267,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX42",
+      "code": "02PJX42",
       "name": "PEPPERL FUCHS",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH PEPPERL+FUCHS (VIỆT NAM)",
@@ -249105,7 +249276,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX43",
+      "code": "02PJX43",
       "name": "CTY PROCEEDING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH PROCEEDING",
@@ -249114,7 +249285,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX44",
+      "code": "02PJX44",
       "name": "CTY PRONICS VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH PRONICS VIỆT NAM",
@@ -249132,7 +249303,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX46",
+      "code": "02PJX46",
       "name": "MAY MAC QUOC MIEN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MAY MẶC QUỐC MIÊN",
@@ -249141,7 +249312,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX47",
+      "code": "02PJX47",
       "name": "DUC CX RAY CHURN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ĐÚC CHÍNH XÁC RAY CHURN",
@@ -249150,7 +249321,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX48",
+      "code": "02PJX48",
       "name": "CTY RUOU THUC PHAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH RƯỢU THỰC PHẨM (WINE FOOD)",
@@ -249159,7 +249330,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX49",
+      "code": "02PJX49",
       "name": "THOI TRANG S.B SGON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH THỜI TRANG S.B. SAIGON",
@@ -249168,7 +249339,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX50",
+      "code": "02PJZA3",
       "name": "CTY SANKEI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SANKEI (VIỆT NAM)",
@@ -249177,7 +249348,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX51",
+      "code": "02PJX51",
       "name": "SANYO SEISAKUSHO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SANYO SEISAKUSHO (VIỆT NAM)",
@@ -249195,7 +249366,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX53",
+      "code": "02PJX53",
       "name": "CTY SEMO VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SEMO VINA",
@@ -249204,7 +249375,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX54",
+      "code": "02PJX54",
       "name": "CTY SHOWA VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHOWA VIỆT NAM",
@@ -249213,7 +249384,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX55",
+      "code": "02PJX55",
       "name": "CTY DIEN CO SOLEN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ĐIỆN CƠ SOLEN",
@@ -249222,7 +249393,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX56",
+      "code": "02PJX56",
       "name": "CTYCN TEMPEARL VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CÔNG NGHIỆP TEMPEARL VIỆT NAM",
@@ -249231,7 +249402,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX57",
+      "code": "02PJX57",
       "name": "CTY KT TOP OPTO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KỸ THUẬT TOP OPTO",
@@ -249240,7 +249411,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX58",
+      "code": "02PJX58",
       "name": "CTY CN TOWA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CÔNG NGHIỆP TOWA (VIỆT NAM)",
@@ -249249,7 +249420,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX59",
+      "code": "02PJX59",
       "name": "CTY CN THANH LOI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CÔNG NGHIỆP THÀNH LỢI",
@@ -249258,7 +249429,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX60",
+      "code": "02PJX60",
       "name": "CTY THREE BAMBI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH THREE BAMBI",
@@ -249285,7 +249456,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX63",
+      "code": "02PJX63",
       "name": "CTY UNIMAX SAIGON",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH UNIMAX SAI GON",
@@ -249303,7 +249474,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX65",
+      "code": "02PJX65",
       "name": "CTY UNIKA VIE-PAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH UNIKA VIE-PAN",
@@ -249312,7 +249483,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX66",
+      "code": "02PJX66",
       "name": "KHUON MAU SP KL VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KHUÔN MẪU VÀ SẢN PHẨM KIM LOẠI VINA (VMMP)",
@@ -249321,7 +249492,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX67",
+      "code": "02PJX67",
       "name": "CTY VINA COSMO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH VINA COSMO",
@@ -249330,7 +249501,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX68",
+      "code": "02PJX68",
       "name": "CTY YASUDA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH YASUDA",
@@ -249339,7 +249510,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX69",
+      "code": "02PJX69",
       "name": "CTY YASUDA FASHION",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH YASUDA FASHION (VIỆT NAM)",
@@ -249384,7 +249555,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX74",
+      "code": "02PJX74",
       "name": "ONG SILICON VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ỐNG SI-LI-CON VIỆT NAM",
@@ -249393,7 +249564,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX75",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH VINA ASTEC",
@@ -249402,7 +249573,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX76",
+      "code": "02PJX76",
       "name": "CTY QST VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH QST VIỆT NAM",
@@ -249429,7 +249600,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX79",
+      "code": "02PJX79",
       "name": "CTY TOYOITEC VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH TOYOITEC ViỆT NAM",
@@ -249438,7 +249609,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX80",
+      "code": "02PJX80",
       "name": "CTY MUGEGAWA SEIKO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MUGEGAWA SEIKO (ViỆT NAM)",
@@ -249474,7 +249645,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEX84",
+      "code": "02PJX84",
       "name": "UACJ FOUNDRY FORGING",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH UACJ Foundry & Forging Việt Nam",
@@ -249519,7 +249690,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ01",
+      "code": "02PJZA1",
       "name": "CTY TMDV HIEP TAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty cổ phần thương mại dịch vụ Hiệp Tân",
@@ -249528,7 +249699,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ02",
+      "code": "02PJZA2",
       "name": "CTY TNHH SANKEI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Sankei",
@@ -249537,7 +249708,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ03",
+      "code": "02PJZA3",
       "name": "CTY SANKEI",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Sankei (VietNam)",
@@ -249546,7 +249717,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ04",
+      "code": "02PJZA4",
       "name": "CT TNHH QT CHAN VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Công ty TNHH Quốc Tế Chấn Việt",
@@ -249555,7 +249726,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ05",
+      "code": "02PJZA5",
       "name": "CTY QT HOANG VIET",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Công ty TNHH Quốc Tế Hoằng Việt",
@@ -249564,7 +249735,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ06",
+      "code": "02PJZA6",
       "name": "CTY TNHH VINACOSMO",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Vinacosmo",
@@ -249582,7 +249753,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ08",
+      "code": "02PJZA7",
       "name": "CTY TNHH DET GR VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Dệt GR.Vina",
@@ -249591,7 +249762,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ09",
+      "code": "02PJZA8",
       "name": "CT TNHH HONG IK VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Hong IK Vina",
@@ -249600,7 +249771,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ10",
+      "code": "02PJZA9",
       "name": "CTY TNHH STRONGMAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Strongman",
@@ -249609,7 +249780,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ11",
+      "code": "02PJZB1",
       "name": "CTY TNHH SEMO VINA",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Semo Vina",
@@ -249618,7 +249789,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ12",
+      "code": "02PJZB2",
       "name": "CTY TNHH MATAI VN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Matai (Việt Nam)",
@@ -249627,7 +249798,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ13",
+      "code": "02PJZB4",
       "name": "CTY KIM MAY ORGAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Kim may Organ",
@@ -249636,7 +249807,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ14",
+      "code": "02PJZB4",
       "name": "CTY KIM MAY ORGAN",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Kim may Organ",
@@ -249645,7 +249816,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ15",
+      "code": "02PJZB5",
       "name": "CTY HSIEHS BIOTECH",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Hsiehs Biotech",
@@ -249654,7 +249825,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "02XEZ16",
+      "code": "02PJZB6",
       "name": "CTY NIKKEN VIET NAM",
       "cuc": "TP Hồ Chí Minh",
       "diadiem": "Cty TNHH Nikken Việt Nam",
@@ -250100,7 +250271,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC02",
+      "code": "28CDC82",
       "name": "CTY TMDV HONG SON",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thương mại dịch vụ Hồng Sơn",
@@ -250109,7 +250280,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC03",
+      "code": "28CDC03",
       "name": "CTY NHAT VIET TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Nhật Việt Thái Bình",
@@ -250118,7 +250289,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC04",
+      "code": "28CDC04",
       "name": "CTY THAI BINH STAR",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thái Bình Star",
@@ -250127,7 +250298,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC05",
+      "code": "28CDC05",
       "name": "CTY YAZAKI HP TB C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - CN Cty TNHH YAZAKI Hải Phòng tại Thái Bình",
@@ -250136,7 +250307,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC06",
+      "code": "28CDC06",
       "name": "DTXD MINH KHAI TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP XNK và đầu tư xây dựng Minh Khai Thái Bình",
@@ -250145,7 +250316,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC08",
+      "code": "28CDC08",
       "name": "TCTY VINACOMIN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - TCty công nghiệp hoá chất mỏ - Vinacomin",
@@ -250154,7 +250325,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC09",
+      "code": "28CDC09",
       "name": "DET DAI CUONG TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dệt Đại Cường Thái Bình",
@@ -250163,7 +250334,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC10",
+      "code": "28CDC85",
       "name": "CTY PETLIFE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Petlife",
@@ -250172,7 +250343,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC11",
+      "code": "28CDC11",
       "name": "TAP DOAN DAI CUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP tập đoàn Đại Cường",
@@ -250181,7 +250352,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC12",
+      "code": "28CDC12",
       "name": "CK OTO AN THAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH cơ khí ôtô An Thái",
@@ -250190,7 +250361,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC13",
+      "code": "28CDC13",
       "name": "DET MEINA MEINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dệt Meina Meina",
@@ -250199,7 +250370,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC14",
+      "code": "28CDC14",
       "name": "CTY TAIHUA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công thương nghiệp Taihua Việt Nam",
@@ -250208,7 +250379,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC15",
+      "code": "28CDC15",
       "name": "CTY FORMOSA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp ngũ kim Formosa Việt Nam",
@@ -250226,7 +250397,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC17",
+      "code": "28CDC17",
       "name": "TAN PHONG SHIN WOO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may XK Tân Phong Shin Woo",
@@ -250235,7 +250406,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC18",
+      "code": "28CDC18",
       "name": "TP RICH BEAUTY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thực phẩm Rich Beauty Việt Nam",
@@ -250244,7 +250415,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC19",
+      "code": "28CDC19",
       "name": "CTY CN MAXSTEEL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Maxsteel",
@@ -250253,7 +250424,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC21",
+      "code": "28CDC21",
       "name": "CTY NEO NEON VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH phát triển Neo - Neon Việt Nam",
@@ -250262,7 +250433,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC23",
+      "code": "28CDC23",
       "name": "DET THANG LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty dệt nhuộm XK Thăng Long",
@@ -250271,7 +250442,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC24",
+      "code": "28CDC24",
       "name": "CTY SHENG FANG C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Sheng Fang",
@@ -250280,7 +250451,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC25",
+      "code": "28CDC25",
       "name": "THEP SHENGLI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thép đặc biệt Shengli Việt Nam",
@@ -250289,7 +250460,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC26",
+      "code": "28CDCG2",
       "name": "DA GIAY THANH PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH da giầy XK Thành Phát",
@@ -250298,7 +250469,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC27",
+      "code": "28CDC27",
       "name": "CTY SXKD HAO CANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX kinh doanh Hảo Cảnh",
@@ -250307,7 +250478,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC28",
+      "code": "28CDC28",
       "name": "KIM KHI HUNG THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Kim Khí Quốc Tế Hưng Thịnh",
@@ -250316,7 +250487,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC29",
+      "code": "28CDC29",
       "name": "CTY TAV",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH TAV",
@@ -250325,7 +250496,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC30",
+      "code": "28CDC30",
       "name": "CTY SXTM HA PHUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX và thương mại Hà Phương",
@@ -250334,7 +250505,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC31",
+      "code": "28CDC31",
       "name": "MAY BINH MINH ATC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may Bình Minh - ATC",
@@ -250343,7 +250514,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC33",
+      "code": "28CDC33",
       "name": "GACH OP LAT TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP gạch ốp lát Thái Bình",
@@ -250352,7 +250523,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC35",
+      "code": "28CDC35",
       "name": "CTY POONGSHIN VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Poongshin Vina",
@@ -250361,7 +250532,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC36",
+      "code": "28CDC36",
       "name": "CTY QTE MOLATEC C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Quốc tế Molate",
@@ -250370,7 +250541,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC37",
+      "code": "28CDC37",
       "name": "CTY PS VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH PS Vina",
@@ -250388,7 +250559,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC41",
+      "code": "28CDC41",
       "name": "CTY SON HA TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - CN Cty TNHH Sơn Hà tại Thái Bình",
@@ -250397,7 +250568,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC43",
+      "code": "28CDC43",
       "name": "MAY XK QUANG HUY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may XK Quang Huy",
@@ -250415,7 +250586,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC46",
+      "code": "28CDC46",
       "name": "MAY THEU XK HOAN MY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH May thêu XK Hoàn Mỹ",
@@ -250424,7 +250595,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC47",
+      "code": "28CDC47",
       "name": "CTY MAY HA THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP May Hà Thành",
@@ -250433,7 +250604,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC48",
+      "code": "28CDC48",
       "name": "CTY CN SUMMIT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Summit Việt nam",
@@ -250451,7 +250622,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC54",
+      "code": "28CDC54",
       "name": "SX TCMN TIEN THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX XNK hàng thủ công mỹ nghệ Tiến Thành",
@@ -250460,7 +250631,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC55",
+      "code": "28CDC55",
       "name": "CTY VILITAS TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH một thành viên Vilitas Thái Bình",
@@ -250469,7 +250640,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC56",
+      "code": "28CDC56",
       "name": "CTY MAY VIET HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may Việt Hưng",
@@ -250478,7 +250649,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC57",
+      "code": "28CDC57",
       "name": "CTY TM THANH PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thương mại Thanh Phong",
@@ -250487,7 +250658,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC58",
+      "code": "28CDC58",
       "name": "CN CHINH XA AU LUC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP hữu hạn Công nghiệp chính xác Âu Lực",
@@ -250496,7 +250667,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC59",
+      "code": "28CDC59",
       "name": "MAY TEXHONG THAIBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may Texhong Thái Bình",
@@ -250505,7 +250676,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC60",
+      "code": "28CDC60",
       "name": "CTY CN TACTICIAN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Tactician",
@@ -250514,7 +250685,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC61",
+      "code": "28CDC61",
       "name": "CTY HUNG CUC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hưng Cúc",
@@ -250523,7 +250694,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC62",
+      "code": "28CDC62",
       "name": "CTY SX PHUONG THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX XNK Phương Thanh",
@@ -250532,7 +250703,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC64",
+      "code": "28CDC64",
       "name": "CTY NUA COTEC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH nhựa Cotec",
@@ -250541,7 +250712,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC65",
+      "code": "28CDC65",
       "name": "CTY TRAI DAT XANH C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Trái Đất Xanh",
@@ -250550,7 +250721,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC66",
+      "code": "28CDC66",
       "name": "DET NHUOM MINH TAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty Dệt nhuộm Minh Tâm",
@@ -250559,7 +250730,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC74",
+      "code": "28CDC74",
       "name": "CTY YAZAKI HP VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Chi nhánh Cty TNHH Yazaki Hải Phòng Việt Nam",
@@ -250568,7 +250739,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC75",
+      "code": "28CDC75",
       "name": "CTY DET TAN PHUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dệt Tân Phương",
@@ -250577,7 +250748,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC76",
+      "code": "28CDC76",
       "name": "PHALE TIEP THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH pha lê Tiệp Thái Bình",
@@ -250586,7 +250757,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC78",
+      "code": "28CDC78",
       "name": "CPXNK DTXD MINH KHAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP XNK và đầu tư xây dựng Minh Khai Thái Bình",
@@ -250595,7 +250766,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC79",
+      "code": "28CDC79",
       "name": "CTY DIEN CO AI DI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH điện cơ AI DI",
@@ -250604,7 +250775,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC80",
+      "code": "28CDC80",
       "name": "BDHDANM NHIET DIEN 2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình. - Ban điều hành Dự án nhà máy nhiệt điện Thái Bình 2",
@@ -250613,7 +250784,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC81",
+      "code": "28CDC81",
       "name": "XN DET MAY NAM THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Xí nghiệp dệt may Nam Thành",
@@ -250622,7 +250793,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC82",
+      "code": "28CDC82",
       "name": "CTY TMDV HONG SON",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thương mại dịch vụ Hồng Sơn",
@@ -250640,7 +250811,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC84",
+      "code": "28CDC84",
       "name": "CTY CP LONG PHUNG VU",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Long Phụng Vũ",
@@ -250649,7 +250820,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC85",
+      "code": "28CDC85",
       "name": "CTY PETLIFE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Petlife",
@@ -250676,7 +250847,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC89",
+      "code": "28CDC89",
       "name": "CTY LAM SON TB X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP SX kinh doanh XNK Lam Sơn Thái Bình",
@@ -250685,7 +250856,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC90",
+      "code": "28CDC90",
       "name": "CTY DET MEINA MEINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dệt Meina Meina",
@@ -250694,7 +250865,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC91",
+      "code": "28CDC91",
       "name": "CO KHI OTO AN THAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH cơ khí ôtô An Thái",
@@ -250703,7 +250874,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC92",
+      "code": "28CDC92",
       "name": "CTY HGS HUNG HA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP HGS Hưng Hà",
@@ -250712,7 +250883,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC94",
+      "code": "28CDC94",
       "name": "CTY HSIN YUE HSING",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hsin Yue Hsing",
@@ -250721,7 +250892,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC95",
+      "code": "28CDC95",
       "name": "CTY DTPT DUC QUAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP đầu tư và phát triển Đức Quân",
@@ -250739,7 +250910,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC97",
+      "code": "28CDC97",
       "name": "CTY TCMN THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP SX XNK hàng thủ công mỹ nghệ Thái Bình",
@@ -250748,7 +250919,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDC98",
+      "code": "28CDC98",
       "name": "CTY DATEX",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP thương mại XNK Datex",
@@ -250766,7 +250937,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCA0",
+      "code": "28CDCA0",
       "name": "CTY TNHH PROWORKS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ProWorks Việt Nam",
@@ -250775,7 +250946,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCA1",
+      "code": "28CDCA1",
       "name": "CTY PEGAVISION VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Pegavision Việt Nam",
@@ -250784,7 +250955,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAA",
+      "code": "28CDCAA",
       "name": "CTY CN GOOD WAY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ GOOD WAY Việt Nam",
@@ -250793,7 +250964,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAB",
+      "code": "28CDCAB",
       "name": "CTY SUNNY GLOVES",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Sunny Gloves",
@@ -250811,7 +250982,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAD",
+      "code": "28CDCAD",
       "name": "CTY TNHH TAEJIN VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH TAEJIN VINA",
@@ -250820,7 +250991,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAE",
+      "code": "28CDCAE",
       "name": "CTY DAI DUONG XANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty cổ phần quốc tế sản xuất và kinh doanh Đại Dương Xanh",
@@ -250829,7 +251000,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAF",
+      "code": "28CDCAF",
       "name": "CTY NAM DONG VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH NAMDONG Việt Nam",
@@ -250838,7 +251009,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAG",
+      "code": "28CDCAG",
       "name": "CTY MAY HOANG HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Dệt may Hoàng Hưng",
@@ -250847,7 +251018,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAH",
+      "code": "28CDCAH",
       "name": "CTY TM DV TUNG LOC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH thương mại dịch vụ Tùng Lộc",
@@ -250856,7 +251027,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAI",
+      "code": "28CDCAI",
       "name": "CTY MAY HUNG HA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH MAY Hưng Hà",
@@ -250865,7 +251036,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAJ",
+      "code": "28CDCAJ",
       "name": "CTY AN THAI CONECO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty Cổ phần ô tô An Thái CONECO",
@@ -250874,7 +251045,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAL",
+      "code": "28CDCAL",
       "name": "CTY MAY XK THIEN TAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Thiên Tân",
@@ -250883,7 +251054,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAM",
+      "code": "28CDCAM",
       "name": "CTY TM XNK HONG CHAU",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH thương mại và xuất nhập khẩu Hồng Châu",
@@ -250892,7 +251063,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAN",
+      "code": "28CDCAN",
       "name": "CTY SHINSHIYA NG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH SHINSHIYA-NG Việt Nam",
@@ -250901,7 +251072,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAO",
+      "code": "28CDCAO",
       "name": "CTY TNHH KHANG HIEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Khang Hiền",
@@ -250919,7 +251090,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAQ",
+      "code": "28CDCAQ",
       "name": "CTY CN YANG SIN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp Yang Sin Việt Nam",
@@ -250928,7 +251099,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAR",
+      "code": "28CDCAR",
       "name": "CT TM DET MAY AN NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thương mại dệt may An Nam",
@@ -250937,7 +251108,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAS",
+      "code": "28CDCAS",
       "name": "CT TM DV SX TOAN ANH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cổ phần Thương mại dịch vụ và Sản xuất Toàn Anh",
@@ -250946,7 +251117,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAT",
+      "code": "28CDCAT",
       "name": "CTY TNHH U LI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH U-LI (VN)",
@@ -250955,7 +251126,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAW",
+      "code": "28CDCAW",
       "name": "CTY MAY XK MINH HAI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH may xuất khẩu Minh Hải",
@@ -250964,7 +251135,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAX",
+      "code": "28CDCAX",
       "name": "CTY MAY XK DONG THO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Đông Thọ",
@@ -250973,7 +251144,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCAY",
+      "code": "28CDCAY",
       "name": "CTY TNHH XHL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH XHL",
@@ -250982,7 +251153,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBE",
+      "code": "28CDCBE",
       "name": "CT BANH KEO BAO HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH sản xuất kinh doanh XNK bánh kẹo Bảo Hưng",
@@ -250991,7 +251162,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBF",
+      "code": "28CDCBF",
       "name": "CTY XD TRUONG TU",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Công ty TNHH xây dựng Trường Tú",
@@ -251000,7 +251171,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBG",
+      "code": "28CDCBG",
       "name": "CT DTTM QT MINH LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty CP Đầu tư Thương mại Quốc tế Minh Long",
@@ -251009,7 +251180,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBH",
+      "code": "28CDCBH",
       "name": "CTY SO YOUNG FASHION",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH So Young Fashion",
@@ -251018,7 +251189,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBJ",
+      "code": "28CDCBJ",
       "name": "CTY FS DAE SUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty Cổ phần Thương mại FS Dae Sung",
@@ -251027,7 +251198,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBK",
+      "code": "28CDCBK",
       "name": "CTY XNK QUANG THOAI",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Xuất nhập khẩu Quang Thoại",
@@ -251036,7 +251207,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBL",
+      "code": "28CDCBL",
       "name": "CTY TM TH AN HIEP",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Thương mại tổng hợp An Hiệp",
@@ -251045,7 +251216,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBN",
+      "code": "28CDCBN",
       "name": "CTY HUONG SEN COMFOR",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Sợi dệt Hương Sen Comfor",
@@ -251054,7 +251225,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBO",
+      "code": "28CDCBO",
       "name": "CTY NGU KIM TAI LIAN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp ngũ kim Tai Lian",
@@ -251063,7 +251234,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBP",
+      "code": "28CDCBP",
       "name": "LONG HANH THIEN HA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Long Hành Thiên Hạ",
@@ -251072,7 +251243,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBQ",
+      "code": "28CDCBQ",
       "name": "TOYODA GOSEI HP",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty TNHH Toyoda Gosei Hải Phòng tại Thái Bình",
@@ -251081,7 +251252,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBV",
+      "code": "28CDCBV",
       "name": "CTY TNHH QUOC TE S.H",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH quốc tế S.H",
@@ -251090,7 +251261,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCBW",
+      "code": "28CDCBW",
       "name": "CTY TNHH TM EST VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thương mại EST Vina",
@@ -251099,7 +251270,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCCB",
+      "code": "28CDCCB",
       "name": "CREATIVE SOURCE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Creative Source Việt Nam",
@@ -251108,7 +251279,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCCJ",
+      "code": "28CDCCJ",
       "name": "CTY FARADAY PRODUCTS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Faraday Products",
@@ -251117,7 +251288,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCCK",
+      "code": "28CDCCK",
       "name": "CTY LOTES VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LOTES Việt Nam",
@@ -251126,7 +251297,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE0",
+      "code": "28CDCE0",
       "name": "CTY CN HUNG YI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Hung YI",
@@ -251135,7 +251306,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE1",
+      "code": "28CDCE1",
       "name": "CTY VCAVA VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vcava Vina",
@@ -251144,7 +251315,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE2",
+      "code": "28CDCE2",
       "name": "CTY LIEN THANG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH đầu tư SX và thương mại Liên Thắng",
@@ -251153,7 +251324,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE3",
+      "code": "28CDCE3",
       "name": "CTY PACIFIC OCEAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH đầu tư thương mại và SX Pacific Ocean",
@@ -251162,7 +251333,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE5",
+      "code": "28CDCE5",
       "name": "CTY MAY TUONG AN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may Tường An",
@@ -251171,7 +251342,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE6",
+      "code": "28CDCE6",
       "name": "CTY MAY XK BINH LAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may xuất khẩu Bình Lan",
@@ -251180,7 +251351,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE7",
+      "code": "28CDCE7",
       "name": "CTY DAT GIA CN TBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX và thương mại Đạt Gia CN tại Thái Bình.",
@@ -251189,7 +251360,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE8",
+      "code": "28CDCE8",
       "name": "CTY CBTS THUY HAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế biến thủy sản Thụy Hải",
@@ -251198,7 +251369,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCE9",
+      "code": "28CDCE9",
       "name": "CTY HT SONG LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may HT Song Long",
@@ -251207,7 +251378,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEA",
+      "code": "28CDCEA",
       "name": "CTY XNK COYATO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH XNK Coyato",
@@ -251216,7 +251387,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEB",
+      "code": "28CDCEB",
       "name": "XN DONG THANG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Xí nghiệp Đông Thắng",
@@ -251225,7 +251396,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEC",
+      "code": "28CDCEC",
       "name": "CTY BITEXCO NAM LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Bitexco Nam Long",
@@ -251234,7 +251405,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCED",
+      "code": "28CDCED",
       "name": "CTY THIEN MA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thiên Mã",
@@ -251243,7 +251414,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEE",
+      "code": "28CDCEE",
       "name": "CTY MAY XK THAI HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Thái Hưng",
@@ -251252,7 +251423,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEF",
+      "code": "28CDCEF",
       "name": "CTY THANH ANH J&B",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH May Thanh Anh J&B",
@@ -251261,7 +251432,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEG",
+      "code": "28CDCEG",
       "name": "CTY MAY DUY BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH May Duy Bình",
@@ -251270,7 +251441,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEH",
+      "code": "28CDCEH",
       "name": "CTY DM HUNG THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dệt may Hưng Thịnh",
@@ -251288,7 +251459,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEJ",
+      "code": "28CDCEJ",
       "name": "CTY VINH TRA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vĩnh Trà",
@@ -251297,7 +251468,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEK",
+      "code": "28CDCEK",
       "name": "CTY CP GN THANH THAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Giao nhận Thanh Thái",
@@ -251306,7 +251477,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEL",
+      "code": "28CDCEL",
       "name": "CTY MEN SU LONG HAU",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty cổ phần men sứ Long Hầu",
@@ -251324,7 +251495,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEO",
+      "code": "28CDCEO",
       "name": "CTY MAY XK DUC HUY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty TNHH may xuất khẩu Đức Huy",
@@ -251333,7 +251504,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEP",
+      "code": "28CDCEP",
       "name": "CTY SHIN RICH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty TNHH Shin Rich Việt Nam",
@@ -251351,7 +251522,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCER",
+      "code": "28CDCER",
       "name": "CTY TNHH SU DONG LAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH sứ Đông Lâm",
@@ -251360,7 +251531,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCES",
+      "code": "28CDCES",
       "name": "CT PC GIONGCAY TRONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP tổng Cty giống cây trồng Thái Bình",
@@ -251369,7 +251540,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCET",
+      "code": "28CDCET",
       "name": "CTY TNHH HNL VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH HNL Việt Nam",
@@ -251387,7 +251558,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEW",
+      "code": "28CDCEW",
       "name": "BQL D A NHIETDIEN TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Ban quản lý Dự án Nhiệt điện Thái Bình",
@@ -251396,7 +251567,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEX",
+      "code": "28CDCEX",
       "name": "CTY TNHH YEN THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Yến Thịnh",
@@ -251405,7 +251576,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEY",
+      "code": "28CDCEY",
       "name": "CTY TNHH HUONG LIEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hương Liên",
@@ -251414,7 +251585,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCEZ",
+      "code": "28CDCEZ",
       "name": "CTY TNHH LIEN HANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Liên Hạnh",
@@ -251423,7 +251594,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFA",
+      "code": "28CDCFA",
       "name": "CT MAY XK THAI HA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Thái Hà",
@@ -251441,7 +251612,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFC",
+      "code": "28CDCFC",
       "name": "CTY TNHH KD HOANG LE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH kinh doanh tổng hợp Hoàng Lê",
@@ -251450,7 +251621,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFD",
+      "code": "28CDCFD",
       "name": "CTY MAY XK QUANG HUY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH May xuất khẩu Quang Huy",
@@ -251459,7 +251630,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFF",
+      "code": "28CDCFF",
       "name": "CTY MAY XK KIM CUC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH may xuất khẩu Kim Cúc",
@@ -251468,7 +251639,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFG",
+      "code": "28CDCFG",
       "name": "CT CP TM SX THAIBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty cổ phần thương mại và sản xuất Thái Bình",
@@ -251477,7 +251648,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFH",
+      "code": "28CDCFH",
       "name": "PLUMMY GARMENT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Plummy Garment Việt Nam",
@@ -251486,7 +251657,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFI",
+      "code": "28CDCFI",
       "name": "CTY VT THUY BO HAIHA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Vận tải thuỷ bộ Hải Hà",
@@ -251495,7 +251666,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFL",
+      "code": "28CDCFL",
       "name": "CT OHSUNG VINA TBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH OHSUNG VINA Thái Bình",
@@ -251504,7 +251675,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFM",
+      "code": "28CDCFM",
       "name": "CTY NGUYEN HAN TBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần XNK Nguyên Hân Thái Bình",
@@ -251513,7 +251684,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFO",
+      "code": "28CDCH4",
       "name": "CTY JEIL JERSEY VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Jeil Jersey Vina",
@@ -251522,7 +251693,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFP",
+      "code": "28CDCFP",
       "name": "HOAT HINH FIRSTUNION",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH kỹ thuật hoạt hình Firstunion",
@@ -251531,7 +251702,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFQ",
+      "code": "28CDCFQ",
       "name": "CTY DRAGONTEXTILES 2",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Dragontextiles 2",
@@ -251540,7 +251711,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFR",
+      "code": "28CDCFR",
       "name": "CTY MAY XK VIET THAI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần may xuất khẩu Việt Thái",
@@ -251549,7 +251720,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFS",
+      "code": "28CDCFS",
       "name": "CTY TNHH TAN DE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Tân Đệ",
@@ -251558,7 +251729,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFT",
+      "code": "28CDCFT",
       "name": "CTY TNHH MXP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MXP",
@@ -251567,7 +251738,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCFY",
+      "code": "28CDCFY",
       "name": "CTY ASAHI KASEI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vải túi khí Asahi Kasei Việt Nam",
@@ -251576,7 +251747,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCG2",
+      "code": "28CDCG2",
       "name": "DA GIAY THANH PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH da giầy xuất khẩu Thành Phát",
@@ -251585,7 +251756,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCG3",
+      "code": "28CDCG3",
       "name": "CT THUCPHAM THAIBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần xuất nhập khẩu thực phẩm Thái Bình",
@@ -251594,7 +251765,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCG4",
+      "code": "28CDCG4",
       "name": "NGU KIM GUO HAO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH nội thất Ngũ Kim Guo Hao Việt Nam",
@@ -251603,7 +251774,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCG5",
+      "code": "28CDCG5",
       "name": "CTY BONG THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Bông Thái Bình",
@@ -251612,7 +251783,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCG6",
+      "code": "28CDCG6",
       "name": "CTY CN BE BRIGHT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp Be Bright",
@@ -251630,7 +251801,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCG8",
+      "code": "28CDCG8",
       "name": "GIAY DEP THAI THUY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH giầy dép Thái Thụy",
@@ -251639,7 +251810,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCG9",
+      "code": "28CDCG9",
       "name": "IN AN HUNG TUNG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ in ấn bao bì Hung Tung Việt Nam",
@@ -251648,7 +251819,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCGA",
+      "code": "28CDCGA",
       "name": "XNK GIAY ANKER VNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần XNK giầy thể thao Anker Việt Nam",
@@ -251657,7 +251828,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCGB",
+      "code": "28CDCGB",
       "name": "CTY DAE HWA GLOBAL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Dae Hwa Global",
@@ -251666,7 +251837,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCGC",
+      "code": "28CDCGC",
       "name": "SILVER AGE VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty công nghệ Silver Age Việt Nam",
@@ -251675,7 +251846,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCH1",
+      "code": "28CDCH1",
       "name": "CTY GREENWORKS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Greenworks",
@@ -251684,7 +251855,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCH2",
+      "code": "28CDCH2",
       "name": "LONGHORN ENERGREEN S",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Longhorn Energreen Solution",
@@ -251693,7 +251864,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCH3",
+      "code": "28CDCH3",
       "name": "CTY HUM & C VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Hum&C Vina",
@@ -251702,7 +251873,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDCH4",
+      "code": "28CDCH4",
       "name": "CTY JEIL JERSEY VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Jeil Jersey Vina",
@@ -251711,7 +251882,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDO01",
+      "code": "28CDO01",
       "name": "CTY QTE MOLATEC O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Quốc tế Molatec",
@@ -251720,7 +251891,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDO02",
+      "code": "28CDO02",
       "name": "CTY LAM SON TB O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty CP SX kinh doanh XNK Lam Sơn Thái Bình",
@@ -251729,7 +251900,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDO03",
+      "code": "28CDO03",
       "name": "CTY PHU DAT O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Phú Đạt",
@@ -251738,7 +251909,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDO04",
+      "code": "28CDO04",
       "name": "CTY TRAI DAT XANH O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Trái Đất Xanh",
@@ -251747,7 +251918,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDO05",
+      "code": "28CDO05",
       "name": "TCTY VINACOMIN O",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - TCty công nghiệp hoá chất mỏ - Vinacomin",
@@ -251756,7 +251927,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDO06",
+      "code": "28CDO06",
       "name": "CTY NGU KIM FORMOSA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hóa - Cty TNHH công nghiệp Ngũ kim Formosa Việt Nam",
@@ -251765,8 +251936,8 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDOZZ",
-      "name": "DIEM LUU HH XK 03CD",
+      "code": "28CDOZZ",
+      "name": "DIEM LUU HH XK 28CD",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng XK Thái Bình",
       "address": "",
@@ -251774,7 +251945,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDRCD",
+      "code": "28CDRCD",
       "name": "HQ THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Thái Bình quản lý",
@@ -251783,7 +251954,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDS01",
+      "code": "28CDS01",
       "name": "CANG DIEM DIEN 1",
       "cuc": "Hải Phòng",
       "diadiem": "Cảng Diêm Điền-bãi 1 - Ban quản lý Cảng Diêm Điền Thái Bình",
@@ -251792,7 +251963,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDX01",
+      "code": "28CDX01",
       "name": "CTY YAZAKI HP TB X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - CN Cty TNHH YAZAKI Hải Phòng tại Thái Bình",
@@ -251801,7 +251972,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDX02",
+      "code": "28CDX02",
       "name": "CTY SHENG FANG X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp Sheng Fang",
@@ -251810,7 +251981,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDX03",
+      "code": "28CDX03",
       "name": "CTY CN TACTICIAN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp Tactician",
@@ -251819,7 +251990,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDX04",
+      "code": "28CDX04",
       "name": "QTE CONG CU DINH LUC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Quốc tế công cụ Đỉnh Lực",
@@ -251828,7 +251999,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDX05",
+      "code": "28CDX05",
       "name": "CTY JOHOKU HP TAI TB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - CN Cty TNHH Johoku Hải Phòng tại Thái Bình",
@@ -251837,7 +252008,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDZ01",
+      "code": "28CDZ01",
       "name": "CTY MINH TRI SMILE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty Cổ phần Minh trí Smile",
@@ -251846,7 +252017,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDZ02",
+      "code": "28CDZ02",
       "name": "CT MINH TRI THAIBINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Minh Trí Thái Bình",
@@ -251855,7 +252026,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDZ04",
+      "code": "28CDZ04",
       "name": "CTY TNHH HANUL",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Hanul",
@@ -251864,7 +252035,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDZ05",
+      "code": "28CDZ05",
       "name": "CTY MAY XK DAI DONG",
       "cuc": "Hải Phòng",
       "diadiem": "Cty cổ phần may xuất khẩu Đại Đồng",
@@ -251873,7 +252044,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDZ06",
+      "code": "28CDZ06",
       "name": "CT TNHH BAN TAY VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH bàn tay Việt",
@@ -251882,7 +252053,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDZ07",
+      "code": "28CDZ07",
       "name": "CTY CP XNK THAI BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MTV XNK Tỉnh Thái Bình",
@@ -251891,7 +252062,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03CDZ09",
+      "code": "28CDZ09",
       "name": "CTY SUNGJIN APPAREL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SUNGJIN APPAREL",
@@ -252814,7 +252985,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC03",
+      "code": "03PACEC",
       "name": "LOP BRIDGESTONE C1",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Cty TNHH SX lốp xe Bridgestone Việt Nam",
@@ -252823,7 +252994,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC04",
+      "code": "03PACED",
       "name": "NIPRO PHARMAR VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Cty TNHH Nipro Pharmar Viet Nam",
@@ -252832,7 +253003,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC05",
+      "code": "03PACR0",
       "name": "FUJIKURA COMPOSITES2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty Fujikura Composites Hải Phòng",
@@ -252841,7 +253012,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC06",
+      "code": "03PACW8",
       "name": "GIAY PHONG DAI DL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH giấy Phong Đài Đài Loan",
@@ -252850,7 +253021,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC07",
+      "code": "03PACR2",
       "name": "CTY ESTELLE VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Estelle Việt Nam",
@@ -252859,7 +253030,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC08",
+      "code": "03PACR3",
       "name": "NISHISHIBA VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nishishiba Việt Nam",
@@ -252868,7 +253039,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC09",
+      "code": "03PACR4",
       "name": "TOYOTA BOSHOKU HP C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Toyota Boshoku Hải Phòng",
@@ -252886,7 +253057,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC11",
+      "code": "03PACR5",
       "name": "NICHIAS HAI PHONG C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nichias Hải Phòng",
@@ -252895,7 +253066,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC12",
+      "code": "03PACR6",
       "name": "CTY NAKASHIMA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nakashima Việt Nam",
@@ -252904,7 +253075,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC13",
+      "code": "03PACR7",
       "name": "TETSUGEN VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Tetsugen Việt Nam",
@@ -252913,7 +253084,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC14",
+      "code": "03PACR8",
       "name": "CTY GIAY KONYA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH giấy Konya Việt Nam",
@@ -252922,7 +253093,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC15",
+      "code": "28CDCBQ",
       "name": "TOYODA GOSEI HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Toyoda Gosei Hải Phòng",
@@ -252931,7 +253102,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC16",
+      "code": "03PACS0",
       "name": "TAKAHATA PRECISION C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Takahata Precision Việt Nam",
@@ -252940,7 +253111,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC17",
+      "code": "03PACS1",
       "name": "CTY HI-LEX VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hi -Lex Việt N",
@@ -252949,7 +253120,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC18",
+      "code": "03PACS2",
       "name": "CTY ARAI VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Arai Việt Nam",
@@ -252958,7 +253129,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC19",
+      "code": "03PACS3",
       "name": "CTY YAZAKI HP VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Yazaki Hải Phòng Việt Nam",
@@ -252976,7 +253147,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC22",
+      "code": "03PACS4",
       "name": "CTY SYNZTEC VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Synztec Việt Nam",
@@ -252994,7 +253165,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC25",
+      "code": "03PACS5",
       "name": "CTY MEIHOTECH VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Meihotech Việt Nam",
@@ -253003,7 +253174,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC26",
+      "code": "03PACS6",
       "name": "CTY CO KHI RK C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH cơ khí RK",
@@ -253012,7 +253183,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC28",
+      "code": "03PACS7",
       "name": "CTY TNHH WAYNE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH WAYNE Việt Nam",
@@ -253021,7 +253192,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC29",
+      "code": "03PACS8",
       "name": "TOHOKU PIONEER VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Tohoku Pioneer Việt Nam",
@@ -253039,7 +253210,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC31",
+      "code": "03PACS9",
       "name": "CTY J.K.C VINA C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH J.K.C Vina",
@@ -253048,7 +253219,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC32",
+      "code": "03PACT0",
       "name": "CTY SIK VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SIK Việt Nam",
@@ -253057,7 +253228,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC34",
+      "code": "03PACT1",
       "name": "IKO THOMPSON VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Iko Thompson Việt Nam",
@@ -253066,7 +253237,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC36",
+      "code": "03PACT2",
       "name": "CT MAY HONG YUAN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế tạo may Hong Yuan Việt Nam",
@@ -253075,7 +253246,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC37",
+      "code": "03PACT3",
       "name": "CTY VPP WANLI VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH văn phòng phẩm Wanli Việt nam",
@@ -253084,7 +253255,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC38",
+      "code": "03PACT4",
       "name": "CTY FONG HO C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH FONG H",
@@ -253093,7 +253264,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC39",
+      "code": "03PACT5",
       "name": "CTY FUJI MOLD VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Fuji Mold Việt Nam",
@@ -253111,7 +253282,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC42",
+      "code": "03PACT6",
       "name": "CTY SUMIRUSBBER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Sumirubber Việt Nam",
@@ -253120,7 +253291,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC43",
+      "code": "03PACT7",
       "name": "CHE TAO MAY EBA C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế tạo máy EBA",
@@ -253138,7 +253309,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC45",
+      "code": "03PACT8",
       "name": "CTY VINA BINGO C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vina- Bingo",
@@ -253147,7 +253318,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC46",
+      "code": "03PACT9",
       "name": "CTY AURORA ART C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Aurora Art",
@@ -253156,7 +253327,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC48",
+      "code": "03PACU0",
       "name": "QTE THOI TRANG VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH quốc tế thời trang Việt Nam",
@@ -253165,7 +253336,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC49",
+      "code": "03PACU1",
       "name": "RORZE ROBOTECH C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Rorze Robotech",
@@ -253174,7 +253345,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC50",
+      "code": "03PACU2",
       "name": "CTY SOUGOU VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Sougou Việt Nam",
@@ -253183,7 +253354,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC51",
+      "code": "03PACU3",
       "name": "CTY KOORG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Koorg Việt Nam",
@@ -253192,7 +253363,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC52",
+      "code": "03PACU4",
       "name": "CT MAY CITIZEN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế tạo máy Citizen Việt Nam",
@@ -253201,7 +253372,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC53",
+      "code": "03PACU5",
       "name": "AKITA OIL SEAL VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Akita Oil Seal Việt Nam",
@@ -253210,7 +253381,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC54",
+      "code": "03PACU6",
       "name": "NISSEI ECO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nissei Eco Việt Nam",
@@ -253219,7 +253390,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC56",
+      "code": "03PACU7",
       "name": "YANAGAWA SEIKO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Yanagawa Seiko Việt Nam",
@@ -253228,7 +253399,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC57",
+      "code": "03PACU8",
       "name": "CTY LIHIT LAB VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Lihit Lab Việt Nam",
@@ -253237,7 +253408,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC58",
+      "code": "03PACU9",
       "name": "CTY BUCHENON VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Bucheon Việt Nam",
@@ -253246,7 +253417,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC59",
+      "code": "03PACV0",
       "name": "HUADE HOLDINGS VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Huade Holdings Việt Nam",
@@ -253264,7 +253435,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC61",
+      "code": "03PACV1",
       "name": "CTY INSTANTA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Instanta Việt Nam",
@@ -253273,7 +253444,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC64",
+      "code": "03PACV2",
       "name": "CTY RAYHO VIET NAM C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Rayho Việt Nam",
@@ -253282,7 +253453,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC65",
+      "code": "03PACV3",
       "name": "NIPPON KODO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nippon Kodo Việt nam",
@@ -253291,7 +253462,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC67",
+      "code": "03PACV4",
       "name": "MIKI INDUSTRY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Miki Industry Việt Nam",
@@ -253300,7 +253471,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC68",
+      "code": "03PACV5",
       "name": "CTY LEAR VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Lear Việt Nam",
@@ -253318,7 +253489,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC71",
+      "code": "03PACV6",
       "name": "CTY MEDIKIT VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Medikit Việt Nam",
@@ -253327,7 +253498,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC72",
+      "code": "03PACV7",
       "name": "DAITO RUBBER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Daito Rubber Việt Nam",
@@ -253336,7 +253507,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC73",
+      "code": "03PACV8",
       "name": "ZHONG XI YA TAI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Zhong Xi ya Tai Việt Nam",
@@ -253345,7 +253516,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC74",
+      "code": "03PACV9",
       "name": "IIYAMA SEIKI VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Iiyama Seiki Việt nam",
@@ -253354,7 +253525,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC75",
+      "code": "03PACW0",
       "name": "CTY CN NISHINA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp Nishina Việt Nam",
@@ -253363,7 +253534,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC76",
+      "code": "03PACW1",
       "name": "GIAY NAN I VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Giày nan I Việt Nam",
@@ -253381,7 +253552,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC78",
+      "code": "03PACW2",
       "name": "CTY CHENG-V C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Cheng -V",
@@ -253390,7 +253561,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC80",
+      "code": "03PACW3",
       "name": "CTY FEDERAL MOGUL 1",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Cty TNHH Federal - Mogul (Việt Nam)",
@@ -253399,7 +253570,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC86",
+      "code": "03PACW4",
       "name": "CTY FEDERAL MOGUL 2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Federal - Mogul (Việt Nam)",
@@ -253408,7 +253579,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC87",
+      "code": "03PACW5",
       "name": "LOP BRIDGESTONE C2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX lốp xe Bridgestone Việt Nam",
@@ -253417,7 +253588,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC88",
+      "code": "03PACW6",
       "name": "CTY NISHISHIBA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nishishiba Việt Nam",
@@ -253426,7 +253597,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC89",
+      "code": "03PACW7",
       "name": "CTY ESTELLE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Estelle Việt Nam",
@@ -253435,7 +253606,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC91",
+      "code": "03PACW8",
       "name": "GIAY PHONG DAI DL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH giấy Phong Đài Đài Loan",
@@ -253462,7 +253633,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC95",
+      "code": "03PACW9",
       "name": "DAU NHON IDEMITSU VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH dầu nhờn Idemisu Việt Nam",
@@ -253471,7 +253642,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC96",
+      "code": "03PACX0",
       "name": "HOA DAU XO SOI DK",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty CP hóa dầu và xơ sợi dầu khí",
@@ -253480,7 +253651,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC97",
+      "code": "03PACX1",
       "name": "GAS HOA LONG VAN LOC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty CP kinh doanh và XNK khí gas hóa lỏng Vạn Lộc",
@@ -253489,7 +253660,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC98",
+      "code": "03PACX2",
       "name": "JX NIPPON OIL ENERGY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH JX nippon Oil & Energy Việt Nam",
@@ -253498,7 +253669,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKC99",
+      "code": "03PACX3",
       "name": "CTY MAY VP KYOCERA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghệ máy văn phòng Kyocera",
@@ -253507,7 +253678,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAB",
+      "code": "03PACX4",
       "name": "CTY HEESUNG ELECT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Heesung Electronics Việt Nam",
@@ -253516,7 +253687,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAC",
+      "code": "03PACX5",
       "name": "CTY PALOMA VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Paloma Việt Nam",
@@ -253525,7 +253696,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAD",
+      "code": "03PACX6",
       "name": "AICHI TOKEI DENKI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Aichi Tokei Denki Việt Nam",
@@ -253534,7 +253705,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAF",
+      "code": "03PACX7",
       "name": "CTY FU MINH VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH ngành gỗ Fu Minh Việt Nam",
@@ -253543,7 +253714,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAG",
+      "code": "03PACX8",
       "name": "JURARONINDUSTRIES HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Juraron Industries Hải Phòng",
@@ -253552,7 +253723,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAI",
+      "code": "03PACX9",
       "name": "DAU NHON CHERVON VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dầu nhờn Chevron Việt Nam",
@@ -253561,7 +253732,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAJ",
+      "code": "03PACY0",
       "name": "JURARON INDUSTRIES",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Juraron Industries Hải Phòng",
@@ -253570,7 +253741,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAK",
+      "code": "03PACY1",
       "name": "CANADIAN SOLAR VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH chế tạo Canadian Solar Việt Nam",
@@ -253579,7 +253750,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAL",
+      "code": "03PACY2",
       "name": "LG DISPLAY VN HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LG Display Việt Nam Hải Phòng",
@@ -253588,7 +253759,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAM",
+      "code": "03PACY3",
       "name": "DIEN TU CHILISIN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH điện tử Chilisin (Việt Nam)",
@@ -253597,7 +253768,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAO",
+      "code": "03PACY4",
       "name": "CTY TNHH TOP RUN 1",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Top Run Việt Nam Hải Phòng",
@@ -253606,7 +253777,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAP",
+      "code": "03PACY5",
       "name": "CTY OHSUNG VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH OHSUNG VINA",
@@ -253615,7 +253786,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAQ",
+      "code": "03PACY6",
       "name": "CTY V&L PACKAGING VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH V&L Parkaging",
@@ -253624,7 +253795,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAR",
+      "code": "03PACY7",
       "name": "CTY STEEL FLOWER HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Điện tử & Máy móc Steel Flower Hải Phòng",
@@ -253633,7 +253804,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAS",
+      "code": "03PACY8",
       "name": "INFRASTRUCT URE ASIA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH INFRASTRUCT URE ASIA",
@@ -253642,7 +253813,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAT",
+      "code": "03PACY9",
       "name": "LG ELECTRONICS VN HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LG Electronics Việt Nam, Hải Phòng",
@@ -253651,7 +253822,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAV",
+      "code": "03PACZ1",
       "name": "CT LG INNOTEK VN HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LG INNOTEK Việt Nam, Hải phòng",
@@ -253660,7 +253831,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAW",
+      "code": "03PACZ2",
       "name": "K&P ELECTRONICS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH K&P Electronics Việt Nam",
@@ -253669,7 +253840,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAX",
+      "code": "03PACZ3",
       "name": "CTY GO NEW WORLD VN",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Ngành gỗ New World Việt Nam",
@@ -253678,7 +253849,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAY",
+      "code": "03PACZ4",
       "name": "CTY YESUN TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Công ty TNHH Yesun Tech Việt Nam",
@@ -253687,7 +253858,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCAZ",
+      "code": "03PACZ5",
       "name": "CTY TAE SUNG HP VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Công ty TNHH TAE SUNG HAI PHONG VINA",
@@ -253696,7 +253867,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBB",
+      "code": "03PACZ6",
       "name": "CTY CN TAN PHONG AN",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Công ty TNHH công nghiệp Tân Phong An",
@@ -253705,7 +253876,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBC",
+      "code": "03PACZ7",
       "name": "CT DONGDO ELECT HP",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Dongdo Electronics Hải Phòng",
@@ -253714,7 +253885,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBD",
+      "code": "03PACZ8",
       "name": "CTY TNHH TERAI VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty TNHH Terai Vina",
@@ -253723,7 +253894,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBF",
+      "code": "03PACZ9",
       "name": "CTY PRIMZEN ELECT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Primzen Electronics Việt Nam",
@@ -253741,7 +253912,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBI",
+      "code": "03PACEF",
       "name": "CTY HMT HAI PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Công nghệ vật liệu mới HMT (Hải Phòng)",
@@ -253750,7 +253921,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBJ",
+      "code": "03PACEG",
       "name": "HESTRA MATSUOKA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Hestra Matsuoka Việt Nam",
@@ -253759,7 +253930,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBK",
+      "code": "03PACEH",
       "name": "CTY TNHH SUHIL VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SUHIL VINA",
@@ -253768,7 +253939,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBL",
+      "code": "03PACEP",
       "name": "CTY SANHUA VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Sanhua Việt Nam",
@@ -253777,7 +253948,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBN",
+      "code": "03PACGG",
       "name": "CTY LG CHEM HP EL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LG CHEM Hải Phòng Engineering Lastics",
@@ -253786,7 +253957,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBO",
+      "code": "03PACEI",
       "name": "HANMIFLEXIBLE VINAHP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HANMIFLEXIBLE VINA Hải Phòng",
@@ -253795,7 +253966,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBQ",
+      "code": "03PACEK",
       "name": "CTY GUO XIANG HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH GUO XIANG Hải Phòng",
@@ -253804,7 +253975,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBR",
+      "code": "03PACGH",
       "name": "CTY TNHH TOP RUN 2",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Top Run Việt Nam Hải Phòng",
@@ -253813,7 +253984,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBT",
+      "code": "03PACGS",
       "name": "GROLL PLY CABINETRY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Groll Ply & Cabinetry",
@@ -253822,7 +253993,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCBY",
+      "code": "03PACEL",
       "name": "CT VINATIC HAI PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH VINATIC Hải Phòng",
@@ -253831,7 +254002,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCA",
+      "code": "03PACGK",
       "name": "CTY AMTRAN VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ AMTRAN Việt Nam",
@@ -253849,7 +254020,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCC",
+      "code": "03PACGL",
       "name": "CTY TNHH JCV CORP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH JCV CORP",
@@ -253858,7 +254029,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCD",
+      "code": "03PACGM",
       "name": "TOHOKU PIONEER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TOHOKU PIONEER Việt Nam",
@@ -253867,7 +254038,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCE",
+      "code": "03PACGN",
       "name": "GREENWORKS VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Greenworks Việt Nam",
@@ -253876,7 +254047,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCH",
+      "code": "03PACEM",
       "name": "CTY TNHH HORN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Horn ( Việt Nam)",
@@ -253885,7 +254056,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCI",
+      "code": "03PACEN",
       "name": "CTY LITE ON VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LITE ON Việt Nam",
@@ -253894,7 +254065,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCL",
+      "code": "03PACEO",
       "name": "CTY EVA HAI PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp chính xác Eva Hải Phòng",
@@ -253903,7 +254074,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCM",
+      "code": "03PACEU",
       "name": "CTY CN NHUA KYOWA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp nhựa Kyowa Việt Nam",
@@ -253912,7 +254083,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCN",
+      "code": "03PACEP",
       "name": "CTY SANHUA VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Sanhua (Việt Nam)",
@@ -253921,7 +254092,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCO",
+      "code": "03PACEQ",
       "name": "CTY HECOM VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HECOM (Việt Nam)",
@@ -253930,7 +254101,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCP",
+      "code": "03PACER",
       "name": "HANMIFLEXIBLE VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Hanmiflexible Vina",
@@ -253939,7 +254110,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCQ",
+      "code": "03PACGO",
       "name": "CTY PHI HONG VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH PHI HONG Việt Nam",
@@ -253948,7 +254119,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCR",
+      "code": "03PACGU",
       "name": "SDGI OPTICAL NW TECH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SDGI Optical Network Technology (Việt Nam)",
@@ -253966,7 +254137,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCT",
+      "code": "03PACES",
       "name": "CTY CHEE YUEN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ điện tử CHEE YUEN (Việt Nam)",
@@ -253975,7 +254146,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCU",
+      "code": "03PACGP",
       "name": "CTY TNHH MAPLE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Maple",
@@ -253984,7 +254155,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCW",
+      "code": "03PACGQ",
       "name": "CTY HUDSON VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH chế tạo HUDSON Việt Nam",
@@ -253993,7 +254164,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCCZ",
+      "code": "03PACZA",
       "name": "CTY VIETNAM LIANXIN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH VIETNAM LIANXIN",
@@ -254002,7 +254173,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCDB",
+      "code": "03PACET",
       "name": "CT HT SOLAR VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HT SOLAR Việt Nam",
@@ -254011,7 +254182,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCDD",
+      "code": "03PACGR",
       "name": "CTY NHUA KT VAN LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP nhựa kỹ thuật Vân Long",
@@ -254020,7 +254191,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCDE",
+      "code": "03PACEV",
       "name": "CTY PRO ENTERPRISE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Providence Enterprise (Việt Nam)",
@@ -254029,7 +254200,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCDF",
+      "code": "03PACGS",
       "name": "GROLL PLY CABINETRY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Groll Ply & Cabinetry",
@@ -254038,7 +254209,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCDG",
+      "code": "03PACGT",
       "name": "CTY DIEN TU DEREN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH điện tử DEREN (Việt Nam)",
@@ -254047,7 +254218,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCDH",
+      "code": "03PACGV",
       "name": "CTY POWER 7 TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Power 7 Technology Việt Nam",
@@ -254056,7 +254227,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCE0",
+      "code": "03PACGX",
       "name": "CTY JFE SHOJI HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thép JFE SHOJI Hải Phòng",
@@ -254065,7 +254236,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCE1",
+      "code": "03PACGW",
       "name": "CTY KORG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH KORG Việt Nam",
@@ -254074,7 +254245,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCE2",
+      "code": "03PACGY",
       "name": "CTY LG ELECTRONICS",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Cty TNHH LG Electronics Việt Nam Hải Phòng",
@@ -254083,7 +254254,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCE3",
+      "code": "03PACGZ",
       "name": "CTY Y-TEC VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Y-TEC Việt Nam",
@@ -254092,7 +254263,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCE4",
+      "code": "03PACEX",
       "name": "DONGJIN TECHWIN VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dongjin Techwin Vina",
@@ -254110,7 +254281,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCE7",
+      "code": "03PACEY",
       "name": "CT CP 4P ELECTRONICS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần 4P Electronics",
@@ -254119,7 +254290,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCE8",
+      "code": "03PACEZ",
       "name": "CT TNHH TAMADA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Tamada Việt Nam",
@@ -254128,7 +254299,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCE9",
+      "code": "03PACH1",
       "name": "REGINA MIRACLE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Regina Miracle International Việt Nam",
@@ -254137,7 +254308,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCF0",
+      "code": "03PACGF",
       "name": "CT TNHH ASPIRESUN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH công nghiệp Aspiresun Việt Nam",
@@ -254146,7 +254317,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCF1",
+      "code": "03PACH2",
       "name": "CTY TNHH JASAN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH JASAN Việt Nam",
@@ -254164,7 +254335,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCF3",
+      "code": "03PACH3",
       "name": "CT TNHH DYNAPAC HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH DYNAPAC ( Hải Phòng)",
@@ -254173,7 +254344,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCF4",
+      "code": "03PACH4",
       "name": "HAENGSUNG ELECT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Haengsung Electronics Việt Nam",
@@ -254182,7 +254353,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCF5",
+      "code": "03PACFB",
       "name": "CT NHOM BETA VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Nhôm Beta Việt Nam",
@@ -254200,7 +254371,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCF7",
+      "code": "03PACEU",
       "name": "CTY CN NHUA KYOWA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH công nghiệp nhựa KYOWA ( Việt Nam )",
@@ -254209,7 +254380,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCF8",
+      "code": "03PACBV",
       "name": "GENERAL ELECTRIC HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH General Electric Hải Phòng",
@@ -254227,7 +254398,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCG1",
+      "code": "03PACH5",
       "name": "DIEN TU TONGWEI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Điện tử TONGWEI (Việt Nam)",
@@ -254236,7 +254407,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCG2",
+      "code": "03PACH6",
       "name": "CHE TAO MAY YUEKAI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH chế tạo máy YUEKAI",
@@ -254245,7 +254416,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCG3",
+      "code": "03PACFC",
       "name": "MOONS INDUSTRIES VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MOONS' Industries (Việt Nam)",
@@ -254254,7 +254425,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCG4",
+      "code": "03PAXE4",
       "name": "CTY RORZE ROBOTECH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Rorze Robotech",
@@ -254263,7 +254434,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCG5",
+      "code": "03PACH8",
       "name": "CT DOT DAP MOCHIZUKI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH đột dập MOCHIZUKI",
@@ -254272,7 +254443,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCG6",
+      "code": "03PACFD",
       "name": "CTY INSTANTA VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Instanta Việt Nam",
@@ -254281,7 +254452,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCG7",
+      "code": "03PACFE",
       "name": "CTY TNHH TSKA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TSKA",
@@ -254290,7 +254461,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCGA",
+      "code": "03PACFG",
       "name": "CTY HUADA VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HUADA VIETNAM",
@@ -254299,7 +254470,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCH2",
+      "code": "03PACH9",
       "name": "RISUN TECHNOLOGY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH RiSun Technology Việt Nam",
@@ -254308,7 +254479,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCH3",
+      "code": "03PACFH",
       "name": "CTY CN CX EWISDOM HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghiệp chính xác Ewisdom Hải Phòng",
@@ -254317,7 +254488,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCH4",
+      "code": "03PACCH",
       "name": "CTY SHOP VAC VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Shop-VAC Việt Nam",
@@ -254326,7 +254497,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCH6",
+      "code": "03PACFI",
       "name": "HKT ELECTRONICS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH HKT Electronics Việt Nam",
@@ -254335,7 +254506,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCH7",
+      "code": "03PACHA",
       "name": "CN VATLIEUMOI HMT HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ vật liệu mới HMT (Hải Phòng)",
@@ -254353,7 +254524,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCH9",
+      "code": "03PACFK",
       "name": "CT TNHH PHUC TIEN ST",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Phúc Tiến ST",
@@ -254362,7 +254533,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCK1",
+      "code": "03PACFL",
       "name": "CTY COMET VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH COMET Việt Nam",
@@ -254371,7 +254542,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCK5",
+      "code": "03PACHB",
       "name": "NANZHUO HI-TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH NANZHUO HI-TECH Việt Nam",
@@ -254380,7 +254551,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCK6",
+      "code": "03PACHC",
       "name": "QUOC TE VINH THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH đầu tư thương mại quốc tế Vĩnh Thành",
@@ -254389,7 +254560,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCK7",
+      "code": "03PACHD",
       "name": "CTY TNHH TINNO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TINNO Việt Nam",
@@ -254398,7 +254569,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCK8",
+      "code": "03PACFM",
       "name": "CTY TNHH XIONGTAI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH XIONGTAI Việt Nam",
@@ -254407,7 +254578,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCK9",
+      "code": "03PACHE",
       "name": "CT TNHH ZHENG XIN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ZHENG XIN Việt Nam",
@@ -254416,7 +254587,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCL1",
+      "code": "03PACFN",
       "name": "CTY JING SHENG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Jing Sheng Việt Nam",
@@ -254425,7 +254596,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCL2",
+      "code": "03PACGE",
       "name": "CTY CP VINAS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần Vinas",
@@ -254434,7 +254605,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCL3",
+      "code": "03PACFO",
       "name": "CTY Y TE HUIDA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dụng cụ y tế Huida",
@@ -254443,7 +254614,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCL4",
+      "code": "03PACHF",
       "name": "CTY TNHH OKI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH OKI Việt Nam",
@@ -254452,7 +254623,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCL5",
+      "code": "03PACHG",
       "name": "CTY SHENGYUAN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Shengyuan Việt Nam",
@@ -254461,7 +254632,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCL6",
+      "code": "03PACFQ",
       "name": "LONGSTAR LIGHTING",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Longstar Lighting (Việt Nam Hải Phòng)",
@@ -254470,7 +254641,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCL7",
+      "code": "03PACHH",
       "name": "CTY GIAY DAI NAM HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần công nghệ giấy Đại Nam-Chi nhánh Hải Phòng",
@@ -254479,7 +254650,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM0",
+      "code": "03PACHI",
       "name": "POGOR PRECISION",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Pogor Precision Metal (VN)",
@@ -254488,7 +254659,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM1",
+      "code": "03PACFR",
       "name": "VAT LIEU REGALCRAFT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vật liệu mới Regalcraft",
@@ -254497,7 +254668,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM2",
+      "code": "03PACFS",
       "name": "MEIJIAQI MOLD AUTO",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Meijiaqi (Việt Nam) Mold Auto Pats RB & Plastic",
@@ -254506,7 +254677,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM3",
+      "code": "03PACHK",
       "name": "CTY NOI THAT JIAHE",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH nội thất thông minh Jiahe Việt Nam",
@@ -254515,7 +254686,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM4",
+      "code": "03PACFT",
       "name": "CT HAIYUE MACHINERY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Haiyue Machinery Manufacturing",
@@ -254524,7 +254695,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM5",
+      "code": "03PACFU",
       "name": "CTY NHUA HANDE HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH nhựa Hande Hải Phòng Việt Nam",
@@ -254533,7 +254704,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM6",
+      "code": "03PACHL",
       "name": "CTY CN STARVISION",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ Starvision",
@@ -254542,7 +254713,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM7",
+      "code": "03PACFV",
       "name": "CTY DA GIAY LUCKY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH da và giày Lucky",
@@ -254551,7 +254722,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM8",
+      "code": "03PACFX",
       "name": "CTY CHE TAO GABRIEL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH chế tạo Gabriel Việt Nam",
@@ -254560,7 +254731,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCM9",
+      "code": "03PACFY",
       "name": "CTY TNHH ORPC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ORPC Việt Nam",
@@ -254569,7 +254740,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCN0",
+      "code": "03PACDI",
       "name": "CTY DA THIEN TUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thương mại và sản xuất đá Thiên Tường",
@@ -254578,7 +254749,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCN1",
+      "code": "03PACDJ",
       "name": "DEXTRA TECHNOLOGY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Dextra Technology (Việt Nam)",
@@ -254587,7 +254758,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCN2",
+      "code": "03PACFW",
       "name": "CTY REVOTOOL VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Revotool Việt Nam",
@@ -254596,7 +254767,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCN3",
+      "code": "03PACFZ",
       "name": "CT MOONS INDUSTRIES",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Moons’ Industries (Việt Nam)",
@@ -254605,7 +254776,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCN4",
+      "code": "03PACHM",
       "name": "CTY MAX VANADIUM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Max Vanadium Việt Nam",
@@ -254614,7 +254785,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCN5",
+      "code": "03PACHN",
       "name": "QUANG DTU YUSHENG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Quang điện tử Yusheng (Việt Nam)",
@@ -254623,7 +254794,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCN6",
+      "code": "03PACGA",
       "name": "CTY VIETNAM LONGLI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Công nghệ VietNam Longli",
@@ -254632,7 +254803,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCN7",
+      "code": "03PACHO",
       "name": "CTY AMC TECHNOLOGY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH AMC Technology Việt Nam",
@@ -254641,7 +254812,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKCNK",
+      "code": "03PACGD",
       "name": "HQ KCX KCN HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ KCX và KCN quản lý",
@@ -254650,7 +254821,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKOZZ",
+      "code": "03PAO01",
       "name": "DIEM LUU HH XK 03NK",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng XK KCX và KCN Hải Phòng",
@@ -254659,7 +254830,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKW01",
+      "code": "03PAW01",
       "name": "VAN TAI VIJACO",
       "cuc": "Hải Phòng",
       "diadiem": "Kho ngoại quan - Cty vận tải quôc tế Nhật - Việt (Vijaco)",
@@ -254668,7 +254839,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKW03",
+      "code": "03PAW03",
       "name": "KNQ LOGIST PANTOS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty TNHH Logistics Pantos Việt Nam",
@@ -254677,7 +254848,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX01",
+      "code": "03PAX01",
       "name": "LOP XE BRIDGESTONE X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH SX lốp xe Bridgestone Việt Nam",
@@ -254686,7 +254857,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX02",
+      "code": "03PAX02",
       "name": "CTY BUCHENON VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Bucheon Việt Nam",
@@ -254695,7 +254866,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX03",
+      "code": "03PAX03",
       "name": "CT MAY CITIZEN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH chế tạo máy Citizen Việt Nam",
@@ -254704,7 +254875,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX04",
+      "code": "03PAX04",
       "name": "NICHIAS HAI PHONG X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Nichias Hải Phòng",
@@ -254713,7 +254884,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX06",
+      "code": "03PAX05",
       "name": "IIYAMA SEIKI VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Iiyama Seiki Việt nam",
@@ -254722,7 +254893,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX07",
+      "code": "03PAX06",
       "name": "CTY GIAY KONYA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH giấy Konya Việt Nam",
@@ -254731,7 +254902,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX08",
+      "code": "03PAX07",
       "name": "CTY SIK VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH SIK Việt Nam",
@@ -254740,7 +254911,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX09",
+      "code": "03PAX08",
       "name": "CTY SOUGOU VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Sougou Việt Nam",
@@ -254758,7 +254929,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX11",
+      "code": "03PAX09",
       "name": "CTY SYNZTEC VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Synztec Việt Nam",
@@ -254767,7 +254938,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX12",
+      "code": "03PAXA0",
       "name": "CTY TOYODA GOSEI HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Toyoda Gosei Hải Phòng",
@@ -254776,7 +254947,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX13",
+      "code": "03PAXA1",
       "name": "ZHONGXIN YATAI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH ZhongXin YaTai Việt Nam",
@@ -254785,7 +254956,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX14",
+      "code": "03PAXA2",
       "name": "HUGE GAIN HOLDINGS X",
       "cuc": "Hải Phòng",
       "diadiem": "Nhà xưởng X3 - Cty TNHH Huge Gain Holdings Việt Nam",
@@ -254794,7 +254965,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX15",
+      "code": "03PAXA3",
       "name": "VPP TIAN JIAO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Văn phòng phẩm Tian Jiao Việt Nam",
@@ -254803,7 +254974,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX16",
+      "code": "03PAXA4",
       "name": "CTY VPP WANLI VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH văn phòng phẩm Wanli Việt nam",
@@ -254812,7 +254983,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX17",
+      "code": "03PAXA5",
       "name": "CTY FUJIF MANUF HP X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Công ty TNHH FujiFilm Manufacturing Hải Phòng",
@@ -254839,7 +255010,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX20",
+      "code": "03PAXA6",
       "name": "IKO THOMPSON VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Iko Thompson Việt Nam",
@@ -254848,7 +255019,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX21",
+      "code": "03PAXA7",
       "name": "CTY INSTANTA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho nội bộ - Cty TNHH Instanta Việt Nam",
@@ -254857,7 +255028,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX23",
+      "code": "03PAXA8",
       "name": "CTY NAKASHIMA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Nakashima Việt Nam",
@@ -254866,7 +255037,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX24",
+      "code": "03PAXA9",
       "name": "NISSEI ECO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Nissei Eco Việt Nam",
@@ -254875,7 +255046,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX25",
+      "code": "03PAXB0",
       "name": "TOHOKU PIONEER VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Tohoku Pioneer Việt Nam",
@@ -254884,7 +255055,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX26",
+      "code": "03PAXB1",
       "name": "YANAGAWA SEIKO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yanagawa Seiko Việt Nam",
@@ -254893,7 +255064,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX29",
+      "code": "03PAXB2",
       "name": "TAKAHATA PRECISION X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho hàng lưu trữ - Cty TNHH Takahata Precision Việt Nam",
@@ -254911,7 +255082,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX31",
+      "code": "03PAXB3",
       "name": "CTY YAZAKI HP VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yazaki Hải Phòng Việt Nam",
@@ -254920,7 +255091,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX32",
+      "code": "03PAXB4",
       "name": "CTY CN NISHINA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp Nishina Việt Nam",
@@ -254929,7 +255100,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX33",
+      "code": "03PAXB5",
       "name": "CTY RAYHO VIET NAM X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Rayho Việt Nam",
@@ -254938,7 +255109,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX34",
+      "code": "03PAXB6",
       "name": "CTY FONG HO X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH FONG H",
@@ -254947,7 +255118,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX35",
+      "code": "03PAXB7",
       "name": "CHUNG YANG FOODS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty tNHH Chung Yang Foods Việt nam",
@@ -254965,7 +255136,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX37",
+      "code": "03PAXB8",
       "name": "MAY VP KYOCERA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Kho hàng nhập và kho hàng xuấtCty TNHH Công nghệ máy Văn phòng Kyocera Việt Nam",
@@ -254983,7 +255154,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX39",
+      "code": "03PAXB9",
       "name": "DAU TU SONG HAO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đầu Tư SONG HAO",
@@ -254992,7 +255163,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX40",
+      "code": "03PAXC0",
       "name": "FUJIKURA COMPOSITES1",
       "cuc": "Hải Phòng",
       "diadiem": "Kho lưu giữ HH XNK. - Cty Fujikura Composites Hải Phòng",
@@ -255001,7 +255172,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX41",
+      "code": "03PAXC1",
       "name": "CTY J.K.C VINA X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH J.K.C Vina",
@@ -255010,7 +255181,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX42",
+      "code": "03PAXC2",
       "name": "CTY KORG VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Kho hàng lưu trữ - Cty TNHH KORG Việt Nam",
@@ -255028,7 +255199,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX45",
+      "code": "03PAXC3",
       "name": "NIPPON KODO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Nhà xưởng - Cty TNHH Nippon Kodo Việt Nam",
@@ -255037,7 +255208,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX46",
+      "code": "03PAXC4",
       "name": "CTY VINA BINGO X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Vina- Bingo",
@@ -255046,7 +255217,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX47",
+      "code": "03PAXC5",
       "name": "CTY TNHH WAYNE VN 2",
       "cuc": "Hải Phòng",
       "diadiem": "Kho nội bộ - Cty TNHH WAYNE Việt Nam",
@@ -255055,7 +255226,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX48",
+      "code": "03PAXC6",
       "name": "CTY CO KHI RK X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH cơ khí RK",
@@ -255073,7 +255244,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX50",
+      "code": "03PAXC7",
       "name": "CTY MEIHOTECH VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Meihotech Việt Nam",
@@ -255082,7 +255253,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX51",
+      "code": "03PAXC8",
       "name": "CHE TAO MAY EBA X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH chế tạo máy EBA",
@@ -255091,7 +255262,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX52",
+      "code": "03PAXC9",
       "name": "CTY SHINYONG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHINYONG Việt Nam",
@@ -255109,7 +255280,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX55",
+      "code": "03PAXD0",
       "name": "HUADE HOLDINGS VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Huade Holdings Việt Nam",
@@ -255118,7 +255289,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX56",
+      "code": "03PAXD1",
       "name": "RORZE ROBOTECH X2",
       "cuc": "Hải Phòng",
       "diadiem": "Kho kiểm hóa số 2 - Cty TNHH Rorze Robotech",
@@ -255127,7 +255298,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX57",
+      "code": "03PAXD2",
       "name": "RORZE ROBOTECH X3",
       "cuc": "Hải Phòng",
       "diadiem": "Kho kiểm hóa số 3 - Cty TNHH Rorze Robotech",
@@ -255136,7 +255307,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX58",
+      "code": "03PAXD3",
       "name": "CTY CP QT VINAMODE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty CP Quốc tế Vinamode",
@@ -255145,7 +255316,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX59",
+      "code": "03PAXD4",
       "name": "CT MAY HONG YUAN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH chế tạo may Hong Yuan Việt Nam",
@@ -255154,7 +255325,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX60",
+      "code": "03PAXD5",
       "name": "CTY HANMIFLEX",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH HANMIFLEX",
@@ -255181,7 +255352,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX63",
+      "code": "03PAXD6",
       "name": "CTY LIHIT LAB VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Lihit Lab Việt Nam",
@@ -255190,7 +255361,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX64",
+      "code": "03PAXD7",
       "name": "AKITA OIL SEAL VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Tại Cty - Cty TNHH Akita Oil Seal Việt Nam",
@@ -255199,7 +255370,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX65",
+      "code": "03PAXD8",
       "name": "GIAY NAN I VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Giày nan I Việt Nam",
@@ -255208,7 +255379,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX66",
+      "code": "03PAXD9",
       "name": "NAM CHAM SHIN ETSU X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho - Cty TNHH Vật Liệu Nam Châm Shin-Etsu Việt Nam",
@@ -255226,7 +255397,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX70",
+      "code": "03PAXE0",
       "name": "CTY MEDIKIT VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Kho lưu giữ HH XNK. - Cty TNHH Medikit Việt nam",
@@ -255235,7 +255406,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX71",
+      "code": "03PAXE1",
       "name": "CTY AURORA ART X",
       "cuc": "Hải Phòng",
       "diadiem": "Nhà xưởng X2 - Cty TNHH Aurora Art",
@@ -255244,7 +255415,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX72",
+      "code": "03PAXE2",
       "name": "TOYOTA BOSHOKU HP X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Toyota Boshoku Hải Phòng",
@@ -255262,7 +255433,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX74",
+      "code": "03PAXE3",
       "name": "CTY FUJI SEIKO HP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH FUJI SEIKO Việt Nam",
@@ -255271,7 +255442,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKX75",
+      "code": "03PAXE4",
       "name": "CTY RORZE ROBOTECH",
       "cuc": "Hải Phòng",
       "diadiem": "Kho kiểm hóa số 1 - Cty TNHH Rorze Robotech",
@@ -255280,7 +255451,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKZ01",
+      "code": "03PAZA0",
       "name": "CTY NU TRANG D-Q",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH nữ trang D&Q",
@@ -255289,7 +255460,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKZ02",
+      "code": "03PAZA1",
       "name": "CTY TNHH SINCHI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Sinchi Việt Nam",
@@ -255307,7 +255478,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKZ04",
+      "code": "03PAZA2",
       "name": "CTY CRYSTAL SWEATER",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Crystal Sweater Việt Nam",
@@ -255316,7 +255487,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKZ06",
+      "code": "03PAZA3",
       "name": "CTY CHUNG YANG FOODS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Chung Yang Foods Việt Nam",
@@ -255325,7 +255496,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKZ08",
+      "code": "03PAZA4",
       "name": "CTY TNHH LITE-ON VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH LITE-ON Việt Nam",
@@ -255334,7 +255505,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03NKZ09",
+      "code": "03PAZA5",
       "name": "CTY KANSAI FELT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Kansai Felt (Việt Nam)",
@@ -255784,7 +255955,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAC74",
+      "code": "03PACR6",
       "name": "CTY NAKASHIMA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nakashima Việt Nam",
@@ -255793,7 +255964,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAC76",
+      "code": "03PACT4",
       "name": "CTY FONG HO C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH FONG H",
@@ -255802,7 +255973,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAC77",
+      "code": "03PACT9",
       "name": "CTY AURORA ART C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Aurora Art",
@@ -255811,7 +255982,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAC78",
+      "code": "03PACV0",
       "name": "HUADE HOLDINGS VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Huade Holdings Việt Nam",
@@ -255820,7 +255991,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAC79",
+      "code": "03PACV5",
       "name": "CTY LEAR VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Lear Việt Nam",
@@ -255829,7 +256000,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAC80",
+      "code": "03PACW2",
       "name": "CTY CHENG-V C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Cheng -V",
@@ -255838,7 +256009,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAC81",
+      "code": "03PACW5",
       "name": "LOP BRIDGESTONE C2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX lốp xe Bridgestone Việt Nam",
@@ -255847,7 +256018,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAC82",
+      "code": "03PACW9",
       "name": "DAU NHON IDEMITSU VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH dầu nhờn Idemisu Việt Nam",
@@ -256063,7 +256234,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PACBN",
+      "code": "03PACX7",
       "name": "CTY FU MINH VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ngành gỗ Fu Ming Việt Nam",
@@ -256090,7 +256261,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PACBY",
+      "code": "03PACY6",
       "name": "CTY V&L PACKAGING VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH V&L Parkaging",
@@ -256567,7 +256738,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PACF1",
+      "code": "03PACFU",
       "name": "CTY NHUA HANDE HP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty nhựa Hande Hải Phòng",
@@ -256675,7 +256846,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PACPE",
+      "code": "03PACFE",
       "name": "CTY TNHH TSKA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TSKA",
@@ -257332,7 +257503,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PAZ04",
+      "code": "47D3Z43",
       "name": "CTY TNHH PETRONAS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Petronas (Việt Nam)",
@@ -258862,7 +259033,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PJCBG",
+      "code": "28CDCCJ",
       "name": "CTY FARADAY PRODUCTS",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Faraday Products",
@@ -258988,7 +259159,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PJCCL",
+      "code": "28CDCH4",
       "name": "CTY JEIL JERSEY VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Jeil Jersey Vina",
@@ -260320,7 +260491,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC01",
+      "code": "28PLCBE",
       "name": "CTY TM TV HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm làm TTHQ ngoài CK - Cty CP TM và tiếp vận Hưng yên",
@@ -260329,7 +260500,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC03",
+      "code": "28PLC03",
       "name": "DIEN KHI JILI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Điện khí Jili Việt nam",
@@ -260338,7 +260509,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC04",
+      "code": "28PLC04",
       "name": "MAY MINH ANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH May Minh Anh",
@@ -260347,7 +260518,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC05",
+      "code": "28PLC05",
       "name": "XE MAY LIFAN JILI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty LD chế tạo phụ tùng xe gắn máy Lifan Jili",
@@ -260356,7 +260527,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC06",
+      "code": "28PLC06",
       "name": "DD QTE DAI LOAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Dinh dưỡng Quốc tế Đài Loan",
@@ -260365,7 +260536,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC08",
+      "code": "28PLC08",
       "name": "CTY MINH HIEU HY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Minh Hiếu Hưng Yên",
@@ -260374,7 +260545,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC09",
+      "code": "28PLC09",
       "name": "DAU QUANG MINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP dầu thực vật Quang Minh",
@@ -260383,7 +260554,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC10",
+      "code": "28PLC10",
       "name": "DIEN TU CANON VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Điện tử Canon Việt nam",
@@ -260392,7 +260563,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC11",
+      "code": "28PLC11",
       "name": "CTY CP ABC VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP ABC Việt Nam",
@@ -260401,7 +260572,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC12",
+      "code": "28PLC12",
       "name": "CTY MAI LAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Mai Lâm",
@@ -260410,7 +260581,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC13",
+      "code": "28PLC13",
       "name": "MAY TRE PHU MINH HY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Mây tre xuất khẩu Phú Minh Hưng Yên",
@@ -260419,7 +260590,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC14",
+      "code": "28PLC14",
       "name": "HAMATETSU VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hamatetsu Việt",
@@ -260428,7 +260599,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC15",
+      "code": "28PLC15",
       "name": "MAY LD KYUNG VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty may LD KYUNG Việt",
@@ -260437,7 +260608,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC16",
+      "code": "28PLC16",
       "name": "LD CT XE MAY LIFAN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty LD chế tạo xe máy Lifan Việt nam",
@@ -260446,7 +260617,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC17",
+      "code": "28PLC17",
       "name": "CTY OCHIAI VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Ochiai Việt nam",
@@ -260455,7 +260626,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC18",
+      "code": "28PLC18",
       "name": "KAWAKIN CORE-TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Kawakin Core - Tech Việt Nam",
@@ -260464,7 +260635,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC19",
+      "code": "28PLC19",
       "name": "CTY CN SEIKO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH công nghiệp SEIKO Việt Nam",
@@ -260473,7 +260644,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC20",
+      "code": "28PLC20",
       "name": "CTY KYOCERA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Kyocera Việt Nam",
@@ -260482,7 +260653,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC22",
+      "code": "28PLC22",
       "name": "CTY TAE YANG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Tae Yang Việt nam",
@@ -260500,7 +260671,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC24",
+      "code": "28PLC24",
       "name": "CTY KOSAKA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Kosaka Việt Nam",
@@ -260509,7 +260680,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC25",
+      "code": "28PLC25",
       "name": "CTY 4P",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH 4P",
@@ -260518,7 +260689,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC26",
+      "code": "28PLC26",
       "name": "CTY DENYO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Denyo Việt nam",
@@ -260527,7 +260698,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC27",
+      "code": "28PLC27",
       "name": "CTY GIAY NGOC TE",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Giầy Ngọc Tề",
@@ -260554,7 +260725,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC30",
+      "code": "28PLC30",
       "name": "GLOBAL SOURCENET",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty Global Sourcenet LTD",
@@ -260563,7 +260734,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC31",
+      "code": "28PLC31",
       "name": "CTY HAMADEN VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hamaden Việt nam",
@@ -260572,7 +260743,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC32",
+      "code": "28PLC32",
       "name": "CTY DORCO VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dorco Vina",
@@ -260581,7 +260752,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC33",
+      "code": "28PLC33",
       "name": "TBCN TOYOTA VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Thiết bị công nghiệp TOYOTA Việt Nam",
@@ -260590,7 +260761,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC34",
+      "code": "28PLC34",
       "name": "ONG THEP HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - CN Cty TNHH ống thép Hòa Phát",
@@ -260599,7 +260770,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC35",
+      "code": "28PLC35",
       "name": "CTY CP OTO TMT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP ô tô TMT",
@@ -260608,7 +260779,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC36",
+      "code": "28PLC36",
       "name": "HYUNDAI ALUMINUM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Hyundai Aluminum Vina",
@@ -260617,7 +260788,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC37",
+      "code": "28PLC37",
       "name": "CTY ICAM VIET NAM C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH ICAM Việt nam",
@@ -260626,7 +260797,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC38",
+      "code": "28PLC38",
       "name": "CTY NIKKISO VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH NIKKISO Việt Nam",
@@ -260635,7 +260806,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC39",
+      "code": "28PLC39",
       "name": "PANASONIC APPLIANCES",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - CN Cty TNHH Panasonic Appliances Việt Nam tại Hưng Yên",
@@ -260644,7 +260815,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC41",
+      "code": "28PLC41",
       "name": "SEWS-COMPONENTS C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Sews-Components Việt Nam",
@@ -260653,7 +260824,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC42",
+      "code": "28PLC42",
       "name": "MAY TM MY HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP May và Thương mại Mỹ Hưng",
@@ -260662,7 +260833,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC43",
+      "code": "28PLC43",
       "name": "HOYA GLASS DISK VN C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hoya Glass Disk Việt Nam II",
@@ -260671,7 +260842,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC44",
+      "code": "28PLC44",
       "name": "PALFINGER MARINE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Ned Deck Việt Nam",
@@ -260680,7 +260851,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC45",
+      "code": "28PLC45",
       "name": "CTY NGOC DIEP",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Ngọc Diệp",
@@ -260689,7 +260860,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC51",
+      "code": "28PLC51",
       "name": "CY NT HOA PHAT 1",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP nội thất Hoà Phát",
@@ -260698,7 +260869,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC52",
+      "code": "28PLC52",
       "name": "LIEN KET DT LIVABIN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH liên kết đầu tư LIVABIN",
@@ -260707,7 +260878,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC53",
+      "code": "28PLC53",
       "name": "CTY SXTM MINH NGOC",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX và Thương mại Minh Ngọc",
@@ -260716,7 +260887,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC54",
+      "code": "28PLC54",
       "name": "CTYCP PTCN NONG THON",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP phát triển công nghệ nông thôn",
@@ -260725,7 +260896,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC55",
+      "code": "28PLC55",
       "name": "THUC AN CN PHAP VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP thức ăn chăn nuôi Pháp Việt",
@@ -260734,7 +260905,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC56",
+      "code": "28PLC56",
       "name": "HOYA GLASS DISK VNII",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hoya Glass Disk Việt Nam II",
@@ -260743,7 +260914,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC58",
+      "code": "28PLO04",
       "name": "CTY LAC HONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Lạc Hồng",
@@ -260752,7 +260923,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC59",
+      "code": "28PLC59",
       "name": "CTY AAB",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH AAB",
@@ -260761,7 +260932,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC60",
+      "code": "28PLC60",
       "name": "CY NT HOA PHAT 2",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP nội thất Hoà Phát",
@@ -260770,7 +260941,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC61",
+      "code": "28PLC61",
       "name": "CTY BAO HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Bảo Hưng",
@@ -260779,7 +260950,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC62",
+      "code": "28PLC62",
       "name": "CTY DTPT THAI DUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP đầu tư và phát triển Thái Dương",
@@ -260788,7 +260959,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC63",
+      "code": "28PLC63",
       "name": "CTY INOX HOA BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Inox Hòa Bình",
@@ -260797,7 +260968,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC64",
+      "code": "28PLC64",
       "name": "CTY AN CHI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH An Chi",
@@ -260806,7 +260977,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC65",
+      "code": "28PLC65",
       "name": "CTY D&CD NGOC KHANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dây và cáp điện Ngọc Khánh",
@@ -260815,7 +260986,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC66",
+      "code": "28PLC66",
       "name": "CTY DET NHUOM H.YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dệt và nhuộm Hưng Yên",
@@ -260824,7 +260995,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC67",
+      "code": "28PLC67",
       "name": "CTY DONG YANG E&P VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Dong Yang E & P Việt Nam",
@@ -260833,7 +261004,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC68",
+      "code": "28PLC68",
       "name": "CTY PIC VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH PIC Việt Nam",
@@ -260842,7 +261013,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC69",
+      "code": "28PLC69",
       "name": "CTY PUYOUNG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Puyoung Việt Nam",
@@ -260851,7 +261022,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC70",
+      "code": "28PLC70",
       "name": "CTY SXTM HOA BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX thương mại Hòa Bình",
@@ -260860,7 +261031,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC71",
+      "code": "28PLC71",
       "name": "CTY SX&TM LAMY",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SX và thương mại Lamy",
@@ -260869,7 +261040,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC72",
+      "code": "28PLC72",
       "name": "CTY SHINDENGEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Shindengen",
@@ -260878,7 +261049,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC73",
+      "code": "28PLC73",
       "name": "CTY SOC VIET NAM C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH SOC Việt Nam",
@@ -260887,7 +261058,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC74",
+      "code": "28PLC74",
       "name": "CTY TOKO VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Toko Việt Nam",
@@ -260896,7 +261067,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC75",
+      "code": "28PLC75",
       "name": "CTY VLDT SHINETSU C",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vật liệu điện tử Shin-Etsu Việt Nam",
@@ -260905,7 +261076,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC76",
+      "code": "28PLC76",
       "name": "CTY VIET ANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Việt Anh",
@@ -260914,7 +261085,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC77",
+      "code": "28PLC77",
       "name": "CTY VIKOM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Vikom",
@@ -260923,7 +261094,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC78",
+      "code": "28PLC78",
       "name": "CTY BEEAHN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty BEEAHN Việt Nam",
@@ -260932,7 +261103,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC79",
+      "code": "28PLC79",
       "name": "CT CP DTTM HUNG PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP đầu tư thương mại Hưng Phát",
@@ -260941,7 +261112,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC80",
+      "code": "28PLC80",
       "name": "CTY HUNG PHAT T&M",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may Hưng Phát T&M",
@@ -260950,7 +261121,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC81",
+      "code": "28PLC81",
       "name": "CTY MAY DV HUNG LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may và dịch vụ Hưng Long",
@@ -260959,7 +261130,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC82",
+      "code": "28PLC82",
       "name": "CTY PHU HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Phú Hưng",
@@ -260968,7 +261139,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC83",
+      "code": "28PLC83",
       "name": "CTY TIEN HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Tiên Hưng",
@@ -260977,7 +261148,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC84",
+      "code": "02PJW44",
       "name": "CTY VINH THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Vĩnh Thành",
@@ -260986,7 +261157,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC86",
+      "code": "28PLC86",
       "name": "CTY GIAY TIEN THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH giấy Tiến Thành",
@@ -260995,7 +261166,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC87",
+      "code": "28PLCAV",
       "name": "CTY HANESBRANDS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hanesbrands Việt Nam",
@@ -261004,7 +261175,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC88",
+      "code": "28PLC88",
       "name": "CTY HANSUNG HARAM VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Hansung Haram Việt Nam",
@@ -261013,7 +261184,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC89",
+      "code": "28PLZ22",
       "name": "CTY JNC FILTER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH JNC Filter Việt Nam",
@@ -261022,7 +261193,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC90",
+      "code": "28PLC90",
       "name": "CTY SMART SHIRT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH may mặc dệt kim Smart Shirt (vIệt Nam)",
@@ -261031,7 +261202,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC91",
+      "code": "28PLC91",
       "name": "CTY NGOC THIEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Ngọc Thiên",
@@ -261040,7 +261211,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC92",
+      "code": "28PLC92",
       "name": "CTY QUANG DUC PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Quảng Đức Phong",
@@ -261049,7 +261220,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC93",
+      "code": "28PLC93",
       "name": "CTY TAKAGI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Takagi Việt Nam",
@@ -261058,7 +261229,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC94",
+      "code": "28PLC94",
       "name": "CTY NHAT QUANG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thép Nhật Quang",
@@ -261067,7 +261238,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC96",
+      "code": "28PLC96",
       "name": "CTY DAY&MAY HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Đay và May Hưng Yên",
@@ -261076,7 +261247,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC97",
+      "code": "28PLC97",
       "name": "CTY CP DUC THANG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Đức Thắng",
@@ -261085,7 +261256,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLC98",
+      "code": "28PLC98",
       "name": "CTY GG VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH GG Việt Nam",
@@ -261094,7 +261265,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAB",
+      "code": "28PLCAB",
       "name": "CTY LINEA AQUA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Linea Aqua Việt Nam",
@@ -261103,7 +261274,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAC",
+      "code": "28PLCAC",
       "name": "CTY THIENSON HUNGYEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Thiên Sơn Hưng Yên",
@@ -261112,7 +261283,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAD",
+      "code": "28PLCAD",
       "name": "CTY RODAX VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Rodax Việt Nam",
@@ -261121,7 +261292,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAF",
+      "code": "28PLCAF",
       "name": "CTY MAY MINH ANH KC",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần may Minh Anh Khoái Châu",
@@ -261130,7 +261301,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAG",
+      "code": "28PLCAG",
       "name": "CT MITSUBA M TECH VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Mitsuba M-Tech Việt Nam - Chi nhánh Hưng Yên",
@@ -261139,7 +261310,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAH",
+      "code": "28PLCAH",
       "name": "CTY TOKYO KEISO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH TOKYO KEISO Việt Nam",
@@ -261148,7 +261319,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAJ",
+      "code": "28PLCAJ",
       "name": "CTY MTV TON HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MTV Tôn Hòa Phát",
@@ -261157,7 +261328,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAK",
+      "code": "28PLCAK",
       "name": "CTY NHOM NGOC DIEP",
       "cuc": "Hải Phòng",
       "diadiem": "Nơi sản xuất - Công ty CP Nhôm Ngọc Diệp",
@@ -261166,7 +261337,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAL",
+      "code": "28PLCAL",
       "name": "CTY DAIKIN AIR COND",
       "cuc": "Hải Phòng",
       "diadiem": "Chân công trình - Chi nhánh Hưng Yên - Công ty CP Daikin Air Conditioning (Việt Nam)",
@@ -261175,7 +261346,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAM",
+      "code": "28PLCAM",
       "name": "THAI THONG HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Thái Thông Hưng Yên",
@@ -261184,7 +261355,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAP",
+      "code": "28PLCAP",
       "name": "CTY THEP NAM PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP thương mại và dịch vụ thép Nam Phát",
@@ -261193,7 +261364,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAQ",
+      "code": "28PLCAQ",
       "name": "CTY KET CAU THEP 568",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH kết cấu thép 568",
@@ -261202,7 +261373,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAU",
+      "code": "28PLCAU",
       "name": "CT ASAHI KASEI AD VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH ASAHI KASEI ADVANCE Việt Nam",
@@ -261211,7 +261382,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAV",
+      "code": "28PLCAV",
       "name": "CTY HANESBRANDS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Hanesbrands Việt Nam",
@@ -261220,7 +261391,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAW",
+      "code": "28PLCAW",
       "name": "SEWS COMPONENTS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SEWS COMPONENTS Việt Nam",
@@ -261229,7 +261400,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCAY",
+      "code": "28PLCAY",
       "name": "PIONEER ELASTIC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Pioneer Elastic Việt Nam",
@@ -261238,7 +261409,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB0",
+      "code": "28PLCB0",
       "name": "CTY MAY TM TIEN LU",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP may và thương mại Tiên Lữ",
@@ -261247,7 +261418,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB1",
+      "code": "28PLCB1",
       "name": "CTY CP OD TOAN PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP ống đồng Toàn Phát",
@@ -261256,7 +261427,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB3",
+      "code": "28PLCB3",
       "name": "CTY DVNN VAN SON",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH dịch vụ nông nghiệp Văn Sơn",
@@ -261265,7 +261436,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB4",
+      "code": "28PLCB4",
       "name": "CTY TM PHU HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH thương mại Phú Hưng",
@@ -261274,7 +261445,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB5",
+      "code": "28PLCB5",
       "name": "WASSENBURG MEDICAL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Wassenburg Medical Việt Nam",
@@ -261283,7 +261454,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB6",
+      "code": "28PLCB6",
       "name": "CTY CP NHUA HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP nhựa Hưng Yên",
@@ -261292,7 +261463,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB7",
+      "code": "28PLCB7",
       "name": "CTY CP MAY PHO HIEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty cổ phần may Phố Hiến",
@@ -261301,7 +261472,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB8",
+      "code": "28PLZ03",
       "name": "CTY NHUA TAN PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Nhựa Tân Phong",
@@ -261310,7 +261481,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCB9",
+      "code": "28PLCB9",
       "name": "CTY GIA ANH HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Gia Anh Hưng Yên",
@@ -261319,7 +261490,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBA",
+      "code": "28PLCBA",
       "name": "CTY SX ITO VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH sản xuất Ito Việt Nam",
@@ -261328,7 +261499,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBB",
+      "code": "28PLCBB",
       "name": "CT C&K COMPONENTS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH C&K Components Việt Nam",
@@ -261337,7 +261508,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBC",
+      "code": "28PLCBC",
       "name": "DET MAY LEE HING VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dệt may Lee Hing Việt Nam",
@@ -261346,7 +261517,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBD",
+      "code": "28PLCBD",
       "name": "CTY MEKTEC MANUFACT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Mektec Manufacturing (Việt Nam)",
@@ -261355,7 +261526,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBE",
+      "code": "28PLCBE",
       "name": "CTY TM TV HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP thương mại và tiếp vận Hưng Yên",
@@ -261364,7 +261535,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBG",
+      "code": "28PLCBG",
       "name": "CT YUSUNG ELECT VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Yusung Electronics Vina",
@@ -261373,7 +261544,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBH",
+      "code": "28PLCBH",
       "name": "CTY HAIXIN VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vật liệu mới Haixin Việt Nam",
@@ -261382,7 +261553,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBL",
+      "code": "28PLCBL",
       "name": "REGINA MIRACLE IN HY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Regina Miracle International Hưng Yên",
@@ -261391,7 +261562,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBM",
+      "code": "28PLCBM",
       "name": "DET NHUOM JASAN VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dệt nhuộm Jasan (Việt Nam)",
@@ -261400,7 +261571,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCBN",
+      "code": "28PLCBN",
       "name": "ONG THEP MINH NGOC",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Ống thép Minh Ngọc",
@@ -261409,7 +261580,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCD1",
+      "code": "28PLCD1",
       "name": "CTY JP CORELEX VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH JP Corelex (Việt Nam)",
@@ -261418,7 +261589,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCD2",
+      "code": "28PLCD2",
       "name": "SX PC THAI DUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP sản xuất thiết bị PCCC Thái Dương",
@@ -261427,7 +261598,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCD3",
+      "code": "28PLCD3",
       "name": "CTY LIXIL VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Lixil Việt Nam",
@@ -261436,7 +261607,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE0",
+      "code": "28PLCE0",
       "name": "CTY BAO BI VIET HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty TNHH bao bì Việt Hưng",
@@ -261445,7 +261616,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE1",
+      "code": "28PLCE1",
       "name": "CTY CN CHINH DAI",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Công ty TNHH công nghiệp Chính Đại",
@@ -261454,7 +261625,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE2",
+      "code": "28PLCE2",
       "name": "CT PALFINGER BOATS",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Palfinger Boats Việt Nam",
@@ -261463,7 +261634,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE4",
+      "code": "28PLCE4",
       "name": "CT OTO DONG PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH ô tô Đông Phong",
@@ -261472,7 +261643,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE5",
+      "code": "28PLCE5",
       "name": "CT MTV THEP HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH một thành viên thép Hòa Phát",
@@ -261481,7 +261652,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE6",
+      "code": "28PLCE6",
       "name": "CTY SUNG WON VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Sung Won Vina",
@@ -261490,7 +261661,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE7",
+      "code": "28PLCE7",
       "name": "CTY THEP CAN HOAPHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH thép cán nguội Hòa Phát",
@@ -261499,7 +261670,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE8",
+      "code": "28PLCE8",
       "name": "CTY YOTSUGI VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Yotsugi Việt Nam",
@@ -261508,7 +261679,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCE9",
+      "code": "28PLCE9",
       "name": "LEONG HUP FEEDMILL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại chân công trình - Công ty TNHH Leong Hup Feedmill Việt Nam",
@@ -261517,7 +261688,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF0",
+      "code": "28PLCF0",
       "name": "CTY EIKODO VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Eikodo Việt Nam",
@@ -261526,7 +261697,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF2",
+      "code": "28PLCF2",
       "name": "VATLIEUMOI HAIRONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vật liệu mới HAIRONG",
@@ -261535,7 +261706,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF3",
+      "code": "28PLCF3",
       "name": "YOKOWO ELECTRONIC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Yokowo Electronics Việt Nam",
@@ -261544,7 +261715,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF4",
+      "code": "28PLCF4",
       "name": "GIAY MAX FORTUNE VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty sản phẩm giấy Max Fortune VN",
@@ -261553,7 +261724,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF5",
+      "code": "28PLCF5",
       "name": "CTY TM SX HUNG THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần thương mại, sản xuất và xuất nhập khẩu Hưng Thịnh",
@@ -261562,7 +261733,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF6",
+      "code": "28PLCF6",
       "name": "CT DIEN TU VIET NHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH điện tử Việt Nhật",
@@ -261571,7 +261742,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF7",
+      "code": "28PLCF7",
       "name": "CTY YICHANG VIETNAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH vật liệu mới Yichang Việt Nam",
@@ -261580,7 +261751,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF8",
+      "code": "28PLCF8",
       "name": "CTY TD THEP POSHACO",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần Tập đoàn thép Poshaco",
@@ -261589,7 +261760,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCF9",
+      "code": "28PLCF9",
       "name": "CTY THIET BI LIOA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thiết bị điện Lioa",
@@ -261598,7 +261769,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCG1",
+      "code": "28PLCG1",
       "name": "CTY CN MT LIHUA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH công nghệ môi trường Lihua (Việt Nam)",
@@ -261607,7 +261778,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCG2",
+      "code": "28PLCG2",
       "name": "XINTAI ALUMINUM VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH XINTAI ALUMINUM Việt Nam",
@@ -261616,7 +261787,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCG3",
+      "code": "28PLCG3",
       "name": "CTY NHUA HUNG PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH sản xuất thương mại và dịch vụ nhựa Hưng Phát",
@@ -261625,7 +261796,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCG4",
+      "code": "28PLCG4",
       "name": "CTY CP VINAUSTEEL",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty Cổ phần VINAUSTEEL",
@@ -261634,7 +261805,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLCPL",
+      "code": "28PLCPL",
       "name": "HQ HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Hưng Yên quản lý",
@@ -261643,7 +261814,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO01",
+      "code": "28PLO01",
       "name": "CTY AUSFEED HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá2 - Cty TNHH Austfeed Hưng Yên",
@@ -261652,7 +261823,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO02",
+      "code": "28PLO02",
       "name": "CTY HA DUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Hà Dũng",
@@ -261661,7 +261832,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO03",
+      "code": "28PLO03",
       "name": "CTY AUSFEED VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá1 - Cty CP Austfeed Việt Nam",
@@ -261670,7 +261841,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO04",
+      "code": "28PLO04",
       "name": "CTY LAC HONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm bảo quản hàng hoá - Cty TNHH Lạc Hồng",
@@ -261679,7 +261850,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO05",
+      "code": "28PLO05",
       "name": "CN CARGILL HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kho, bãi bảo quản hàng hoá - CN Cty TNHH Cargill Việt Nam tại Hưng Yên",
@@ -261688,7 +261859,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO06",
+      "code": "28PLO06",
       "name": "CN ONG THEP HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kho, bãi bảo quản hàng hoá - CN Cty TNHH ống thép Hòa Phát",
@@ -261697,7 +261868,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO07",
+      "code": "28PLO07",
       "name": "CTY ABC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kho, bãi bảo quản hàng hoá - Cty CP ABC Việt Nam",
@@ -261706,7 +261877,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO08",
+      "code": "28PLO08",
       "name": "CTY TACN THAI DUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kho, bãi bảo quản hàng hoá - Cty CP thức ăn chăn nuôi Thái Dương",
@@ -261715,7 +261886,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLO09",
+      "code": "28PLO09",
       "name": "CTY TM HOA PHAT",
       "cuc": "Hải Phòng",
       "diadiem": "",
@@ -261724,8 +261895,8 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLOZZ",
-      "name": "DIEM LUU HH XK 03PL",
+      "code": "28PLOZZ",
+      "name": "DIEM LUU HH XK 28PL",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm tập kết hàng XK Hưng Yên",
       "address": "",
@@ -261733,7 +261904,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLW01",
+      "code": "28PLW01",
       "name": "KNQ KLN LOGISTICS HY",
       "cuc": "Hải Phòng",
       "diadiem": "Kho ngoại quan - Cty TNHH KLN Integrated Logistics (Hưng Yên)",
@@ -261742,7 +261913,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLW02",
+      "code": "28PLW02",
       "name": "TIEP VAN THANG LONG",
       "cuc": "Hải Phòng",
       "diadiem": "Kho ngoại quan - Cty TNHH Tiếp Vận thăng long",
@@ -261751,7 +261922,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLW03",
+      "code": "28PLW03",
       "name": "KNQ CTY SEBANG VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SeBang Vina",
@@ -261760,7 +261931,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX01",
+      "code": "28PLX01",
       "name": "MIZUNOPRECISI PARTS",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MIZUNOPRECISION PARTS VN",
@@ -261769,7 +261940,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX02",
+      "code": "28PLX02",
       "name": "CTY AKIYAMA-SC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH AKIYAMA-SC VN",
@@ -261778,7 +261949,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX03",
+      "code": "28PLX03",
       "name": "CTY CN SANWA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CN SANWA VN",
@@ -261787,7 +261958,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX04",
+      "code": "28PLX04",
       "name": "CTY CORONA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH CORONA VN",
@@ -261796,7 +261967,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX05",
+      "code": "28PLX05",
       "name": "CTY DENYO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Denyo Việt nam",
@@ -261805,7 +261976,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX06",
+      "code": "28PLX06",
       "name": "DIEN TU CANON VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Điện tử Canon Việt nam",
@@ -261814,7 +261985,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX07",
+      "code": "28PLX07",
       "name": "DROSSAPHARM VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Drossapharm (Việt Nam)",
@@ -261823,7 +261994,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX08",
+      "code": "28PLX08",
       "name": "FANCY CREATION VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Fancy Creation Việt Nam",
@@ -261832,7 +262003,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX09",
+      "code": "28PLX09",
       "name": "CTY HAMADEN VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hamaden Việt nam",
@@ -261841,7 +262012,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX10",
+      "code": "28PLX10",
       "name": "HOYA GLASS DISK VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hoya Glass Disk Việt Nam II",
@@ -261850,7 +262021,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX11",
+      "code": "28PLX11",
       "name": "CTY ICAM VIET NAM X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH ICAM Việt nam",
@@ -261859,7 +262030,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX12",
+      "code": "28PLX12",
       "name": "CTY KOSAKA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Kosaka Việt Nam",
@@ -261868,7 +262039,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX13",
+      "code": "28PLX13",
       "name": "CTY KYOCERA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Kyocera Việt Nam",
@@ -261877,7 +262048,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX14",
+      "code": "28PLX14",
       "name": "KYOTO BIKEN HN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Kyoto Biken Hà Nội Laboratories",
@@ -261886,7 +262057,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX15",
+      "code": "28PLX15",
       "name": "CTY MG PLASTIC VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MG Plastic Việt Nam",
@@ -261895,7 +262066,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX16",
+      "code": "28PLX16",
       "name": "CTY MIKASA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MIKASA Việt Nam",
@@ -261904,7 +262075,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX18",
+      "code": "28PLX18",
       "name": "CTY NIKKISO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH NIKKISO Việt Nam",
@@ -261913,7 +262084,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX19",
+      "code": "28PLX19",
       "name": "CTY OCHIAI VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Ochiai Việt nam",
@@ -261922,7 +262093,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX20",
+      "code": "28PLX20",
       "name": "SEWS-COMPONENTS X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Sews-Components Việt Nam",
@@ -261931,7 +262102,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX21",
+      "code": "28PLX21",
       "name": "CTY SHINEI SEIKO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Shinei Seiko Việt Nam",
@@ -261940,7 +262111,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX22",
+      "code": "28PLX22",
       "name": "CTY SHINJO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHINJO Việt Nam",
@@ -261949,7 +262120,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX23",
+      "code": "28PLX23",
       "name": "CTY SHOEI VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHOEI Việt Nam",
@@ -261958,7 +262129,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX24",
+      "code": "28PLX24",
       "name": "CTY SOC VIET NAM X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SOC Việt Nam",
@@ -261967,7 +262138,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX25",
+      "code": "28PLX25",
       "name": "TBCN TOYOTA VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Thiết bị công nghiệp TOYOTA Việt Nam",
@@ -261976,7 +262147,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX26",
+      "code": "28PLX26",
       "name": "CTY VLDT SHINETSU X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Vật Liệu Điện Tử SHIN-ETSU Việt Nam",
@@ -261985,7 +262156,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX27",
+      "code": "28PLX27",
       "name": "CTY VIETINAK",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH VIETINAK",
@@ -261994,7 +262165,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX28",
+      "code": "28PLX28",
       "name": "CTY CN SEICO",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp Seico",
@@ -262003,7 +262174,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX29",
+      "code": "28PLX29",
       "name": "MITSUBISHI E FP VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Mitshubishi Electric FP Automation Viêt nam",
@@ -262012,7 +262183,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX30",
+      "code": "28PLX30",
       "name": "CTY NIHON LAMY VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty CP Nihon Lamy VN",
@@ -262021,7 +262192,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX31",
+      "code": "28PLX31",
       "name": "BAO BI TRI WALL VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Bao bì Tri - Wall Vin",
@@ -262030,7 +262201,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX32",
+      "code": "28PLX32",
       "name": "CTY CAO SU YAMATO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Cao Su Yamato VN",
@@ -262039,7 +262210,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX33",
+      "code": "28PLX33",
       "name": "CTY CN SEIKO VN X",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH công nghiệp SEIKO Việt Nam",
@@ -262048,7 +262219,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX34",
+      "code": "28PLX34",
       "name": "DAU NOI DT KYOCERA",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đầu Nối Điện Tử Kyocera VN",
@@ -262057,7 +262228,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX35",
+      "code": "28PLX35",
       "name": "CTY HIRAKAWA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hirakawa VN",
@@ -262066,7 +262237,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX36",
+      "code": "28PLX36",
       "name": "CTY SHINEI CORONA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Shinei Corona VN",
@@ -262075,7 +262246,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLX37",
+      "code": "28PLX37",
       "name": "CTY SOLDER COAT VN",
       "cuc": "Hải Phòng",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Solder Coat VN",
@@ -262084,7 +262255,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ01",
+      "code": "28PLZ01",
       "name": "CTY GOM SU KUM-HO",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty gốm sứ KUM - HO",
@@ -262093,7 +262264,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ02",
+      "code": "28PLZ02",
       "name": "CT ACECOOK VN TAI HY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Acecook Việt Nam/ Chi nhánh Công ty CP Acecook Việt Nam tại Hưng Yên",
@@ -262102,7 +262273,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ03",
+      "code": "28PLZ03",
       "name": "CTY NHUA TAN PHONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP nhựa Tân Phong",
@@ -262111,7 +262282,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ04",
+      "code": "28PLZ04",
       "name": "CTY SXXNK THANH HA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP sản xuất xuất nhập khẩu Thanh Hà",
@@ -262120,7 +262291,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ05",
+      "code": "28PLZ05",
       "name": "CTY DET MAY THYGESEN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH dệt may Thygesen Việt Nam",
@@ -262129,7 +262300,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ06",
+      "code": "28PLZ06",
       "name": "CT TNHH CK VIET NHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cơ Khí Việt Nhật",
@@ -262138,7 +262309,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ07",
+      "code": "28PLZ07",
       "name": "CTY CP XK VIET HAN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần xuất khẩu Việt Hàn",
@@ -262147,7 +262318,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ08",
+      "code": "28PLZ08",
       "name": "CTY STAVIAN HOA CHAT",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần STAVIAN Hóa Chất",
@@ -262156,7 +262327,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ09",
+      "code": "28PLZ09",
       "name": "CT MAYTHEU KHAI HOAN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH may thêu Khải Hoàn",
@@ -262165,7 +262336,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ10",
+      "code": "28PLZ10",
       "name": "CTY TNHH ANH HONG",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Ánh Hồng",
@@ -262174,7 +262345,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ11",
+      "code": "28PLZ11",
       "name": "CT MTV KOSEI QUOC TE",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH một thành viên Kosei quốc tế",
@@ -262183,7 +262354,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ12",
+      "code": "28PLZ12",
       "name": "CTY CPTM THANH ANH",
       "cuc": "Hải Phòng",
       "diadiem": "Cty CP thương mại Thanh Anh",
@@ -262192,7 +262363,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ13",
+      "code": "28PLZ13",
       "name": "CTY TM-DV HOA AN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH thương mại và dịch vụ Hòa An",
@@ -262201,7 +262372,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ14",
+      "code": "28PLZ14",
       "name": "CTY RONG DONG DUONG",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH xuất nhập khẩu Rồng Đông Dương",
@@ -262210,7 +262381,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ15",
+      "code": "28PLZ15",
       "name": "CTY WATER CONTROL VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH Corrosion & Water - Control Việt Nam",
@@ -262219,7 +262390,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ17",
+      "code": "28PLZ26",
       "name": "CTY KT-TM BAN MAI",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH kỹ thuật và thương mại Ban Mai",
@@ -262228,7 +262399,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ18",
+      "code": "28PLZ27",
       "name": "CT TNHH JMS VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH JMS Việt Nam",
@@ -262237,7 +262408,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ20",
+      "code": "28PLZ20",
       "name": "CTY TNHH MSK VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH MSK Vina",
@@ -262246,7 +262417,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ21",
+      "code": "28PLZ21",
       "name": "CTY DVTM NGHIA NGHIA",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH sản xuất và dịch vụ thương mại Nghĩa Nghĩa",
@@ -262255,7 +262426,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ22",
+      "code": "28PLZ22",
       "name": "CTY JNC FILTER VN",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH JNC Filter Việt Nam",
@@ -262264,7 +262435,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ23",
+      "code": "28PLZ23",
       "name": "TCT MAY HUNGYEN-CTCP",
       "cuc": "Hải Phòng",
       "diadiem": "Tổng công ty May Hưng Yên - Công ty cổ phần",
@@ -262273,7 +262444,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ24",
+      "code": "28PLZ24",
       "name": "CTY CP MAY PHU DU",
       "cuc": "Hải Phòng",
       "diadiem": "Cty CP may Phú Dụ",
@@ -262282,7 +262453,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ26",
+      "code": "28PLZ26",
       "name": "CTY KT-TM BAN MAI",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH kỹ thuật và thương mại Ban Mai",
@@ -262291,7 +262462,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ27",
+      "code": "28PLZ27",
       "name": "CT TNHH JMS VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH JMS Việt Nam",
@@ -262300,7 +262471,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ28",
+      "code": "28PLZ28",
       "name": "CTY TEA YANG HN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Tea Yang Hà Nội",
@@ -262309,7 +262480,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ29",
+      "code": "28PLZ29",
       "name": "CTY SXTM HUONG LINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SXTM Hương Linh",
@@ -262318,7 +262489,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ30",
+      "code": "28PLZ30",
       "name": "CTY KTC HA NOI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH KTC Hà Nội",
@@ -262327,7 +262498,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ32",
+      "code": "28PLZ32",
       "name": "CTY UNITEX FASHION",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Unitex Fashion",
@@ -262336,7 +262507,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ33",
+      "code": "28PLZ33",
       "name": "CNCT TAP PHAM SAIGON",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty CP ĐT và TM Tạp phẩm Sài Gòn tại Hà Nội",
@@ -262345,7 +262516,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ34",
+      "code": "28PLZ34",
       "name": "CTY KINH DO MIEN BAC",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH một thành viên Kinh Đô Miền Bắc",
@@ -262354,7 +262525,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ35",
+      "code": "28PLZ35",
       "name": "CTY YSD VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH YSD Việt Nam",
@@ -262363,7 +262534,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ36",
+      "code": "28PLZ36",
       "name": "CTY WORLD MOLD TECH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH World Mold Tech",
@@ -262372,7 +262543,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ37",
+      "code": "28PLZ37",
       "name": "CTY DT-PT CN AN DINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Đầu tư và Phát triển công nghệ An Đình",
@@ -262381,7 +262552,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ38",
+      "code": "28PLZ38",
       "name": "CTY SX-TM NHAT HOA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SX và TM Nhật Hoa",
@@ -262390,7 +262561,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ39",
+      "code": "28PLZ39",
       "name": "CT TPXK TRUNG SON HY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Thực phẩm Xuất khẩu Trung Sơn Hưng Yên",
@@ -262399,7 +262570,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ40",
+      "code": "28PLZ40",
       "name": "CTY CN-TM HAI HA",
       "cuc": "Hải Phòng",
       "diadiem": "Cty TNHH công nghiệp và thương mại Hải Hà",
@@ -262408,7 +262579,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ41",
+      "code": "28PLZ41",
       "name": "CTY SXDT-TM TAAD VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH sản xuất đầu tư và Thương mại TAAD Việt Nam",
@@ -262417,7 +262588,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ42",
+      "code": "28PLZ42",
       "name": "CTY TNHH SUNTEX",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Suntex",
@@ -262426,7 +262597,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ43",
+      "code": "28PLZ43",
       "name": "CTCP DT-PT BACH VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty Cổ phần đầu tư và phát triển Bách Việt",
@@ -262435,7 +262606,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ44",
+      "code": "28PLZ44",
       "name": "CTY CP MAY HNH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần may HNH",
@@ -262444,7 +262615,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ45",
+      "code": "28PLZ45",
       "name": "CTCP MAY 2 HUNG YEN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May II Hưng Yên",
@@ -262453,7 +262624,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ46",
+      "code": "28PLZ46",
       "name": "CNCT NHUA ANPHU VIET",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty TNHH SX và TM Nhựa An Phú Việt tại Hưng Yên",
@@ -262462,7 +262633,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ47",
+      "code": "28PLZ47",
       "name": "CT CS THINH VUONG VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH MTV Cuộc sống Thịnh vượng VN",
@@ -262471,7 +262642,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ48",
+      "code": "28PLZ48",
       "name": "CT TOPY FASTENERS VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TOPY FASTENERS VN",
@@ -262480,7 +262651,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ49",
+      "code": "28PLZ49",
       "name": "CTY CDTDH THAI HUNG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cơ điện tự động hóa Thái Hưng",
@@ -262489,7 +262660,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ50",
+      "code": "28PLZ50",
       "name": "CTY TATSUMI SEIKO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH TATSUMI SEIKO VN",
@@ -262498,7 +262669,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ51",
+      "code": "28PLZ51",
       "name": "CTY MAY XK AN BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May Xuất Khẩu An Bình",
@@ -262507,7 +262678,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ52",
+      "code": "28PLZ52",
       "name": "CTY YURA CORPOR VINA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Yura Corporation Vina",
@@ -262516,7 +262687,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ53",
+      "code": "28PLZ53",
       "name": "CTY TNHH PHUC THINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Phúc Thịnh",
@@ -262525,7 +262696,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ54",
+      "code": "28PLZ54",
       "name": "CTY TNHH NGAN HA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Ngân Hà",
@@ -262534,7 +262705,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ55",
+      "code": "28PLZ55",
       "name": "CTCP TM-DT FORIO",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Thương mại và Đầu tư Forio",
@@ -262543,7 +262714,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ56",
+      "code": "28PLZ56",
       "name": "CTY KEIHIN VIET NAM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Keihin Việt Nam",
@@ -262552,7 +262723,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ57",
+      "code": "28PLZ57",
       "name": "CTY TNHH SX BANDO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Sản Xuất BANDO (Việt Nam)",
@@ -262561,7 +262732,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ58",
+      "code": "28PLZ58",
       "name": "CTY CONG DONG 18/4",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cộng đồng 18/4",
@@ -262570,7 +262741,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ59",
+      "code": "28PLZ59",
       "name": "CT KYOTO BIKEN HANOI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Kyoto Biken Hà Nội Laboratories",
@@ -262579,7 +262750,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ60",
+      "code": "28PLZ60",
       "name": "CTCP MAY KIM DONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May Kim Động",
@@ -262588,7 +262759,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ61",
+      "code": "28PLZ61",
       "name": "CTY TNHH Y-I",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Y&I",
@@ -262597,7 +262768,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ62",
+      "code": "28PLZ62",
       "name": "CTY TNHH BX BUNKA VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH BX BUNKA Việt Nam",
@@ -262606,7 +262777,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ63",
+      "code": "28PLZ63",
       "name": "CTCP MAY HO GUOM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May Hồ Gươm",
@@ -262615,7 +262786,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ64",
+      "code": "28PLZ64",
       "name": "CTY TNHH RIXIN GROUP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH RIXIN Group",
@@ -262624,7 +262795,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ65",
+      "code": "28PLZ65",
       "name": "CTCP KS-TM VQB",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP tập đoàn khoáng sản và thương mại VQB",
@@ -262633,7 +262804,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ66",
+      "code": "28PLZ66",
       "name": "CT DET MAY NAM THANH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Dệt May Nam Thanh",
@@ -262642,7 +262813,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ67",
+      "code": "28PLZ67",
       "name": "CTY TM-SX TUAN MINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thương mại và sản xuất Tuấn Minh",
@@ -262651,7 +262822,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ68",
+      "code": "28PLZ68",
       "name": "CTY DT TUAN MINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Đầu tư Tuấn Minh",
@@ -262660,7 +262831,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ69",
+      "code": "28PLZ69",
       "name": "CTCP SX-XNK PACKEXIM",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP SX và XNK Bao Bì (PACKEXIM)",
@@ -262669,7 +262840,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ70",
+      "code": "28PLZ70",
       "name": "CTY SX-XNK BAO BI",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH SX và XNK Bao Bì",
@@ -262678,7 +262849,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ71",
+      "code": "28PLZ71",
       "name": "CTCP MAY XK AN BINH",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP May XK An Bình",
@@ -262687,7 +262858,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ72",
+      "code": "28PLZ72",
       "name": "CTY YOUNGONE HY",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Youngone Hưng Yên",
@@ -262696,7 +262867,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ73",
+      "code": "28PLZ73",
       "name": "CTY CKCX DING HONG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH Cơ Khí chính xác DING HONG",
@@ -262705,7 +262876,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ74",
+      "code": "28PLZ74",
       "name": "CTY TBD LIEN GIA",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH thiết bị điện Liên Gia",
@@ -262714,7 +262885,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ75",
+      "code": "28PLZ75",
       "name": "CNCT COATS PHONG PHU",
       "cuc": "Hải Phòng",
       "diadiem": "Chi nhánh Công ty TNHH Coats Phong Phú",
@@ -262723,7 +262894,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ76",
+      "code": "28PLZ76",
       "name": "CTY VLN NHAT QUANG",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty TNHH một thành viên vật liệu nhiệt Nhật Quang",
@@ -262732,7 +262903,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ77",
+      "code": "28PLZ77",
       "name": "CNCT NIPPON SANSO VN",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty cổ phần Nippon Sanso Việt Nam chi nhánh Hà Nội",
@@ -262741,7 +262912,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "03PLZ78",
+      "code": "28PLZ78",
       "name": "CT PHU KIEN-NHA THEP",
       "cuc": "Hải Phòng",
       "diadiem": "Công ty CP Phụ kiện và Nhà Thép Nhất",
@@ -263353,7 +263524,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "10BBC10",
+      "code": "43NGV63",
       "name": "CTY TNHH BAN MAI",
       "cuc": "Hà Giang",
       "diadiem": "Cty TNHH Ban Mai",
@@ -264568,7 +264739,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "11BEG01",
+      "code": "02PJW43",
       "name": "CTY VIET LONG",
       "cuc": "Cao Bằng",
       "diadiem": "Kho, bãi lưu giữ hàng hóa - Cty TNHH Việt Long",
@@ -264829,7 +265000,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "11PKC12",
+      "code": "18PKC12",
       "name": "CTY SX AN TRUONG SON",
       "cuc": "Cao Bằng",
       "diadiem": "Công ty TNHH sản xuất An Trường Sơn",
@@ -264838,7 +265009,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "11PKC13",
+      "code": "18PKC13",
       "name": "HOP TAC XA HAU NINH",
       "cuc": "Cao Bằng",
       "diadiem": "Hợp tác xã Hậu Ninh",
@@ -264847,7 +265018,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "11PKGPK",
+      "code": "18PKGPK",
       "name": "HQ BAC KAN CB",
       "cuc": "Cao Bằng",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Bắc Kạn quản lý",
@@ -264955,7 +265126,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "12B2GB2",
+      "code": "12B1GB3",
       "name": "DOI TT HUOI PUOC",
       "cuc": "Điện Biên",
       "diadiem": "Địa điểm tập kết hàng do Đội Thủ tục Huổi Puốc quản lý",
@@ -265009,7 +265180,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "12BEGBE",
+      "code": "27BEGBE",
       "name": "HQCK LONG SAP DB",
       "cuc": "Điện Biên",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Lóng Sập quản lý",
@@ -268969,7 +269140,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2C02",
+      "code": "18B1C04",
       "name": "NHIET DIEN AN KHANH",
       "cuc": "Bắc Ninh",
       "diadiem": "Địa điểm kiểm tra - Cty CP Nhiệt điện An Khánh",
@@ -268978,7 +269149,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2C04",
+      "code": "18B1C05",
       "name": "CTY CB KS NUI PHAO",
       "cuc": "Bắc Ninh",
       "diadiem": "Chân công trình - Cty khai thác chế biến khoáng sản Núi Pháo",
@@ -269014,7 +269185,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2Z01",
+      "code": "18B1Z33",
       "name": "DNTN TRUNG THANH",
       "cuc": "Bắc Ninh",
       "diadiem": "DNTN Trung Thành",
@@ -269023,7 +269194,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2Z02",
+      "code": "18B1Z34",
       "name": "CTY CP LOGISTICS ASG",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty cổ phần Logistics ASG",
@@ -269032,7 +269203,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2Z03",
+      "code": "18B1Z35",
       "name": "CT TNHH SAMSUNG TN",
       "cuc": "Bắc Ninh",
       "diadiem": "Cty TNHH Samsung Electronics Việt Nam Thái Nguyên",
@@ -269041,7 +269212,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2Z04",
+      "code": "18B1Z36",
       "name": "CTY CPCK PHO YEN",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty cổ phần cơ khí Phổ Yên",
@@ -269050,7 +269221,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2Z05",
+      "code": "18B1Z37",
       "name": "CTY DOOSUN VIET NAM",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty TNHH Doosun Việt Nam",
@@ -269059,7 +269230,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2Z06",
+      "code": "18B1Z38",
       "name": "CTY TNHH KSD VINA",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty TNHH KSD Vina",
@@ -269068,7 +269239,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18B2Z07",
+      "code": "18B1Z39",
       "name": "CT YOUNG JIN HI-TECH",
       "cuc": "Bắc Ninh",
       "diadiem": "Công ty TNHH Young Jin Hi-tech Việt Nam",
@@ -269095,7 +269266,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18BBC02",
+      "code": "18B1C04",
       "name": "NHIET DIEN AN KHANH",
       "cuc": "Bắc Ninh",
       "diadiem": "",
@@ -269113,7 +269284,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "18BBC04",
+      "code": "18B1C05",
       "name": "CTY CB KS NUI PHAO",
       "cuc": "Bắc Ninh",
       "diadiem": "",
@@ -274945,7 +275116,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "27B2G01",
+      "code": "27B1G01",
       "name": "DD KTRA CK TEN TAN",
       "cuc": "Thanh Hóa",
       "diadiem": "Địa điểm kiểm tra Cửa khẩu Tén Tằn",
@@ -275278,7 +275449,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "27F1CAB",
+      "code": "43NGY96",
       "name": "CT TNHH KNB-CSS VINA",
       "cuc": "Thanh Hóa",
       "diadiem": "Công ty TNHH KNB-CSS Vina",
@@ -278104,7 +278275,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "27NJC63",
+      "code": "03PACS2",
       "name": "CTY ARAI VIET NAM",
       "cuc": "Thanh Hóa",
       "diadiem": "Kho - Cty TNHH ARAI Việt Nam",
@@ -279337,7 +279508,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "27NJCHS",
+      "code": "28CDCEH",
       "name": "CTY DM HUNG THINH",
       "cuc": "Thanh Hóa",
       "diadiem": "Kho - Cty TNHH Dệt may H­ng Thịnh",
@@ -280669,7 +280840,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "27PCC02",
+      "code": "28PLC83",
       "name": "CTY TIEN HUNG",
       "cuc": "Thanh Hóa",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Tiến Hưng",
@@ -283342,7 +283513,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "28NJC63",
+      "code": "03PACS2",
       "name": "CTY ARAI VIET NAM",
       "cuc": "Hà Nam Ninh",
       "diadiem": "Kho - Cty TNHH ARAI Việt Nam",
@@ -284575,7 +284746,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "28NJCHS",
+      "code": "28CDCEH",
       "name": "CTY DM HUNG THINH",
       "cuc": "Hà Nam Ninh",
       "diadiem": "Kho - Cty TNHH Dệt may H­ng Thịnh",
@@ -285943,7 +286114,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "28PCC02",
+      "code": "28PLC83",
       "name": "CTY TIEN HUNG",
       "cuc": "Hà Nam Ninh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Tiến Hưng",
@@ -291163,7 +291334,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "30F2C01",
+      "code": "30F1C26",
       "name": "GANG THEP HN FORMOSA",
       "cuc": "Hà Tĩnh",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH gang thép Hưng Nghiệp Formusa Hà Tĩnh",
@@ -291172,7 +291343,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "30F2OZZ",
+      "code": "30F1OZY",
       "name": "DIEM LUU HH XK 30F2",
       "cuc": "Hà Tĩnh",
       "diadiem": "Địa điểm tập kết hàng XK Sơn Dương",
@@ -291181,7 +291352,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "30F2S01",
+      "code": "30F1S07",
       "name": "CANG SON DUONG",
       "cuc": "Hà Tĩnh",
       "diadiem": "Cảng Sơn Dương",
@@ -293926,7 +294097,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "32CDX25",
+      "code": "28PLC61",
       "name": "CTY BAO HUNG",
       "cuc": "Quảng Trị",
       "diadiem": "Công ty TNHH MTV Bảo Hùng",
@@ -294268,7 +294439,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "32CDZ31",
+      "code": "54BGC29",
       "name": "CTY VINH TIEN",
       "cuc": "Quảng Trị",
       "diadiem": "Cty TNHH MTV Vĩnh Tiến",
@@ -294961,7 +295132,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "33CCC01",
+      "code": "33CFC10",
       "name": "CTY CBNS VIET BAO KY",
       "cuc": "Thừa Thiên - Huế",
       "diadiem": "Công ty TNHH MTV Chế biến nông sản Việt Bảo Ký",
@@ -295006,7 +295177,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "33CFC01",
+      "code": "33CFC10",
       "name": "CTY CBNS VIET BAO KY",
       "cuc": "Thừa Thiên - Huế",
       "diadiem": "Công ty TNHH MTV Chế biến nông sản Việt Bảo Ký",
@@ -295015,7 +295186,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "33CFC02",
+      "code": "33CFC10",
       "name": "CTY CBNS VIET BAO KY",
       "cuc": "Thừa Thiên - Huế",
       "diadiem": "Công ty TNHH MTV Chế biến nông sản Việt Bảo Ký",
@@ -295384,7 +295555,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "33PDC18",
+      "code": "28PLCAV",
       "name": "CTY HANESBRANDS VN",
       "cuc": "Thừa Thiên - Huế",
       "diadiem": "Kho - Cty TNHH Hanesbrands VN, chi nhánh Huế",
@@ -296239,7 +296410,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC02",
+      "code": "34NGCA1",
       "name": "CTY MAY 29/3 - DD1",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty CP dệt may 29/3",
@@ -296275,7 +296446,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC06",
+      "code": "34NGCA2",
       "name": "CTY TIEN THANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Tiến Thắng",
@@ -296293,7 +296464,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC08",
+      "code": "34NGCA3",
       "name": "CTY GIAI NONG",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Giai Nông",
@@ -296338,7 +296509,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC13",
+      "code": "34NGCA4",
       "name": "DIEN TU FOSTER DN",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Điện tử Foster (Đà Nẵng)",
@@ -296401,7 +296572,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC20",
+      "code": "34NGCA5",
       "name": "CTY APPLE FILM 2",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra tại nơi SX - Công ty TNHH Apple Film Đà Nẵng",
@@ -296410,7 +296581,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC21",
+      "code": "34NGCA6",
       "name": "CTY CP 28 DA NANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra tại nơi SX - Cty CP 28 Đà Nẵng",
@@ -296428,7 +296599,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC23",
+      "code": "34NGCA7",
       "name": "CTY ADVANCE NONWOVEN",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra tại chân công trình - Cty TNHH Advance Nonwoven Việt Nam",
@@ -296446,11 +296617,11 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC25",
+      "code": "34NGCA8",
       "name": "CTY SINARAN VIET NAM",
       "cuc": "Đà Nẵng",
-      "diadiem": "Cty TNHH TNHH Công ty TNHH Sinaran VN Công ty TNHH Sinaran VN",
-      "address": "Lô số 22-28, đường số 5, KCN Đà Nẵng, phường An Hải Bắc, quận Sơn Trà, TP. Đà Nẵng",
+      "diadiem": "Cty TNHH TNHH",
+      "address": "Cty TNHH TNHH",
       "notes": "CV 2268/HQĐNg-GSQL ngày 01/11/2019",
       "category": "Địa Điểm Tập Kết Hàng"
     },
@@ -296473,7 +296644,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC28",
+      "code": "34NGCA9",
       "name": "CT TS TM THUAN PHUOC",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty CP Thủy sản và Thương mại Thuận Phước",
@@ -296491,7 +296662,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC30",
+      "code": "34NGCB1",
       "name": "CTY T.T.T.I DA NANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty TNHH T.T.T.I Đà Nẵng",
@@ -296509,16 +296680,16 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC32",
+      "code": "34NGCB2",
       "name": "CTY CB THUC PHAM D&N",
       "cuc": "Đà Nẵng",
-      "diadiem": "Công ty TNHH chế biến thực phẩm D & N thực phẩm D&N",
-      "address": "Số 01 Nguyễn Phục, quận Sơn Trà, TP. Đà Nẵng",
+      "diadiem": "Công ty TNHH chế biến thực phẩm D & N",
+      "address": "Công ty TNHH chế biến thực phẩm D & N",
       "notes": "CV 2268/HQĐNg-GSQL ngày 01/11/2019",
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC33",
+      "code": "34NGCB4",
       "name": "CTY TNHH HAI THANH",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty TNHH Hải Thanh",
@@ -296527,7 +296698,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC34",
+      "code": "34NGCB3",
       "name": "CT CP VINATEX DANANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty Cổ phần Vinatex Đà Nẵng",
@@ -296536,7 +296707,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCC35",
+      "code": "34NGCB4",
       "name": "CTY TNHH HAI THANH",
       "cuc": "Đà Nẵng",
       "diadiem": "Công ty TNHH Hải Thanh",
@@ -296599,7 +296770,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCX01",
+      "code": "34NGX18",
       "name": "CTY VIET NAM TOKAI",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Việt Nam Tokai",
@@ -296608,7 +296779,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCX02",
+      "code": "34NGX19",
       "name": "FUJIKURA AUTOMOTIVE",
       "cuc": "Đà Nẵng",
       "diadiem": "Địa điểm kiểm tra nơi SX - Cty TNHH Fujikura Automotive Việt Nam",
@@ -296626,7 +296797,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "34CCZ02",
+      "code": "34NGCA6",
       "name": "CTY CP 28 DA NANG",
       "cuc": "Đà Nẵng",
       "diadiem": "Cty CP 28 Đà Nẵng",
@@ -302206,7 +302377,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCC01",
+      "code": "34PDC01",
       "name": "CTY NHAN THANH",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm tập kết, kiểm tra hàng hóa XK, NK - Cty TNHH Nhân Thành",
@@ -302215,7 +302386,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCC02",
+      "code": "34PDC02",
       "name": "QUANG DUC KON TUM",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Công ty CP Quang Đức Kon Tum",
@@ -302233,7 +302404,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCD02",
+      "code": "34PDD02",
       "name": "CTY PHAT THANH VINH",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Công ty TNHH MTV Phát Thành Vinh PT",
@@ -302242,7 +302413,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCD03",
+      "code": "34PDD03",
       "name": "KH MIEN THUE CT BO Y",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Kho hàng miễn thuế - Công ty TNHH MTV Thương mại Bờ Y",
@@ -302251,7 +302422,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCD04",
+      "code": "34PDD04",
       "name": "CH MIENTHUE TM BO Y",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Cửa hàng miễn thuế - Công ty TNHH MTV Thương mại Bờ Y",
@@ -302269,7 +302440,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCGBC",
+      "code": "34PDGBC",
       "name": "HQCK QT BO Y",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Bờ Y quản lý",
@@ -302278,7 +302449,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCGDK",
+      "code": "34PDGDK",
       "name": "DD KTRA DAK KOI",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm kiểm tra Cửa khẩu phụ Đăk Kôi do Chi cục HQ CK Bờ Y quản lý",
@@ -302287,7 +302458,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCGDL",
+      "code": "34PDGDL",
       "name": "DD KTRA DAKLONG",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm kiểm tra Cửa khẩu phụ ĐăkLong",
@@ -302296,7 +302467,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCGDO",
+      "code": "34PDGDO",
       "name": "DD KTRA DAKBLO",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm kiểm tra Cửa khẩu phụ ĐăkBlô",
@@ -302305,7 +302476,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCGHD",
+      "code": "34PDGHD",
       "name": "DD KTRA HO DA",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm kiểm tra Lối mở Hồ Đá",
@@ -302314,7 +302485,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCOZZ",
+      "code": "34PDOZZ",
       "name": "DIEM LUU HH XK 38BC",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Địa điểm tập kết hàng Bờ Y",
@@ -302323,7 +302494,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38BCW01",
+      "code": "34PDW01",
       "name": "KNQ HOANGANH GIALAI",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Kho ngoại quan - Công ty cổ phần Hoàng Anh Gia Lai",
@@ -302350,7 +302521,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "38PDC02",
+      "code": "34PDC05",
       "name": "CTY CONG DANH",
       "cuc": "Gia Lai - Kon Tum",
       "diadiem": "Kho SX - Cty TNHH Công Danh",
@@ -302413,7 +302584,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1C01",
+      "code": "41B1C01",
       "name": "CTY TNHH HONG DUC",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Hồng Đức",
@@ -302422,7 +302593,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1C02",
+      "code": "41B1C02",
       "name": "CTY NGOC TUYET",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH MTV thương mại Ngọc Tuyết",
@@ -302440,7 +302611,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1C04",
+      "code": "41B1C04",
       "name": "HANSOL HOMEDECO VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Hansol Homedeco Việt Nam",
@@ -302521,7 +302692,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1C13",
+      "code": "41B1C13",
       "name": "HOP TAC XA TIA SANG",
       "cuc": "Đắk Lắk",
       "diadiem": "Hợp tác xã Nông Lâm nghiệp và Thương mại Tia Sáng",
@@ -302557,7 +302728,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1C17",
+      "code": "41B1C17",
       "name": "CHAN NUOI MINH PHU",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH chăn nuôi Minh Phú",
@@ -302566,7 +302737,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1C18",
+      "code": "41B1C18",
       "name": "CHAN NUOI HUNG PHU",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH đầu tư chăn nuôi Hưng Phú",
@@ -302575,7 +302746,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1C19",
+      "code": "41B1C19",
       "name": "CTY TRAN HONG QUAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Luyện kim Trần Hồng Quân",
@@ -302584,7 +302755,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1G01",
+      "code": "41B1G01",
       "name": "CUA KHAU DAKPEUR",
       "cuc": "Đắk Lắk",
       "diadiem": "Cửa khẩu ĐắkPeur",
@@ -302602,7 +302773,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1G03",
+      "code": "41B1G03",
       "name": "XNK DN TN THUY VAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Doanh nghiệp tư nhân Thúy Vân",
@@ -302620,7 +302791,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1G06",
+      "code": "41B1C19",
       "name": "CTY TRAN HONG QUAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH luyện kim Trần Hồng Quân",
@@ -302629,7 +302800,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1GB1",
+      "code": "41B1GB1",
       "name": "DOI NV 1 BUPRANG",
       "cuc": "Đắk Lắk",
       "diadiem": "",
@@ -302638,7 +302809,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40B1OZZ",
+      "code": "41B1OZZ",
       "name": "DIEM LUU HH XK 40B2",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm tập kết hàng XK BupRăng",
@@ -303592,7 +303763,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1A01",
+      "code": "41D1A01",
       "name": "CT CP NLB PETROLIMEX",
       "cuc": "Đắk Lắk",
       "diadiem": "Kho xăng dầu - Công ty Cổ phần nhiên liệu bay Petrolimex",
@@ -303601,7 +303772,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1A02",
+      "code": "41D1A02",
       "name": "XANG DAU LIEN KHUONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Kho xăng dầu hàng không sân bay Liên Khương - Lâm Đồng - Công ty TNHH MTV Nhiên liệu hàng không Việt Nam (Skypec)",
@@ -303610,7 +303781,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C01",
+      "code": "41D1C01",
       "name": "TAP DOAN CN THAN KS",
       "cuc": "Đắk Lắk",
       "diadiem": "Tập đoàn công nghiệp Than - Khoáng sản",
@@ -303727,7 +303898,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C18",
+      "code": "41D1C18",
       "name": "CTY TO TAM A CHAU",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi SX - Cty CP Tơ tằm Á Châu",
@@ -303781,7 +303952,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C24",
+      "code": "41D1C24",
       "name": "TP ATLANTIC VIET NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "",
@@ -303790,7 +303961,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C25",
+      "code": "41D1C25",
       "name": "TO LUA DONG LAM",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi SX - Cty CP Tơ lụa Đông Lâm",
@@ -303799,7 +303970,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C26",
+      "code": "41D1C26",
       "name": "CT TNHH BDH VIETNAM1",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa chỉ kinh doanh tại thôn 7, xã Lộc Quảng, huyện Bảo Lâm, tỉnh Lâm Đồng - Công ty TNHH BDH Việt Nam",
@@ -303808,7 +303979,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C27",
+      "code": "41D1C27",
       "name": "CT TNHH BDH VIETNAM2",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH BDH Việt Nam - Chi nhánh Lâm Đồng",
@@ -303817,7 +303988,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C28",
+      "code": "41D1C28",
       "name": "CTY TP DA LAT NB",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy chế biến rau quả đông lạnh - Cty TNHH thực phẩm Đà Lạt – Nhật Bản",
@@ -303826,7 +303997,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C29",
+      "code": "41D1C29",
       "name": "CTY DA LAT APEX",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đà Lạt APEX",
@@ -303853,7 +304024,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C32",
+      "code": "41D1C32",
       "name": "KS VLXD LD - HIEP AN",
       "cuc": "Đắk Lắk",
       "diadiem": "Hiệp An - Cty CP khoáng sản & VLXD Lâm Đồng",
@@ -303862,7 +304033,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C33",
+      "code": "41D1C33",
       "name": "KS VLXD LD HIEP TIEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Xí nghiệp Hiệp Tiến - Cty CP khoáng sản & VLXD Lâm Đồng",
@@ -303889,7 +304060,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C36",
+      "code": "41D1C36",
       "name": "CTY RAU NHA XANH",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Rau nhà xanh",
@@ -303898,7 +304069,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C37",
+      "code": "41D1C37",
       "name": "CTY APOLLO",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Apollo",
@@ -303916,7 +304087,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C39",
+      "code": "41D1C39",
       "name": "HASFARM DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Hasfarm Đà Lạt - Cty TNHH Agrivina",
@@ -303925,7 +304096,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C40",
+      "code": "41D1C40",
       "name": "HASFARM DON DUONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Hasfarm Đơn Dương - Cty TNHH Agrivina",
@@ -303934,7 +304105,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C41",
+      "code": "41D1C41",
       "name": "CTY TP LAM DONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty CP Thực phẩm Lâm Đồng",
@@ -303952,7 +304123,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C43",
+      "code": "41D1C43",
       "name": "CTY NSTP LAM DONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty CP Nông sản thực phẩm Lâm Đồng",
@@ -303970,7 +304141,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C48",
+      "code": "41D1C48",
       "name": "CTY SUA DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty CP sữa Đà Lạt",
@@ -303997,7 +304168,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C52",
+      "code": "41D1C52",
       "name": "DVTM TRUONG HOANG",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DV&TM Trường Hoàng",
@@ -304006,7 +304177,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C53",
+      "code": "41D1C53",
       "name": "CTY MERKAVA",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Merkava Việt Nam",
@@ -304024,7 +304195,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C55",
+      "code": "41D1C55",
       "name": "DNTN DAI BINH",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - DNTN Đại Bình",
@@ -304051,7 +304222,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C60",
+      "code": "41D1C60",
       "name": "CTY C.U NN LAM DONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy chế biến nông, hải SX khẩu - Cty TNHH cung ứng nông nghiệp Lâm Đồng",
@@ -304069,7 +304240,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C62",
+      "code": "41D1C62",
       "name": "CTY THUY HONG QT",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy SX - Cty TNHH Thụy Hồng Quốc Tế",
@@ -304078,7 +304249,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C63",
+      "code": "41D1C63",
       "name": "CTY TP ASUZAC DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy SX - Cty TNHH Thực phẩm ASUZAC Đà Lạt",
@@ -304087,7 +304258,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C64",
+      "code": "41D1C64",
       "name": "CTY VIEN SON",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy SX - Cty CP Viên Sơn",
@@ -304105,7 +304276,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C67",
+      "code": "41D1C67",
       "name": "CTY RUNG HOA DAT LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty CP công nghệ sinh học Rừng hoa Đà Lạt",
@@ -304114,7 +304285,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C69",
+      "code": "54BGC29",
       "name": "CTY VINH TIEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Vĩnh Tiến",
@@ -304123,7 +304294,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C70",
+      "code": "41D1C70",
       "name": "SX HAT GR LAM DAI",
       "cuc": "Đắk Lắk",
       "diadiem": "Nhà máy SX - Cty TNHH SX hạt giống rau Lâm Đài",
@@ -304141,7 +304312,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C72",
+      "code": "41D1C72",
       "name": "CTY APPOLO VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Kho công trình và nơi SX - Cty TNHH Appolo Việt nam",
@@ -304159,7 +304330,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C74",
+      "code": "41D1C74",
       "name": "CTY HOA TRUONG XUAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi SX - Cty TNHH Hoa Trường Xuân",
@@ -304258,7 +304429,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C85",
+      "code": "41D1C85",
       "name": "CTY TO TAM NAM PHONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi SX - Cty TNHH Tơ tằm Nam Phong",
@@ -304303,7 +304474,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C90",
+      "code": "41D1CBQ",
       "name": "CTY DET LUA NAM DO",
       "cuc": "Đắk Lắk",
       "diadiem": "Chân công trình - Cty TNHH dệt lụa Nam Đô",
@@ -304339,7 +304510,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C94",
+      "code": "41D1C94",
       "name": "CT TNHH BDH VIETNAM4",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kinh doanh tại thôn 1, xã Lộc Lâm - Công ty TNHH BDH Việt Nam",
@@ -304357,7 +304528,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C96",
+      "code": "41D1C96",
       "name": "CTY TRUONG HOANG LD",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Thương mại - Dịch vụ Trường Hoàng Lâm Đồng",
@@ -304375,7 +304546,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C98",
+      "code": "41D1CDF",
       "name": "CTY CP SUA DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty Cổ phần Sữa Đà Lạt",
@@ -304384,7 +304555,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1C99",
+      "code": "41D1C99",
       "name": "CTY NN KTC NHAT VIET",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Trang trại nông nghiệp kỹ thuật cao Nhật Việt",
@@ -304411,7 +304582,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAD",
+      "code": "41D1CAD",
       "name": "CTY TNHH NAM TINH",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Nam Tĩnh",
@@ -304438,7 +304609,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAG",
+      "code": "41D1CAG",
       "name": "CT DET MAY & VO APEX",
       "cuc": "Đắk Lắk",
       "diadiem": "Chân công trình và tại Nơi sản xuất - Công ty TNHH Dệt may & vớ APEX",
@@ -304447,7 +304618,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAH",
+      "code": "41D1CAH",
       "name": "CTY CP CG CAO NGUYEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty CP cây giống Cao Nguyên",
@@ -304456,7 +304627,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAI",
+      "code": "41D1CAI",
       "name": "CTY CONG NGHE F1",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty TNHH Công nghệ F1",
@@ -304465,7 +304636,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAJ",
+      "code": "41D1CAJ",
       "name": "CTY MERCAFE AGRI INC",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty TNHH Mercafe Agri products Inc",
@@ -304483,7 +304654,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAL",
+      "code": "41D1CAL",
       "name": "CTY DALAT EVERGREEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty TNHH Dalat Evergreen",
@@ -304492,7 +304663,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAM",
+      "code": "41D1CAM",
       "name": "CTY TNHH WZIO",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty TNHH WZIO",
@@ -304501,7 +304672,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAN",
+      "code": "41D1CAN",
       "name": "DNTN PHUONG NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "DNTN Phương Nam",
@@ -304519,7 +304690,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAP",
+      "code": "41D1CAP",
       "name": "CTY CP GOLDEN COFFEE",
       "cuc": "Đắk Lắk",
       "diadiem": "Nơi sản xuất - Công ty Cổ phần Golden Coffee",
@@ -304573,7 +304744,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CAX",
+      "code": "41D1CAX",
       "name": "CTY SUNFEEL VIET NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Sunfeel Việt Nam",
@@ -304600,7 +304771,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBA",
+      "code": "41D1CBA",
       "name": "CTY TNHH VMV CHAU A",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH VMV Châu Á",
@@ -304609,7 +304780,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBB",
+      "code": "41D1CBB",
       "name": "CTY TNHH SOI DA LAT",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Sợi Đà Lạt",
@@ -304618,7 +304789,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBC",
+      "code": "41D1CBC",
       "name": "CTY MAY XNK AN THAI",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty may xuất nhập khẩu An Thái",
@@ -304645,7 +304816,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBF",
+      "code": "41D1CBF",
       "name": "CTY REBEAU GOWN VINA",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Rebeau Gown Vina",
@@ -304672,7 +304843,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBI",
+      "code": "41D1CBI",
       "name": "CT TNHH BDH VIETNAM3",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm kinh doanh tại thôn 4, xã Lộc lâm, huyện Bảo Lộc, tỉnh Lâm Đồng - Công ty TNHH BDH Việt Nam",
@@ -304699,7 +304870,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBL",
+      "code": "41D1CBL",
       "name": "THUC PHAM DA LAT TN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty CP chế biến thực phẩm Đà Lạt Tự Nhiên",
@@ -304708,7 +304879,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBM",
+      "code": "41D1CBM",
       "name": "CTY TO LUC BAO LOC",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty CP Tơ lụa Bảo Lộc",
@@ -304717,7 +304888,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBN",
+      "code": "41D1CBN",
       "name": "TCT TIN NGHI - CN BL",
       "cuc": "Đắk Lắk",
       "diadiem": "Tổng Công ty Tín Nghĩa - Chi nhánh Bảo Lộc",
@@ -304744,7 +304915,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBQ",
+      "code": "41D1CBQ",
       "name": "CTY DET LUA NAM DO",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH dệt lụa Nam Đô",
@@ -304771,7 +304942,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBT",
+      "code": "41D1CBT",
       "name": "CT YOSHI MUSHROOM VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Yoshimoto Mushroom Việt Nam",
@@ -304807,7 +304978,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBY",
+      "code": "41D1CBY",
       "name": "CTY DALAT HASFARM",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Dalat Hasfarm",
@@ -304816,7 +304987,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CBZ",
+      "code": "41D1CBZ",
       "name": "CTY MAY MAC TIEN AN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH May mặc Tiến An",
@@ -304852,7 +305023,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCD",
+      "code": "41D1CCD",
       "name": "CTY CP PAN HULIC 1",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty Cổ phần Pan-Hulic",
@@ -304861,7 +305032,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCE",
+      "code": "41D1CCE",
       "name": "CTY CP PAN HULIC 2",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty Cổ phần Pan-Hulic",
@@ -304870,7 +305041,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCF",
+      "code": "41D1CCF",
       "name": "CTY TNHH AGRIEX",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH AGRIEX",
@@ -304933,7 +305104,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCN",
+      "code": "41D1CCN",
       "name": "CT NTRANG HOA BI DUP",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Nông trang hoa Bi đúp",
@@ -304951,7 +305122,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCP",
+      "code": "41D1CCP",
       "name": "CTY TO TAM BA MINH",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Tơ tằm Ba Minh",
@@ -304960,7 +305131,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCQ",
+      "code": "41D1CCQ",
       "name": "CT TO LUA HUALONG LD",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Tơ lụa Hualong Lâm Đồng",
@@ -304978,7 +305149,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCS",
+      "code": "41D1CBZ",
       "name": "CTY MAY MAC TIEN AN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH may mặc Tiến An",
@@ -304987,7 +305158,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCT",
+      "code": "41D1CCT",
       "name": "CTY LQ JOTON LAMDONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty cổ phần L.Q JOTON Lâm Đồng",
@@ -305005,7 +305176,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCV",
+      "code": "41D1CCV",
       "name": "MATSUMURA VN BAO LOC",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH MATSUMURA VN Bảo Lộc",
@@ -305023,7 +305194,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCY",
+      "code": "41D1CCY",
       "name": "CTY CP OKIS VIET NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty cổ phần OKIS Việt Nam",
@@ -305032,7 +305203,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CCZ",
+      "code": "41D1CCZ",
       "name": "CTY TNHH TRIEU MINH",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Triệu Minh",
@@ -305050,7 +305221,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CD2",
+      "code": "41D1CD2",
       "name": "CTY TNHH SING AN VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Sing An Việt Nam",
@@ -305059,7 +305230,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CD3",
+      "code": "41D1CD3",
       "name": "CTY TNHH BO SUA VN",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Một thành viên Bò Sữa Việt Nam",
@@ -305077,7 +305248,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CDB",
+      "code": "41D1CDB",
       "name": "NONG SAN NHAT VIET",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Nông sản Nhật Việt Đài",
@@ -305086,7 +305257,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CDC",
+      "code": "41D1CDC",
       "name": "CTY TNHH MINH CHAU",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Minh Châu",
@@ -305095,7 +305266,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1CDD",
+      "code": "41D1CDD",
       "name": "CTY TRA VIET VUONG",
       "cuc": "Đắk Lắk",
       "diadiem": "Công ty TNHH Trà Việt Vương",
@@ -305104,7 +305275,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1OZZ",
+      "code": "41D1OZZ",
       "name": "DIEM LUU HH XK 40D2",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm tập kết hàng XK Đội Nghiệp vụ Đà Lạt",
@@ -305113,7 +305284,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1W01",
+      "code": "41D1W01",
       "name": "TCT TIN NGHIA CP",
       "cuc": "Đắk Lắk",
       "diadiem": "KNQ Công ty Cổ phần Tổng công ty Tín Nghĩa",
@@ -305257,7 +305428,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1Z16",
+      "code": "41D1C74",
       "name": "CTY HOA TRUONG XUAN",
       "cuc": "Đắk Lắk",
       "diadiem": "Cty TNHH Hoa Trường Xuân",
@@ -305338,7 +305509,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1Z25",
+      "code": "01M1ZD7",
       "name": "DNTN CAPHE MINH TIEN",
       "cuc": "Đắk Lắk",
       "diadiem": "Doanh nghiệp tư nhân cà phê Minh Tiến",
@@ -305383,7 +305554,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D1Z30",
+      "code": "41D1Z30",
       "name": "CTY THEU HUU HANH",
       "cuc": "Đắk Lắk",
       "diadiem": "Cty TNHH Thêu nghệ thuật và mỹ nghệ Hữu Hạnh",
@@ -305446,7 +305617,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D2C24",
+      "code": "41D1C24",
       "name": "TP ATLANTIC VIET NAM",
       "cuc": "Đắk Lắk",
       "diadiem": "",
@@ -305464,7 +305635,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "40D2OZZ",
+      "code": "41D1OZZ",
       "name": "DIEM LUU HH XK 40D2",
       "cuc": "Đắk Lắk",
       "diadiem": "Địa điểm tập kết hàng XK Đội Nghiệp vụ 2 Đà Lạt",
@@ -309415,7 +309586,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43K1V12",
+      "code": "49CGZ36",
       "name": "CTY EMIVEST FEEDMILL",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH EMIVEST FEEDMILL ViỆT NAM",
@@ -316885,7 +317056,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43NGZ07",
+      "code": "43NGV61",
       "name": "CTY YOUNG WOO VINA",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Young Woo Vina II",
@@ -317731,7 +317902,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBC03",
+      "code": "43NGC03",
       "name": "MARUICHI SUN STEEL",
       "cuc": "Bình Dương",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP Maruichi Sun Steel",
@@ -317740,7 +317911,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBCPB",
+      "code": "43NGCPB",
       "name": "HQQL NGOAI KCN BD",
       "cuc": "Bình Dương",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ Quản lý hàng hóa XNK ngoài KCN quản lý",
@@ -317848,7 +318019,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBQ11",
+      "code": "43NGQ11",
       "name": "CT CA PHE QUANG MINH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty Cổ Phần Thương Mại Cà Phê Quang Minh",
@@ -318064,7 +318235,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBT24",
+      "code": "43NGT24",
       "name": "CTY KOMAX VIET NAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Komax Việt Nam",
@@ -318100,7 +318271,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBT28",
+      "code": "43NGT28",
       "name": "CTY TNHH LIEN THANH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Liên Thanh",
@@ -318208,7 +318379,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBT40",
+      "code": "43NGT40",
       "name": "CTY TNHH TRIEN TRIEU",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Triển Triệu (Việt Nam)",
@@ -318235,7 +318406,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBT43",
+      "code": "43NGT43",
       "name": "CT MAY QT VIET HSING",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH May Mặc Quốc Tế Việt Hsing",
@@ -318325,7 +318496,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBT53",
+      "code": "43NGT53",
       "name": "CTY TNHH DAIM VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH DAIM Việt Nam",
@@ -318406,7 +318577,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBT62",
+      "code": "43NGT62",
       "name": "CTY TNHH GIAI SAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Giai Sâm",
@@ -318577,7 +318748,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBT81",
+      "code": "43NGT81",
       "name": "CTY TAN CONG QUANG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH SX-TM-DV Tân Công Quang",
@@ -318757,7 +318928,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV02",
+      "code": "43NGV02",
       "name": "CTY TM-SX SAO NAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH TM-SX Sao Nam",
@@ -318766,7 +318937,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV03",
+      "code": "43NGV10",
       "name": "CT EVER TECH PLASTIC",
       "cuc": "Bình Dương",
       "diadiem": "Chi nhánh Công ty TNHH Ever tech Plastic Việt Nam",
@@ -318829,7 +319000,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV10",
+      "code": "43NGV10",
       "name": "CT EVER TECH PLASTIC",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ever Tech Plastic Việt Nam",
@@ -318847,7 +319018,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV12",
+      "code": "43NGV12",
       "name": "CTY TNHH TMV VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH TMV ViNa",
@@ -318901,7 +319072,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV18",
+      "code": "43NGV18",
       "name": "CT TNHH KIM THANH A",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Kim Thành A",
@@ -318919,7 +319090,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV20",
+      "code": "43NGV20",
       "name": "CTY TNHH GRITTI VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHh Gritti (Việt Nam)",
@@ -318946,7 +319117,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV23",
+      "code": "43NGV23",
       "name": "CT CHUNSHIN PRECISIO",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chunshin Precision Vina",
@@ -318973,7 +319144,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV26",
+      "code": "43NGV26",
       "name": "CTY TIGER TEAM INDUS",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Tiger Team Industries",
@@ -319036,7 +319207,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV33",
+      "code": "43NGV33",
       "name": "CTY SHERWIN-WILLIAMS",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Sherwin-Williams (Việt Nam)",
@@ -319099,7 +319270,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV40",
+      "code": "43NGV40",
       "name": "CTY TNHH KHAI HONG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Khải Hồng",
@@ -319225,7 +319396,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV54",
+      "code": "01M1ZD5",
       "name": "CTY TNHH MINH TRI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Minh Trí",
@@ -319234,7 +319405,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV55",
+      "code": "43NGV55",
       "name": "CTCP THUC PHAM XANH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty CP Thực Phẩm Xanh",
@@ -319288,7 +319459,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV61",
+      "code": "43NGV61",
       "name": "CTY YOUNG WOO VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Young Woo Vina",
@@ -319306,7 +319477,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV63",
+      "code": "43NGV63",
       "name": "CTY TNHH BAN MAI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ban Mai",
@@ -319459,7 +319630,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV80",
+      "code": "43NGV80",
       "name": "CT GREEN RIVER FURNI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty CP Green River Furniture",
@@ -319540,7 +319711,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV89",
+      "code": "43NGV89",
       "name": "CTY TNHH TELLBE VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Tellbe Việt Nam",
@@ -319576,7 +319747,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBV93",
+      "code": "43NGV93",
       "name": "DNTN KIEN TIN",
       "cuc": "Bình Dương",
       "diadiem": "DNTN Kiến Tín",
@@ -319648,7 +319819,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY02",
+      "code": "43NGY59",
       "name": "CTY LY LONG BRUSH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ly Long Brush",
@@ -319666,7 +319837,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY04",
+      "code": "43NGY60",
       "name": "CT FRIESLAND CAMPINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Friesland Campina Việt Nam",
@@ -319675,7 +319846,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY05",
+      "code": "43NGY61",
       "name": "CTY SX-TM VIET CUONG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH SX-TM-DV Việt Cường",
@@ -319693,7 +319864,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY07",
+      "code": "43NGY62",
       "name": "CT JIN LONG PRINTING",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Jin Long Printing Việt Nam",
@@ -319702,7 +319873,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY08",
+      "code": "43NGY63",
       "name": "CT HOMEPOLY INDUSTRI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Homepoly Industries",
@@ -319720,7 +319891,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY10",
+      "code": "43NGY64",
       "name": "CTY TNHH PHON VINH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Phồn Vinh",
@@ -319738,7 +319909,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY12",
+      "code": "43NGY65",
       "name": "CTY TNHH CUONG PHAT",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Cường Phát",
@@ -319747,7 +319918,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY13",
+      "code": "43NGY66",
       "name": "CTY KUENG SHYENG VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHh Kueng Shyeng VN",
@@ -319756,7 +319927,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY14",
+      "code": "43NGY67",
       "name": "CT U-HOUSE ENTERPRIS",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHh U-House Enterprise",
@@ -319783,7 +319954,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY17",
+      "code": "43NGY68",
       "name": "CTY TNHH INNI HOME",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH INNI HOME",
@@ -319792,7 +319963,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY18",
+      "code": "43NGY69",
       "name": "CTY YME VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty YME Vina",
@@ -319810,7 +319981,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY20",
+      "code": "43NGY70",
       "name": "CTY TNHH ENS FOAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ens Foam",
@@ -319864,7 +320035,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY26",
+      "code": "43NGY71",
       "name": "CTY TNHH YURO VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Yuro Vina",
@@ -319873,7 +320044,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY27",
+      "code": "43NGY72",
       "name": "CTY TNHH TIMBERLAND",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Timberland",
@@ -319882,7 +320053,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY28",
+      "code": "43NGY73",
       "name": "CTY ENTIRE COUPLING",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Entire Coupling",
@@ -319891,7 +320062,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY29",
+      "code": "43NGY74",
       "name": "CTY BAO BI CUU DUC",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Bao Bì Cửu Đức",
@@ -319900,7 +320071,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY30",
+      "code": "43NGY75",
       "name": "CTY TNHH MINH LONG 1",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Minh Long I",
@@ -319918,7 +320089,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY32",
+      "code": "43NGY76",
       "name": "CTY WAN LI HANG VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Wan Li Hang VN",
@@ -319954,7 +320125,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY36",
+      "code": "43NGY77",
       "name": "CTY CB GO PHU SAN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chế Biến Gỗ Phú Sản",
@@ -319981,7 +320152,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY39",
+      "code": "43NGY78",
       "name": "CTY TNHH ANH SAO MAI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ánh Sao Mai",
@@ -320026,7 +320197,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY44",
+      "code": "43NGY79",
       "name": "DNTN TRUONG KHANH",
       "cuc": "Bình Dương",
       "diadiem": "DNTN Trường Khánh",
@@ -320035,7 +320206,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY45",
+      "code": "43NGY80",
       "name": "CTY TNHH FOTAI VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Fotai VN",
@@ -320044,7 +320215,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY46",
+      "code": "43NGY81",
       "name": "CTY TNHH CU HUNG 2",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Cự Hùng II",
@@ -320053,7 +320224,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY47",
+      "code": "43NGY82",
       "name": "CT HWA SUNG VIET NAM",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Hwa Sung Việt Nam",
@@ -320062,7 +320233,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY48",
+      "code": "43NGY83",
       "name": "CT WOODPARK FURNITUR",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Woodpark Furniture VN",
@@ -320089,7 +320260,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY51",
+      "code": "43NGY84",
       "name": "CT NGHETHUAT XINRONG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Nghệ Thuật Xin Rong",
@@ -320098,7 +320269,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY52",
+      "code": "43NGY85",
       "name": "CTY CB GO MOC XUYEN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chế Biến Gỗ Mộc Xuyên",
@@ -320143,7 +320314,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY57",
+      "code": "43NGY86",
       "name": "CT GREATREE INDUSTRI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty CP Greatree Industrial",
@@ -320170,7 +320341,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY60",
+      "code": "43NGY87",
       "name": "CTY DAE YOUNG VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Dae Young Vina",
@@ -320206,7 +320377,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY64",
+      "code": "43NGY88",
       "name": "CTY TNHH DOANH DUC",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Doanh Đức",
@@ -320269,7 +320440,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY71",
+      "code": "43NGY89",
       "name": "CT DAEDUCK MESH VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Daeduck Mesh Vina",
@@ -320296,7 +320467,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY74",
+      "code": "43NGY90",
       "name": "CTY MTV SAO MAI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH MTV Sao Mai",
@@ -320323,7 +320494,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY77",
+      "code": "43NGY91",
       "name": "CTY WISE VISION VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Wise Vision Việt Nam",
@@ -320395,7 +320566,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY85",
+      "code": "43NGY92",
       "name": "CTY GO XK THAI BINH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Gỗ XK Thái Bình",
@@ -320404,7 +320575,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY86",
+      "code": "43NGY93",
       "name": "CT GOL-FRIENDS INTER",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Golden Friends International LLC(Việt Nam)",
@@ -320431,7 +320602,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY89",
+      "code": "43NGY94",
       "name": "CTY SG FABRICATION",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Sài Gòn Fabrication",
@@ -320440,7 +320611,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY90",
+      "code": "43NGY95",
       "name": "CTY VINA CHANG TAI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Vina Chang Tai",
@@ -320503,7 +320674,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY97",
+      "code": "43NGY96",
       "name": "CT TNHH KNB-CSS VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH KNB-CSS Vina",
@@ -320521,7 +320692,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBY99",
+      "code": "43NGY97",
       "name": "CTY WONDO SAI GON",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Wondo Sài Gòn",
@@ -320530,7 +320701,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ01",
+      "code": "43NGZA1",
       "name": "CTY CP HUNG VUONG",
       "cuc": "Bình Dương",
       "diadiem": "Cty CP Hưng Vượng",
@@ -320539,7 +320710,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ02",
+      "code": "43NGZA2",
       "name": "CTY TNHH DK VINA",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH DK Vina",
@@ -320566,7 +320737,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ05",
+      "code": "43NGZA3",
       "name": "CTY YAZAKI EDS VN",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Yazaki EDS VN",
@@ -320575,7 +320746,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ06",
+      "code": "43NGZA4",
       "name": "CT SHYANG HUNG CHENG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Shyang Hung Cheng",
@@ -320584,7 +320755,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ07",
+      "code": "43NGZA4",
       "name": "CT SHYANG HUNG CHENG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Shyang Hung Cheng",
@@ -320593,7 +320764,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ08",
+      "code": "43NGZA5",
       "name": "CTY TNHH KIM HUY",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Kim Huy",
@@ -320602,7 +320773,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ09",
+      "code": "43NGZA6",
       "name": "CT FOUR SEASONS VINA",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Four Seasons Vina",
@@ -320611,7 +320782,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ10",
+      "code": "43NGZA7",
       "name": "CT HAI MY-NHA MAY SG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Hài Mỹ- Nhà máy Sài Gòn",
@@ -320629,7 +320800,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ12",
+      "code": "43NGZA8",
       "name": "CTY TNHH THIEN PHU",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Thiên Phú",
@@ -320638,7 +320809,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ13",
+      "code": "43NGZA9",
       "name": "CTY SUNGJIN INC VN",
       "cuc": "Bình Dương",
       "diadiem": "CÔNG TY TNHH SUNGJIN INC VINA",
@@ -320647,7 +320818,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ14",
+      "code": "43NGZB1",
       "name": "CTY TNHH HAI AN",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Hải Ân",
@@ -320656,7 +320827,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ15",
+      "code": "43NGZB2",
       "name": "CT SMITH MFG VIETNAM",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Smith MFG Việt Nam",
@@ -320665,7 +320836,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ16",
+      "code": "43NGZB3",
       "name": "CTY GO KHANH VIET",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Gỗ Khánh Việt",
@@ -320683,7 +320854,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ18",
+      "code": "43NGZB4",
       "name": "CT GHEP HINH PRO-CON",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH ván lạng mỏng ghép hình nghệ thuật Pro-concepts",
@@ -320701,7 +320872,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ20",
+      "code": "43NGZB5",
       "name": "CT INTERWOOD VIETNAM",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH INTERWOOD Việt Nam",
@@ -320710,7 +320881,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ21",
+      "code": "43NGZB6",
       "name": "CTY TNHH DAT THANH",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Đạt Thành",
@@ -320719,7 +320890,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ22",
+      "code": "43NGZB7",
       "name": "CT GO HAN NGUYEN KY",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Chế Biến Gỗ Hân Nguyên Ký",
@@ -320728,7 +320899,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ23",
+      "code": "43NGZB8",
       "name": "CTY LEADER ONE VN",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Leader One VN",
@@ -320737,7 +320908,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ24",
+      "code": "43NGZB9",
       "name": "CTY TNHH CHI HUNG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Chí Hùng",
@@ -320746,7 +320917,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ25",
+      "code": "43NGZC1",
       "name": "CTY MEDJONSON INDUST",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Medjonson Industrial VN",
@@ -320764,7 +320935,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ27",
+      "code": "43NGZC2",
       "name": "CTY TNHH VISON VINA",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Vison Vina",
@@ -320773,7 +320944,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ28",
+      "code": "43NGZC3",
       "name": "CT PEPRO INTERNATION",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Pepro International VN",
@@ -320800,7 +320971,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ31",
+      "code": "43NGZC4",
       "name": "CTY PHUOC DU LONG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Phước Dũ Long",
@@ -320818,7 +320989,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ33",
+      "code": "43NGZC5",
       "name": "CT CBLS-TM HIEU DUC",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH CBLS & TM Hiểu Đức",
@@ -320827,7 +320998,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ34",
+      "code": "43NGZC6",
       "name": "CT MAY MAC BINHDUONG",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH MTV May Mặc Bình Dương",
@@ -320836,7 +321007,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ35",
+      "code": "43NGZC7",
       "name": "CT CLEAR WATER METAL",
       "cuc": "Bình Dương",
       "diadiem": "Cty TNHH Clear Water Metal VN",
@@ -320863,7 +321034,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ38",
+      "code": "43NGZC8",
       "name": "CTY TNHH SAMHO",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH SAMHO",
@@ -320890,7 +321061,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ41",
+      "code": "43NGZC9",
       "name": "CTY TNHH BAO HUNG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Bảo Hưng",
@@ -320917,7 +321088,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ44",
+      "code": "43NGZD1",
       "name": "CT GIAVI NEDSPICE VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chế Biến Gia Vị Nedspice VN",
@@ -320935,7 +321106,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ46",
+      "code": "43NGZD2",
       "name": "CTY CP SANG TAO BD",
       "cuc": "Bình Dương",
       "diadiem": "Công ty Cổ Phần Sáng Tạo Bình Dương",
@@ -320944,7 +321115,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ47",
+      "code": "43NGZD3",
       "name": "CTY QT RETURN GOLD",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Quốc Tế Return Gold",
@@ -320998,7 +321169,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ53",
+      "code": "43NGZD4",
       "name": "CTY GLORY OCEANIC VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Glory Oceanic Việt Nam",
@@ -321016,7 +321187,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ55",
+      "code": "43NGZD5",
       "name": "CT KY THUAT CN YACHT",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Kỹ Thuật Công Nghệ Yacht (VN)",
@@ -321025,7 +321196,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ56",
+      "code": "43NGZD6",
       "name": "CTY CAP BANKS VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Cap Banks Vina",
@@ -321034,7 +321205,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ57",
+      "code": "43NGZD7",
       "name": "CTY CN GO HSIN YA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Công Nghiệp Gỗ Hsin Ya",
@@ -321070,7 +321241,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ61",
+      "code": "43NGZD8",
       "name": "CT ELECTRIC WIRE-CAB",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ta Hsing Electric Wire & Cable (Việt Nam)",
@@ -321106,7 +321277,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ65",
+      "code": "43NGZD9",
       "name": "CTY MTV TRAN DUC 1",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH MTV Trần Đức I",
@@ -321115,7 +321286,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ66",
+      "code": "43NGZE1",
       "name": "CTY TNHH TRAN DUC",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Trần Đức",
@@ -321124,7 +321295,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ67",
+      "code": "43NGZE2",
       "name": "CTY CP LAM VIET",
       "cuc": "Bình Dương",
       "diadiem": "Công ty CP Lâm Việt",
@@ -321142,7 +321313,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ69",
+      "code": "43NGZE3",
       "name": "CTY DO GO PHU NGUYEN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Đồ Gỗ Phú Nguyên",
@@ -321160,7 +321331,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ71",
+      "code": "43NGZE4",
       "name": "CTY TNHH QT DI HUNG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Quốc tế Di Hưng",
@@ -321169,7 +321340,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ72",
+      "code": "43NGZE5",
       "name": "CT DAISHENG ENTERPRI",
       "cuc": "Bình Dương",
       "diadiem": "Công ty Daisheng Enterprisre",
@@ -321178,7 +321349,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ73",
+      "code": "43NGZE6",
       "name": "CTY TNHH Y THIEN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Ý Thiên",
@@ -321205,7 +321376,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ76",
+      "code": "43NGZE7",
       "name": "CTY TNHH KISOO VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Kisoo Vina",
@@ -321250,7 +321421,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ81",
+      "code": "43NGZE8",
       "name": "CTY TNHH THUAN PHONG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Thuận Phong",
@@ -321277,7 +321448,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ84",
+      "code": "43NGZE9",
       "name": "CTY TNHH TIEN HUNG",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Tiến Hưng",
@@ -321295,7 +321466,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ86",
+      "code": "43NGZF1",
       "name": "CTY CB GO KHANH PHAT",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Chế Biến Gỗ Khánh Phát",
@@ -321331,7 +321502,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ90",
+      "code": "43NGZF2",
       "name": "CTY THUY MY TU VN",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Thúy Mỹ Tư Việt Nam",
@@ -321367,7 +321538,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ94",
+      "code": "28PLZ67",
       "name": "CTY TM-SX TUAN MINH",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH TM-SX-XNK Tuấn Linh",
@@ -321385,7 +321556,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ96",
+      "code": "43NGZF3",
       "name": "CTY THOI TRANG Y-K",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH Thời Trang Y&K",
@@ -321394,7 +321565,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "43PBZ97",
+      "code": "43NGZF4",
       "name": "CTY TNHH C-H VINA",
       "cuc": "Bình Dương",
       "diadiem": "Công ty TNHH C & H ViNa",
@@ -322492,7 +322663,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45C2G01",
+      "code": "45C1G01",
       "name": "CTY MINH TAM NGUYEN",
       "cuc": "Tây Ninh",
       "diadiem": "Địa điểm tập kếp, kiểm tra hàng hoá XNK - Công ty TNHH XNK Minh Tâm Nguyễn",
@@ -322501,7 +322672,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45C2GC2",
+      "code": "45C1GC7",
       "name": "DOI TT CHANG RIEC",
       "cuc": "Tây Ninh",
       "diadiem": "Địa điểm tập kết hàng do Đội thủ tục Hải quan Chàng Riệc quản lý",
@@ -324103,7 +324274,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45F2C01",
+      "code": "45F1C04",
       "name": "CTY SAILUN VIET NAM",
       "cuc": "Tây Ninh",
       "diadiem": "Kho - Cty TNHH SAILUN VIỆT NAM",
@@ -324112,7 +324283,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45F2C02",
+      "code": "45F1ZA3",
       "name": "CTY LOP XE H.A VINA",
       "cuc": "Tây Ninh",
       "diadiem": "Kho - Cty TNHH Lốp xe H.A Vina",
@@ -324139,7 +324310,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45F2X01",
+      "code": "45F1ZA2",
       "name": "CTY BROTEX VN",
       "cuc": "Tây Ninh",
       "diadiem": "Kho - Cty TNHH Brotex (Việt Nam)",
@@ -324148,7 +324319,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45F2X02",
+      "code": "45F1X41",
       "name": "CTY GAIN LUCKY",
       "cuc": "Tây Ninh",
       "diadiem": "Kho - Cty TNHH GainLucky",
@@ -324157,7 +324328,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45F2Z01",
+      "code": "45F1ZA1",
       "name": "CTY GAIN LUCKY VN",
       "cuc": "Tây Ninh",
       "diadiem": "Cty TNHH Gain Lucky (Việt Nam) (3901166775)",
@@ -324166,7 +324337,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45F2Z02",
+      "code": "45F1ZA2",
       "name": "CTY BROTEX VN",
       "cuc": "Tây Ninh",
       "diadiem": "Cty TNHH Brotex Việt Nam",
@@ -324175,7 +324346,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45F2Z03",
+      "code": "45F1ZA3",
       "name": "CTY LOP XE H.A VINA",
       "cuc": "Tây Ninh",
       "diadiem": "Cty TNHH Lốp xe H.A Vina",
@@ -324184,7 +324355,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "45F2Z04",
+      "code": "45F1ZA4",
       "name": "CTY POULI VN",
       "cuc": "Tây Ninh",
       "diadiem": "Công ty TNHH Pouli Việt Nam (3900911265)",
@@ -324310,7 +324481,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1C01",
+      "code": "47D3C04",
       "name": "CT REGION INDUSTRIES",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Region Industries",
@@ -324319,7 +324490,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1C02",
+      "code": "47D3C02",
       "name": "CTY GOM SU TOAN QUOC",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Gốm sứ Toàn Quốc",
@@ -324328,7 +324499,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1C03",
+      "code": "47D3C03",
       "name": "CTY SUPER GAS",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Super Gas",
@@ -324337,7 +324508,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1OZZ",
+      "code": "47D3OZY",
       "name": "DIEM LUU HH XK 47D1",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm tập kết hàng XK Đội NV - Long Thành",
@@ -324346,7 +324517,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1RD1",
+      "code": "47D3RD1",
       "name": "HQ LONG THANH NV",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm tập kết hàng do Đội NV - Chi cục HQ Long Thành quản lý",
@@ -324355,7 +324526,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S01",
+      "code": "47D3S01",
       "name": "CT CANG DONGNAI CDS1",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu A1 - Cty CP Cảng Đồng Nai",
@@ -324364,7 +324535,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S02",
+      "code": "47D3S02",
       "name": "CT CANG DONGNAI CDS2",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu A2 - Cty CP Cảng Đồng Nai",
@@ -324373,7 +324544,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S03",
+      "code": "47D3S03",
       "name": "CT CANG DONGNAI CDS3",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu A3 - Cty CP Cảng Đồng Nai",
@@ -324382,7 +324553,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S04",
+      "code": "47D3S04",
       "name": "CT CANG DONGNAI CDS4",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu B1 - Cty CP Cảng Đồng Nai",
@@ -324391,7 +324562,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S05",
+      "code": "47D3S05",
       "name": "CT CANG DONGNAI CDS5",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu B2 - Cty CP Cảng Đồng Nai",
@@ -324400,7 +324571,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S06",
+      "code": "47D3S06",
       "name": "CT CANG DONGNAI CDS6",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng Gò dầu B3 - Cty CP Cảng Đồng Nai",
@@ -324409,7 +324580,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S07",
+      "code": "47D3S07",
       "name": "CT PHAN BON MIEN NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng chuyên dùng - Cty Phân bón Miền Nam",
@@ -324418,7 +324589,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S08",
+      "code": "47D3S08",
       "name": "CTY MOBIL UNIQUE",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng chuyên dùng - Cty TNHH Mobil Unique",
@@ -324427,7 +324598,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S09",
+      "code": "47D3S09",
       "name": "CTY VEDAN",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng chuyên dùng - Cty CP HH Vedan",
@@ -324436,7 +324607,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S10",
+      "code": "47D3S10",
       "name": "CT CANG DONG NAI",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty Cổ phần Cảng Đồng Nai",
@@ -324445,7 +324616,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1S11",
+      "code": "47D3S11",
       "name": "CTY SCT GAS",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty Cổ phần Khí V GAS",
@@ -324454,7 +324625,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1W01",
+      "code": "47D3W09",
       "name": "KNQ NIPPON EXPRES VN",
       "cuc": "Đồng Nai",
       "diadiem": "Kho ngoại quan - Công ty Liên doanh TNHH Nippon Express ( Việt Nam)",
@@ -324463,7 +324634,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1W02",
+      "code": "47D3W10",
       "name": "KNQ CANG DONG NAI",
       "cuc": "Đồng Nai",
       "diadiem": "Kho ngoại quan - Công ty Cổ phần Cảng Đồng Nai",
@@ -324472,7 +324643,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1W03",
+      "code": "47D3W11",
       "name": "KNQ THAN NAM VIET",
       "cuc": "Đồng Nai",
       "diadiem": "Bãi ngoại quan - Công ty Cổ phần Than Nam Việt",
@@ -324481,7 +324652,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z01",
+      "code": "47D3Z41",
       "name": "CTY OLYMPUS VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Cty TNHH Olympus Việt Nam",
@@ -324490,7 +324661,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z02",
+      "code": "47D3Z42",
       "name": "CTY TNHH WORLD VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH World Vina",
@@ -324499,7 +324670,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z03",
+      "code": "47D3Z43",
       "name": "CTY TNHH PETRONAS VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH PETRONAS (Việt Nam)",
@@ -324508,7 +324679,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z04",
+      "code": "47D3Z44",
       "name": "CTY TNHH MERCAFE VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH MERCAFE VIỆT NAM",
@@ -324517,7 +324688,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z05",
+      "code": "47D3Z45",
       "name": "CTY VINH TRUONG PHAT",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH SX-TM Vĩnh Trường Phát",
@@ -324526,7 +324697,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z06",
+      "code": "47D3Z46",
       "name": "CTY TNHH VFC FARMS",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH VFC Farms",
@@ -324535,7 +324706,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z07",
+      "code": "47D3Z07",
       "name": "CTY HB TBD DESJOYAUX",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Hồ bơi Châu Á Thái Bình Dương Desjoyaux",
@@ -324544,7 +324715,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z08",
+      "code": "47D3Z08",
       "name": "CTY QT DESIGNLIVE",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Quốc tế Designlive",
@@ -324553,7 +324724,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z09",
+      "code": "47D3Z09",
       "name": "TDCN THAN KS VIETNAM",
       "cuc": "Đồng Nai",
       "diadiem": "Tập đoàn Công nghiệp than-khoáng sản Việt Nam",
@@ -324562,7 +324733,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z10",
+      "code": "47D3Z10",
       "name": "CTY DAEWON CHEMICAL",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Daewon Chemical Vina",
@@ -324571,7 +324742,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z11",
+      "code": "47D3Z11",
       "name": "CTCP NGO HAN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty Cổ phần Ngô Han",
@@ -324580,7 +324751,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z12",
+      "code": "47D3Z12",
       "name": "CTY CPHH VEDAN VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty cổ phần hữu hạn Vedan Việt Nam",
@@ -324589,7 +324760,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z13",
+      "code": "47D3Z13",
       "name": "CTCP GOM SU TAICERA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty CP Công nghiệp gốm sứ Taicera",
@@ -324598,7 +324769,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z14",
+      "code": "47D3Z14",
       "name": "CTCP QT PANCERA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty CP Quốc tế Pancera",
@@ -324616,7 +324787,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D1Z16",
+      "code": "47D3Z16",
       "name": "CTY TNHH THANH BINH",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Thanh Bình",
@@ -324625,7 +324796,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C01",
+      "code": "47D3C36",
       "name": "BAO BI NGK CROWN VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Bao bì nước giải khát Crown Đồng Nai",
@@ -324634,7 +324805,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C02",
+      "code": "47D3C37",
       "name": "CANOVA ROSTAING VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Canova Rostaing Việt Nam",
@@ -324643,7 +324814,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C03",
+      "code": "47D3C38",
       "name": "CT QT KIM BAO SON VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Quốc tế Kim Bảo Sơn Việt Nam",
@@ -324652,7 +324823,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C04",
+      "code": "47D3C39",
       "name": "CT THINH NGUYEN PHAT",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SX-Thương mại-Dịch vụ Thịnh Nguyên Phát",
@@ -324661,7 +324832,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C05",
+      "code": "47D3C05",
       "name": "CTY A FIRST VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH A First Vina",
@@ -324670,7 +324841,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C06",
+      "code": "47D3C06",
       "name": "CTY ACROWEL VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Acrowel Việt Nam",
@@ -324679,7 +324850,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C07",
+      "code": "47D3C07",
       "name": "CTY CAFECO VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Cafeco Việt Nam",
@@ -324688,7 +324859,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C08",
+      "code": "47D3C08",
       "name": "CTY CN DAIMOSA VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Công nghệ Daimosa Việt Nam",
@@ -324697,7 +324868,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C09",
+      "code": "47D3C09",
       "name": "CTY CN DIING JYUO",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Công nghiệp Diing Jyuo",
@@ -324706,7 +324877,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C10",
+      "code": "47D3C10",
       "name": "CTY DONG VIET THANH",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Đồng Việt Thành",
@@ -324715,7 +324886,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C11",
+      "code": "47D3C11",
       "name": "CTY GACH MEN Y MY",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Gạch men Ý Mỹ",
@@ -324724,7 +324895,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C12",
+      "code": "47D3C12",
       "name": "CTY GC KIM LOAI NIC",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Gia công kim loại NIC",
@@ -324733,7 +324904,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C13",
+      "code": "47D3C13",
       "name": "CTY GLOBAL DYEING",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Global Dyeing",
@@ -324742,7 +324913,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C14",
+      "code": "47D3C14",
       "name": "CTY GO HANH PHUC",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Gỗ Hạnh Phúc",
@@ -324751,7 +324922,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C15",
+      "code": "47D3C15",
       "name": "CTY GO LEE FU VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Gỗ Lee Fu Việt Nam",
@@ -324760,7 +324931,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C16",
+      "code": "47D3C16",
       "name": "CTY HEERA VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Heera Vina",
@@ -324769,7 +324940,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C17",
+      "code": "47D3C17",
       "name": "CTY HO BOI JD D/NAI",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Hồ bơi JD Đồng Nai",
@@ -324778,7 +324949,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C18",
+      "code": "47D3C18",
       "name": "CTY HOME VOYAGE VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Home Voyage Việt Nam",
@@ -324787,7 +324958,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C19",
+      "code": "47D3C19",
       "name": "CTY HUADA FURNITURE",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Huada Furniture",
@@ -324796,7 +324967,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C20",
+      "code": "47D3C20",
       "name": "CTY ILSAM VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Ilsam Việt Nam",
@@ -324805,7 +324976,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C21",
+      "code": "47D3C21",
       "name": "CTY JOHNSON WOOD",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP Johnson Wood",
@@ -324814,7 +324985,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C22",
+      "code": "47D3C22",
       "name": "CTY K VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH KCC Việt Nam",
@@ -324823,7 +324994,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C23",
+      "code": "47D3C23",
       "name": "CTY MERA VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH MERA Việt Nam",
@@ -324832,7 +325003,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C24",
+      "code": "47D3C24",
       "name": "CTY MOC NGHE THUAT",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Mộc Nghệ Thuật",
@@ -324841,7 +325012,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C25",
+      "code": "47D3Z41",
       "name": "CTY OLYMPUS VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Olympus Việt Nam",
@@ -324850,7 +325021,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C26",
+      "code": "47D3C26",
       "name": "CTY SAMIL VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Samil Vina",
@@ -324859,7 +325030,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C27",
+      "code": "47D3C27",
       "name": "CTY SHYANGE PAINT",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Shyange Paint",
@@ -324868,7 +325039,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C28",
+      "code": "47D3C28",
       "name": "CTY TNHH FARBEZ",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - CôNG TY TNHH FARBEZ",
@@ -324877,7 +325048,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C29",
+      "code": "47D3C29",
       "name": "CTY SUHEUUNG VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Suheung Việt Nam",
@@ -324886,7 +325057,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C30",
+      "code": "47D3C30",
       "name": "CTY TON TRANG KEM VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Tôn Tráng Kẽm Việt Nam",
@@ -324895,7 +325066,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C31",
+      "code": "47D3C31",
       "name": "HIANG KIE INDUSTRIES",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hiang Kie Industries",
@@ -324904,7 +325075,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C32",
+      "code": "47D3C32",
       "name": "ROBERT BOSCH VN DN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Chi nhánh Cty Robert Bosch Việt Nam tại Đồng Nai",
@@ -324913,7 +325084,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C33",
+      "code": "47D3C33",
       "name": "SX DO MOC CHIEN VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SX Đồ Mộc Chien Việt Nam",
@@ -324922,7 +325093,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C34",
+      "code": "47D3C34",
       "name": "THUOC DA ROSTAING VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Một thành viên thuộc da Rostaing Việt Nam",
@@ -324931,7 +325102,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2C35",
+      "code": "47D3C35",
       "name": "TIMBER INSDUSTRIES",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Timber Industries",
@@ -324967,7 +325138,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z01",
+      "code": "47D3Z17",
       "name": "CTY CHOSUN VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH CHOSUN Vina",
@@ -324976,7 +325147,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z02",
+      "code": "47D3Z18",
       "name": "CTY TNHH ARMAJARO VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Armajaro Việt Nam",
@@ -324985,7 +325156,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z03",
+      "code": "47D3Z19",
       "name": "CT NHANBAOBI VINA UC",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH nhãn bao bì Vina Úc",
@@ -324994,7 +325165,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z04",
+      "code": "47D3Z20",
       "name": "CTY TNHH GOLDEN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Golden",
@@ -325003,7 +325174,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z05",
+      "code": "47D3Z21",
       "name": "CTY TNHH UNIRED VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH UNIRED Việt Nam",
@@ -325012,7 +325183,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z06",
+      "code": "47D3Z22",
       "name": "CTY DTPT VIET A CHAU",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty cổ phần đầu tư và phát triển Việt Á Châu",
@@ -325021,7 +325192,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z07",
+      "code": "47D3Z23",
       "name": "CTY LUC QUAN CN NHUA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Lực Quán (VN) Công nghiệp nhựa",
@@ -325030,7 +325201,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z08",
+      "code": "47D3Z24",
       "name": "CT CARIYAN WOODEN VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Cariyan Wooden Việt Nam.",
@@ -325039,7 +325210,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z09",
+      "code": "47D3Z25",
       "name": "CTY TNHH ANYWEAR",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Anywear",
@@ -325048,7 +325219,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z10",
+      "code": "47D3Z26",
       "name": "CTY TNHH KOTOP VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH KOTOP Vina",
@@ -325057,7 +325228,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z11",
+      "code": "47D3Z27",
       "name": "CT SHEN PHAT FURNITU",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Shen Phat Furniture",
@@ -325066,7 +325237,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z12",
+      "code": "47D3Z28",
       "name": "CT YOUNG MARCH CANDL",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Young March Candle",
@@ -325075,7 +325246,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z13",
+      "code": "47D3Z29",
       "name": "CTY SHIN HEUNG VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Shin Heung Vina",
@@ -325084,7 +325255,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z14",
+      "code": "47D3Z30",
       "name": "CT ASABA VN MANUFACT",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH ASABA VIET NAM Manufacturing",
@@ -325093,7 +325264,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z15",
+      "code": "47D3Z31",
       "name": "CTY TNHH MAO BAO VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Mao Bảo Việt Nam",
@@ -325102,7 +325273,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z16",
+      "code": "47D3Z32",
       "name": "CTY HAYAMIZU VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Hayamizu Việt Nam",
@@ -325111,7 +325282,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z17",
+      "code": "47D3Z33",
       "name": "CTCP TRUNG DONG",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty Cổ phần Trung Đông",
@@ -325120,7 +325291,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z18",
+      "code": "47D3Z34",
       "name": "CTY TNHH ANSELL VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Ansell Vina",
@@ -325129,7 +325300,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z19",
+      "code": "47D3Z35",
       "name": "CTY TNHH QT GRANDE",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH quốc tế Grande",
@@ -325138,7 +325309,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z20",
+      "code": "47D3Z36",
       "name": "CT LASER PLATE MAKIN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Yuncheng Laser Plate Making",
@@ -325147,7 +325318,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z21",
+      "code": "47D3Z37",
       "name": "CTY TNHH CN TECO VN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Công nghệ Teco VN",
@@ -325156,7 +325327,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z22",
+      "code": "47D3Z38",
       "name": "CTY KUMSUNG VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Kumsung Vina",
@@ -325165,7 +325336,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47D2Z23",
+      "code": "47D3Z39",
       "name": "CTY GREAT PROSPERITY",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty TNHH Hóa dầu Great Prosperity",
@@ -326128,7 +326299,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NBC65",
+      "code": "03PACS2",
       "name": "CTY ARAI VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Arai Việt Nam",
@@ -326281,7 +326452,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NBS04",
+      "code": "47D3S11",
       "name": "CTY SCT GAS",
       "cuc": "Đồng Nai",
       "diadiem": "Cảng chuyên dùng - Cty CP SCT Gas",
@@ -326290,7 +326461,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NBW01",
+      "code": "47D3W10",
       "name": "KNQ CANG DONG NAI",
       "cuc": "Đồng Nai",
       "diadiem": "Kho ngoại quan - Cty CP Cảng Đồng Nai",
@@ -328153,7 +328324,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC01",
+      "code": "41NMC01",
       "name": "CTY MAY PHU LONG",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH May Phú Long",
@@ -328162,7 +328333,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC02",
+      "code": "41NMC02",
       "name": "CTY IST VIET NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH IST Việt Nam",
@@ -328216,7 +328387,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC08",
+      "code": "41NMC08",
       "name": "CTY HAI NAM",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hải Nam",
@@ -328261,7 +328432,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC13",
+      "code": "41NMC13",
       "name": "CT MAY XK PHAN THIET",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP may XK Phan Thiết",
@@ -328279,7 +328450,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC15",
+      "code": "41NMC15",
       "name": "CT MAY BINH THUAN-NB",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP May Bình Thuận - Nhà Bè",
@@ -328288,7 +328459,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC16",
+      "code": "41NMC16",
       "name": "CTY XNK BINH THUAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty XNK Bình Thuận",
@@ -328306,7 +328477,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC18",
+      "code": "41NMC18",
       "name": "CTY HAI THUAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Hải Thuận",
@@ -328342,7 +328513,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC22",
+      "code": "41NMC22",
       "name": "CB THUY HAI SANKYLAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty CP chế biến thủy hải sản Kỳ Lân",
@@ -328369,7 +328540,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC25",
+      "code": "41NMC25",
       "name": "CTY NAKAGAWA MFG VN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Nakagawa MFG Việt Nam",
@@ -328387,7 +328558,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC27",
+      "code": "41NMC27",
       "name": "THUY HAI SAN HAIWANG",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Thuỷ hải sản Hai Wang",
@@ -328396,7 +328567,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC28",
+      "code": "41NMC28",
       "name": "CTY QT RIGHT RICH",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Quốc tế Right Rich",
@@ -328441,7 +328612,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMC33",
+      "code": "41NMC33",
       "name": "KHO XANG DUONG DONG",
       "cuc": "Đồng Nai",
       "diadiem": "Kho trung chuyển xăng dầu Hòa Phú - Công ty TNHH Dương Đông - Bình Thuận",
@@ -328450,7 +328621,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMCNM",
+      "code": "41NMCNM",
       "name": "HQ BINH THUAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ QL KCN Bình Thuận quản lý",
@@ -328468,7 +328639,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMS01",
+      "code": "41NMS01",
       "name": "DD KTRA CANG VINHTAN",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cảng tổng hợp Vĩnh Tân",
@@ -328477,7 +328648,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMS02",
+      "code": "41NMS02",
       "name": "CANG NDIEN VINHTAN 2",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Bến cảng nhà máy nhiệt điện Vĩnh Tân 2",
@@ -328486,7 +328657,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMS03",
+      "code": "41NMS03",
       "name": "CANG NDIEN VINHTAN 4",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Bến cảng nhà máy nhiệt điện Vĩnh Tân 4",
@@ -328495,7 +328666,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMS04",
+      "code": "41NMS04",
       "name": "CANG PHU MY DNAI",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cảng biển Phú Mỹ",
@@ -328504,7 +328675,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMS05",
+      "code": "41NMS05",
       "name": "CTY CANG QT VINH TAN",
       "cuc": "Đồng Nai",
       "diadiem": "Công ty CP cảng quốc tế Vĩnh Tân",
@@ -328513,7 +328684,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMZ01",
+      "code": "41NMZ01",
       "name": "CT DUONGDONG HOA PHU",
       "cuc": "Đồng Nai",
       "diadiem": "Cty CP Dương Đông Hòa Phú",
@@ -328522,7 +328693,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMZ02",
+      "code": "41NMZ02",
       "name": "CTY GPM BINH THUAN",
       "cuc": "Đồng Nai",
       "diadiem": "Cty TNHH MTV GPM Bình Thuận",
@@ -328531,7 +328702,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMZ03",
+      "code": "41NMZ03",
       "name": "CTY FINE FRUIT ASIA",
       "cuc": "Đồng Nai",
       "diadiem": "Cty TNHH Fine Fruit ASIA",
@@ -328540,7 +328711,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47NMZ04",
+      "code": "41NMZ04",
       "name": "CTY TNHH KIM DO",
       "cuc": "Đồng Nai",
       "diadiem": "Cty TNHH Kim Đô",
@@ -328657,7 +328828,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "47XEC09",
+      "code": "01M1ZC9",
       "name": "CTY SHINHAN VINA",
       "cuc": "Đồng Nai",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Shinhan Vina",
@@ -329611,7 +329782,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC01",
+      "code": "54BGC01",
       "name": "CT MAY TINH CUU LONG",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Máy tính Cửu Long",
@@ -329620,7 +329791,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC02",
+      "code": "54BGC02",
       "name": "CTY DONG HAI BEN TRE",
       "cuc": "Long An",
       "diadiem": "Cty CP Đông Hải Bến Tre",
@@ -329629,7 +329800,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC03",
+      "code": "54BGC03",
       "name": "CTY DT BINH DIEN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Điện tử Bình Điền",
@@ -329638,7 +329809,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC04",
+      "code": "54BGC04",
       "name": "CTY UNISOLL VINA",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Unisoll Vina",
@@ -329647,7 +329818,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC05",
+      "code": "54BGC05",
       "name": "CTY CORONET VN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Coronet Việt Nam",
@@ -329656,7 +329827,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC06",
+      "code": "49CGZ66",
       "name": "CTY JACOBI CARBONS",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV Jacobi Carbons Việt Nam",
@@ -329746,7 +329917,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC16",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -329755,7 +329926,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC17",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -329764,7 +329935,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC18",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -329773,7 +329944,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC19",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -329818,7 +329989,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC24",
+      "code": "49CGZ60",
       "name": "CTY XK NON VIET",
       "cuc": "Long An",
       "diadiem": "Công ty Xuất khẩu Non Việt",
@@ -329836,7 +330007,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC26",
+      "code": "54BGC26",
       "name": "CB DUA LUONG QUOI",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Chế Biến Dừa Lương Quới",
@@ -329845,7 +330016,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC27",
+      "code": "54BGC27",
       "name": "CTY TS HAI HUONG",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Thuỷ sản Hải Hương",
@@ -329854,7 +330025,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC28",
+      "code": "54BGC28",
       "name": "THUOC LA BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV THUỐC LÁ BẾN TRE",
@@ -329863,7 +330034,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC29",
+      "code": "54BGC29",
       "name": "CTY VINH TIEN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Vĩnh Tiến",
@@ -329872,7 +330043,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC30",
+      "code": "54BGC30",
       "name": "CTY MAY THANH KIEU",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MAY MẶC THÀNH KIỀU",
@@ -329917,7 +330088,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC35",
+      "code": "49CGC80",
       "name": "MOI TRUONG VIET UC",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP MÔI TRƯỜNG VIỆT ÚC",
@@ -329926,7 +330097,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC36",
+      "code": "54BGC36",
       "name": "CP CHAN NUOI BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP CHĂN NUÔI C.P VIỆT NAM - CN ĐÔNG LẠNH BẾN TRE",
@@ -329935,7 +330106,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC37",
+      "code": "54BGC37",
       "name": "CTY MINWIE VIET NAM",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MINWIE VIỆT NAM",
@@ -329944,7 +330115,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC38",
+      "code": "54BGC38",
       "name": "CTY THE GIOI VIET",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH THẾ GIỚI VIỆT",
@@ -329953,7 +330124,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC39",
+      "code": "54BGC39",
       "name": "NIDEC TOSOK PREC1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Nidec Tosok Precision VN",
@@ -329962,7 +330133,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC40",
+      "code": "54BGC40",
       "name": "MAY MAC ALLIANCE ONE",
       "cuc": "Long An",
       "diadiem": "Kho xưởng 1, 2,3 Cty - Cty TNHH May Mặc Alliance one",
@@ -329971,7 +330142,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC41",
+      "code": "54BGC41",
       "name": "FURUKAWA A SYSTEM1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Furukawa Automotive system VN",
@@ -329980,7 +330151,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC42",
+      "code": "54BGC42",
       "name": "MTV GO DANG BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH MTV Gò Đàn Bến Tre",
@@ -329989,7 +330160,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC43",
+      "code": "54BGC43",
       "name": "CTY XNK TS BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY CP XNK Thuỷ sản Bến Tre",
@@ -329998,7 +330169,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC44",
+      "code": "54BGC44",
       "name": "CTY CP TS BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY CP TS Bến Tre",
@@ -330007,7 +330178,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC45",
+      "code": "54BGC45",
       "name": "TRUC GIANG BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TM Trúc Giang Bến Tre",
@@ -330088,7 +330259,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC54",
+      "code": "54BGC54",
       "name": "CTY PUNGKOOK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV PUNGKOOK BẾN TRE",
@@ -330106,7 +330277,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC56",
+      "code": "54BGC56",
       "name": "TAN CANG GIAO LONG",
       "cuc": "Long An",
       "diadiem": "Công ty CP Tân Cảng Giao Long",
@@ -330115,7 +330286,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC57",
+      "code": "54BGC57",
       "name": "CTY GENOVA GROUP",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Genova Group",
@@ -330124,7 +330295,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC58",
+      "code": "54BGC58",
       "name": "CT EVERGREEN APPAREL",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Great Evergreen Apparel Việt Nam",
@@ -330133,7 +330304,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGC59",
+      "code": "54BGC59",
       "name": "CTY KIM VINH TUONG",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV Thương mại Dịch vụ Xuất nhập khẩu Kim Vĩnh Tường",
@@ -330142,7 +330313,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGOBG",
+      "code": "54BGOBG",
       "name": "DD KTRA BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra thuộc Chi cục Hải quan Bến Tre",
@@ -330151,7 +330322,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BGW01",
+      "code": "54BGW01",
       "name": "KNQ MIA DUONG BENTRE",
       "cuc": "Long An",
       "diadiem": "Kho ngoại quan - Công ty Cổ phần mía đường Bến Tre",
@@ -330232,7 +330403,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48BIC09",
+      "code": "02PJW44",
       "name": "CTY VINH THANH",
       "cuc": "Long An",
       "diadiem": "",
@@ -332356,7 +332527,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CFC51",
+      "code": "49CGZ04",
       "name": "CTY HANSAE TG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Hansae TG",
@@ -332932,7 +333103,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CFCB5",
+      "code": "49CGZ15",
       "name": "CTY MASTER C&D VN",
       "cuc": "Long An",
       "diadiem": "Kho - CTy TNHH MASTER C&D (Việt Nam)",
@@ -333463,7 +333634,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CFCI1",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "Long An",
       "diadiem": "",
@@ -334138,7 +334309,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CFZ12",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "Long An",
       "diadiem": "Cty TNHH MTV VINA ASTEC",
@@ -334930,7 +335101,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC01",
+      "code": "49CGC01",
       "name": "CTY GO DANG",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - Cty CP Gò Đàng",
@@ -334948,7 +335119,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC03",
+      "code": "54BGC42",
       "name": "MTV GO DANG BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH MTV Gò Đàn Bến Tre",
@@ -334957,7 +335128,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC04",
+      "code": "49CGC04",
       "name": "LI CHUAN FOOD P VN",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH MTV Li chuan Food Products Việt Nam",
@@ -334975,7 +335146,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC06",
+      "code": "49CGC06",
       "name": "CTY CB TS MINH QUY2",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH CB TS Minh Quý",
@@ -334984,7 +335155,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC07",
+      "code": "54BGC26",
       "name": "CB DUA LUONG QUOI",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Chế Biến Dừa Lương Quới",
@@ -335002,7 +335173,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC09",
+      "code": "54BGC43",
       "name": "CTY XNK TS BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY CP XNK Thuỷ sản Bến Tre",
@@ -335020,7 +335191,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC11",
+      "code": "49CGC11",
       "name": "CTY BADAVINA",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Badavina",
@@ -335029,7 +335200,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC12",
+      "code": "49CGC12",
       "name": "CTY CBTP TM NGOC HA",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH chế biến thực phẩm TM Ngọc Hà",
@@ -335038,7 +335209,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC13",
+      "code": "49CGC13",
       "name": "CTY DAI THANH 02",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Đại Thành",
@@ -335047,7 +335218,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC14",
+      "code": "49CGC14",
       "name": "CTY TS NGOC XUAN",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH TS Ngọc Xuân",
@@ -335056,7 +335227,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC15",
+      "code": "49CGC15",
       "name": "CTY TS DAI DAI THANH",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Thuỷ sản Đại Đại Thành",
@@ -335065,7 +335236,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC16",
+      "code": "49CGC16",
       "name": "CTY TS SONG TIEN",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - Cty CP Thủy sản Sông Tiền",
@@ -335074,7 +335245,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC17",
+      "code": "49CGC17",
       "name": "XNK THUC PHAM A CHAU",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH XNK Thực phẩm Á Châu",
@@ -335083,7 +335254,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC19",
+      "code": "49CGC19",
       "name": "GC DONG HAI LUONG 2",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Gia công Đồng Hải Lượng",
@@ -335092,7 +335263,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC20",
+      "code": "49CGC20",
       "name": "DIEN CO FANG ZHENG 2",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH điện cơ FANG ZHENG VN",
@@ -335101,7 +335272,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC22",
+      "code": "49CGC22",
       "name": "BAO BI JIANG NAN VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Bao Bì Jiang Nan VN",
@@ -335128,7 +335299,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC25",
+      "code": "49CGC25",
       "name": "CTY CB TS KIM SON",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH chế biến TS Kim Sơn",
@@ -335137,7 +335308,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC26",
+      "code": "49CGC26",
       "name": "CTY DONG HAI LUONG",
       "cuc": "Long An",
       "diadiem": "",
@@ -335146,7 +335317,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC27",
+      "code": "54BGC44",
       "name": "CTY CP TS BEN TRE",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY CP TS Bến Tre",
@@ -335155,7 +335326,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC29",
+      "code": "54BGC27",
       "name": "CTY TS HAI HUONG",
       "cuc": "Long An",
       "diadiem": "Địa điểm kiểm tra - CTY TNHH Thuỷ sản Hải Hương",
@@ -335164,7 +335335,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC30",
+      "code": "49CGC30",
       "name": "DUOC PHAM TIPHARCO",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP DƯỢC PHẨM TIPHARCO",
@@ -335173,7 +335344,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC31",
+      "code": "49CGC31",
       "name": "CTY NHUA MEKONG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP NHỰA MÊKÔNG",
@@ -335182,7 +335353,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC32",
+      "code": "49CGC32",
       "name": "SX TMDV HOAN VINH",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH SX TMDV HOAN VINH",
@@ -335200,7 +335371,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC34",
+      "code": "49CGC34",
       "name": "CTY XNK TS AN PHAT",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH XNK thủy sản An Phát",
@@ -335227,7 +335398,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC37",
+      "code": "49CGC37",
       "name": "THIEN NHIEN VIET",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH THIÊN NHIÊN VIỆT",
@@ -335245,7 +335416,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC39",
+      "code": "49CGC39",
       "name": "DNTN NON HUNG THINH",
       "cuc": "Long An",
       "diadiem": "Kho - DNTN NÓN BÀNG NUÔNG HƯNG THỊNH",
@@ -335254,7 +335425,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC40",
+      "code": "49CGC40",
       "name": "CTY MTV WONDO VINA",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV WONDO VINA",
@@ -335263,7 +335434,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC41",
+      "code": "49CGC41",
       "name": "CTY HONG AN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH NT-HỒNG ÂN",
@@ -335272,7 +335443,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC42",
+      "code": "49CGC42",
       "name": "CTY MAY TIEN TIEN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP may Tiền Tiến",
@@ -335281,7 +335452,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC43",
+      "code": "49CGC43",
       "name": "CTY TEX GIANG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP TEX-GIANG",
@@ -335290,7 +335461,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC44",
+      "code": "49CGC44",
       "name": "CTY MINH HUNG TG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MINH HƯNG TIỀN GIANG",
@@ -335326,7 +335497,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC48",
+      "code": "49CGC48",
       "name": "CTY TONG WEI VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH TONG WEI VIỆT NAM",
@@ -335335,7 +335506,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC49",
+      "code": "49CGC49",
       "name": "TS NAM THIEN PHAT",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH THUỶ SẢN NAM THIÊN PHÁT",
@@ -335344,7 +335515,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC50",
+      "code": "54BGC28",
       "name": "THUOC LA BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV THUỐC LÁ BẾN TRE",
@@ -335353,7 +335524,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC51",
+      "code": "54BGC45",
       "name": "TRUC GIANG BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TM Trúc Giang Bến Tre",
@@ -335371,7 +335542,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC53",
+      "code": "54BGC29",
       "name": "CTY VINH TIEN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Vĩnh Tiến",
@@ -335425,7 +335596,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC59",
+      "code": "54BGC30",
       "name": "CTY MAY THANH KIEU",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MAY MẶC THÀNH KIỀU",
@@ -335533,7 +335704,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC71",
+      "code": "49CGC71",
       "name": "CB TP XK VAN DUC",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV CB TP Xk Vạn Đức",
@@ -335542,7 +335713,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC72",
+      "code": "49CGC72",
       "name": "CTY DTXDTM QUOC TE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty ĐTXD&TM QUỐC TẾ",
@@ -335587,7 +335758,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC77",
+      "code": "49CGC77",
       "name": "SXTM MOI TRUONG XANH",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH SXDVTM MÔI TRƯỜNG XANH",
@@ -335614,7 +335785,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC7Z",
+      "code": "49CGC7Z",
       "name": "CTY MTV THAO SON",
       "cuc": "Long An",
       "diadiem": "",
@@ -335623,7 +335794,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC80",
+      "code": "49CGC80",
       "name": "MOI TRUONG VIET UC",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP MÔI TRƯỜNG VIỆT ÚC",
@@ -335713,7 +335884,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC8Z",
+      "code": "49CGC8Z",
       "name": "DOANH NGHIEP TN SD",
       "cuc": "Long An",
       "diadiem": "",
@@ -335740,7 +335911,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC92",
+      "code": "54BGC36",
       "name": "CP CHAN NUOI BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP CHĂN NUÔI C.P VIỆT NAM - CN ĐÔNG LẠNH BẾN TRE",
@@ -335749,7 +335920,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC93",
+      "code": "49CGC93",
       "name": "MOI TRUONG XANH VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP MÔI TRƯỜNG XANH VN",
@@ -335767,7 +335938,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC95",
+      "code": "49CGC95",
       "name": "CTY ROYAL FOOD",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH ROYAL FOOD",
@@ -335776,7 +335947,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC96",
+      "code": "49CGC96",
       "name": "CTY T.C UNION VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH T.C UNION VN",
@@ -335785,7 +335956,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC97",
+      "code": "49CGC97",
       "name": "DAU AN HONOROAD VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH DẦU ĂN HONOROAD VIET NAM",
@@ -335794,7 +335965,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC98",
+      "code": "49CGC98",
       "name": "FREEVIEW INDUSTRIAL",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH FREEVIEW INDUSTRIAL VN",
@@ -335803,7 +335974,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC99",
+      "code": "54BGC37",
       "name": "CTY MINWIE VIET NAM",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MINWIE VIỆT NAM",
@@ -335812,7 +335983,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGC9Z",
+      "code": "49CGZ17",
       "name": "CTY COUNT VINA",
       "cuc": "Long An",
       "diadiem": "",
@@ -335821,7 +335992,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGCA0",
+      "code": "49CGZ02",
       "name": "CTY MAY SONG TIEN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty CP MAY SÔNG TIỀN",
@@ -335839,7 +336010,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGCA2",
+      "code": "54BGC38",
       "name": "CTY THE GIOI VIET",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH THẾ GIỚI VIỆT",
@@ -335857,7 +336028,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGCA4",
+      "code": "54BGC54",
       "name": "CTY PUNGKOOK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV PUNGKOOK BẾN TRE",
@@ -335902,7 +336073,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGCA9",
+      "code": "49CGCA9",
       "name": "XANG DAU SOAI RAP HP",
       "cuc": "Long An",
       "diadiem": "Tổng kho xăng dầu Soài Rạp - Hiệp Phước - Công ty cổ phần kho cảng ngoại quan và thương mại dầu khí Nam Sông Hậu Gò Công",
@@ -335920,7 +336091,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGOZZ",
+      "code": "49CGOZZ",
       "name": "DIEM LUU HH XK 48CG",
       "cuc": "Long An",
       "diadiem": "Địa điểm tập kết hàng XK Mỹ Tho",
@@ -335929,7 +336100,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGR01",
+      "code": "49CGR01",
       "name": "CTY CANG MY THO",
       "cuc": "Long An",
       "diadiem": "Kho (Cảng Mỹ Tho) - Cty CP Cảng Mỹ Tho",
@@ -335938,7 +336109,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGR02",
+      "code": "49CGR02",
       "name": "CTY TM HIEP PHUOC",
       "cuc": "Long An",
       "diadiem": "Kho (Cảng Xăng dầu Xoài Rạp Hiệp Phước) - Cty CP Thương Mại Hiệp Phước",
@@ -335947,7 +336118,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGR03",
+      "code": "49CGR03",
       "name": "CANG SOAI RAP",
       "cuc": "Long An",
       "diadiem": "Cảng Soài Rạp - Cảng Soài Rạp - Hiệp Phước",
@@ -335956,7 +336127,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGRCG",
+      "code": "49CGRCG",
       "name": "HQCK CANG MY THO",
       "cuc": "Long An",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Cảng Mỹ Tho quản lý",
@@ -335974,7 +336145,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGS01",
+      "code": "49CGS01",
       "name": "NAM SONG HAU GO CONG",
       "cuc": "Long An",
       "diadiem": "Địa điểm lưu kho - Công ty Cổ phần Kho cảng ngoại quan và Thương mại dầu khí Nam Sông Hậu Gò Công",
@@ -335983,7 +336154,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX01",
+      "code": "54BGC39",
       "name": "NIDEC TOSOK PREC1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Nidec Tosok Precision VN",
@@ -335992,7 +336163,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX02",
+      "code": "49CGX02",
       "name": "GC DONG HAI LUONG 1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Gia Công Đồng Hải Lượng VN",
@@ -336001,7 +336172,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX03",
+      "code": "49CGX03",
       "name": "CTY BAO BI CN BELLA",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH bao bì công nghệ BELLA VN",
@@ -336010,7 +336181,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX04",
+      "code": "49CGX04",
       "name": "HANG TC XINDONGYA VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH hàng thủ công XINDONGYA VN",
@@ -336019,7 +336190,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX05",
+      "code": "54BGC40",
       "name": "MAY MAC ALLIANCE ONE",
       "cuc": "Long An",
       "diadiem": "Kho xưởng 1, 2,3 Cty - Cty TNHH May Mặc Alliance one",
@@ -336037,7 +336208,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX07",
+      "code": "49CGX07",
       "name": "DIEN CO FANG ZHENG1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH điện cơ FANG ZHENG VN",
@@ -336046,7 +336217,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX08",
+      "code": "49CGX08",
       "name": "NISSEI ELECT MY THO",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Nissei Electric MyTho",
@@ -336055,7 +336226,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX09",
+      "code": "54BGC41",
       "name": "FURUKAWA A SYSTEM1",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MTV Furukawa Automotive system VN",
@@ -336064,7 +336235,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX10",
+      "code": "49CGX10",
       "name": "CTY TOYONAGA",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Toyonaga (Mekong)",
@@ -336073,7 +336244,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX11",
+      "code": "49CGX11",
       "name": "KING HAMM INDUSTRIAL",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH MAY MẶC KING HAMM INDUSTRIAL",
@@ -336082,7 +336253,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX12",
+      "code": "49CGX12",
       "name": "CTY EBISUYA VN",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH EBISUYA VIỆT NAM",
@@ -336091,7 +336262,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGX13",
+      "code": "49CGX13",
       "name": "LOC HOA DAU VN",
       "cuc": "Long An",
       "diadiem": "",
@@ -336100,7 +336271,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ01",
+      "code": "49CGZ01",
       "name": "CTY TUI SIMONE TG",
       "cuc": "Long An",
       "diadiem": "Cty TNHH Túi xách Simone Việt Nam TG",
@@ -336109,7 +336280,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ02",
+      "code": "49CGZ02",
       "name": "CTY MAY SONG TIEN",
       "cuc": "Long An",
       "diadiem": "Cty CP May Sông Tiền",
@@ -336118,7 +336289,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ03",
+      "code": "49CGZ03",
       "name": "CTY RAUQUA TIENGIANG",
       "cuc": "Long An",
       "diadiem": "Cty Cổ phần Rau Quả Tiền Giang",
@@ -336127,7 +336298,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ04",
+      "code": "49CGZ04",
       "name": "CTY HANSAE TG",
       "cuc": "Long An",
       "diadiem": "Cty TNHH HANSAE TG",
@@ -336136,7 +336307,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ05",
+      "code": "49CGZ05",
       "name": "CTY CN MINH HUNG",
       "cuc": "Long An",
       "diadiem": "Cty TNHH Công nghiệp Minh Hưng",
@@ -336145,7 +336316,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ06",
+      "code": "49CGZ06",
       "name": "CTY ROYAL CAN",
       "cuc": "Long An",
       "diadiem": "Cty TNHH Royal Can Industries (Việt Nam)",
@@ -336208,7 +336379,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ13",
+      "code": "49CGZ13",
       "name": "CTY DET KANG NA VN",
       "cuc": "Long An",
       "diadiem": "Cty TNHH Thực nghiệp Dệt Kang Na Việt Nam",
@@ -336217,7 +336388,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ14",
+      "code": "49CGZ14",
       "name": "CTY THAO SON",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV Thảo Sơn",
@@ -336226,7 +336397,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ15",
+      "code": "49CGZ15",
       "name": "CTY MASTER C&D VN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Master C&D (Việt Nam)",
@@ -336235,7 +336406,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ16",
+      "code": "49CGZ16",
       "name": "DNTN SD",
       "cuc": "Long An",
       "diadiem": "Doanh nghiệp tư nhân SD",
@@ -336244,7 +336415,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ17",
+      "code": "49CGZ17",
       "name": "CTY COUNT VINA",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Count Vina",
@@ -336280,7 +336451,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ21",
+      "code": "54BGC01",
       "name": "CT MAY TINH CUU LONG",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Máy tính Cửu Long",
@@ -336289,7 +336460,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ22",
+      "code": "49CGZ22",
       "name": "CT THEP QUANG THUONG",
       "cuc": "Long An",
       "diadiem": "Cty TNHH thép không gỉ Quảng Thượng, Việt Nam",
@@ -336298,7 +336469,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ23",
+      "code": "54BGC02",
       "name": "CTY DONG HAI BEN TRE",
       "cuc": "Long An",
       "diadiem": "Cty CP Đông Hải Bến Tre",
@@ -336361,7 +336532,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ30",
+      "code": "49CGZ30",
       "name": "CTY DU DUC VN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Dụ Đức Việt Nam",
@@ -336370,7 +336541,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ31",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -336379,7 +336550,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ32",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -336388,7 +336559,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ33",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -336397,7 +336568,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ34",
+      "code": "54BGC16",
       "name": "CTY XNK BEN TRE",
       "cuc": "Long An",
       "diadiem": "Công ty Cổ phần Xuất nhập khẩu Bến Tre",
@@ -336415,7 +336586,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ36",
+      "code": "49CGZ36",
       "name": "CTY EMIVEST FEEDMILL",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH EMIVEST FEEDMILL (TG) VIỆT NAM",
@@ -336424,7 +336595,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ37",
+      "code": "54BGC03",
       "name": "CTY DT BINH DIEN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Điện tử Bình Điền",
@@ -336433,7 +336604,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ38",
+      "code": "49CGZ38",
       "name": "CTY CBTPXK VAN DUC",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV CBTPXK Vạn Đức Tiền Giang",
@@ -336442,7 +336613,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ39",
+      "code": "49CGZ39",
       "name": "CTY MT",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MT",
@@ -336451,7 +336622,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ40",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -336460,7 +336631,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ41",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -336469,7 +336640,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ42",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -336478,7 +336649,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ43",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -336487,7 +336658,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ44",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -336496,7 +336667,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ45",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -336505,7 +336676,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ46",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -336514,7 +336685,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ47",
+      "code": "49CGZ47",
       "name": "CTY LUONG THUC TG",
       "cuc": "Long An",
       "diadiem": "Công ty Lương thực Tiền Giang",
@@ -336523,7 +336694,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ48",
+      "code": "49CGZ48",
       "name": "CTY TS VINH QUANG",
       "cuc": "Long An",
       "diadiem": "Công ty cổ phần thủy sản Vinh Quang",
@@ -336532,7 +336703,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ49",
+      "code": "49CGZ49",
       "name": "CTY THUAN PHONG",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH sản xuất chế biến nông thủy sản xuất khẩu Thuận Phong",
@@ -336631,7 +336802,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ60",
+      "code": "49CGZ60",
       "name": "CTY XK NON VIET",
       "cuc": "Long An",
       "diadiem": "",
@@ -336640,7 +336811,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ61",
+      "code": "54BGC05",
       "name": "CTY CORONET VN",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Coronet Việt Nam",
@@ -336649,7 +336820,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ62",
+      "code": "49CGZ62",
       "name": "CY GIANG MAY VIET",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Giang Mây Việt",
@@ -336667,7 +336838,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ64",
+      "code": "54BGC04",
       "name": "CTY UNISOLL VINA",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH Unisoll Vina",
@@ -336685,7 +336856,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48CGZ66",
+      "code": "49CGZ66",
       "name": "CTY JACOBI CARBONS",
       "cuc": "Long An",
       "diadiem": "Công ty TNHH MTV Jacobi Carbons Việt Nam",
@@ -336820,7 +336991,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48F1C15",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "Long An",
       "diadiem": "",
@@ -337162,7 +337333,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48F1Z12",
+      "code": "02PJX75",
       "name": "CTY VINA ASTEC",
       "cuc": "Long An",
       "diadiem": "Cty TNHH MTV VINA ASTEC",
@@ -338044,7 +338215,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48F2C51",
+      "code": "49CGZ04",
       "name": "CTY HANSAE TG",
       "cuc": "Long An",
       "diadiem": "Kho - Cty TNHH Hansae TG",
@@ -338602,7 +338773,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "48F2CB5",
+      "code": "49CGZ15",
       "name": "CTY MASTER C&D VN",
       "cuc": "Long An",
       "diadiem": "Kho - CTy TNHH MASTER C&D (Việt Nam)",
@@ -340195,7 +340366,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49BEGBE",
+      "code": "49BBGBE",
       "name": "DOI NV SO THUONG DT",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng do Đội nghiệp vụ Sở Thượng - Chi cục HQ CK Thường Phước quản lý",
@@ -340204,7 +340375,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49BEOZZ",
+      "code": "49BBOZY",
       "name": "DIEM LUU HH XK 49BE",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng XK Sở Thượng",
@@ -340213,7 +340384,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49BFGBF",
+      "code": "49BGGBF",
       "name": "DOI NV THONG BINH DT",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng do Đội nghiệp vụ Thông Bình - Chi cục HQ CK Dinh Bà quản lý",
@@ -340222,7 +340393,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49BFOZZ",
+      "code": "49BGOZY",
       "name": "DIEM LUU HH XK 49BF",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng XK Thông Bình",
@@ -340276,7 +340447,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C01",
+      "code": "49C2C20",
       "name": "CTY XNK Y TE DOMESCO",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm KTTT HH XNK - Cty CP XNK y tế Domesco nhập khẩu",
@@ -340285,7 +340456,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C02",
+      "code": "49C2C21",
       "name": "CTY TS PHAT TIEN",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm KTTT HH XK - Cty TNHH Thuỷ sản Phát Tiến",
@@ -340294,7 +340465,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C03",
+      "code": "49C2C22",
       "name": "CTY CP TO CHAU",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm KTTT HH XK - Cty CP Tô Châu",
@@ -340303,7 +340474,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C04",
+      "code": "49C2C23",
       "name": "CTY T.A TS HUNG CA",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm KTTT HH XK - Cty CP thức ăn TS Hùng Cá",
@@ -340312,7 +340483,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C05",
+      "code": "49C2C24",
       "name": "CTY TS PHAT TIEN 2",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty CP Thủy sản Phát Tiến 2",
@@ -340321,7 +340492,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C06",
+      "code": "49C2C25",
       "name": "CTY TACN PHAT TIEN 3",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty CP Thức ăn Chăn nuôi Phát Tiến 3",
@@ -340330,7 +340501,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C07",
+      "code": "49C2C26",
       "name": "CTY MAY PHUNG NGUYEN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH MTV may mặc Phụng Nguyên",
@@ -340339,7 +340510,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C08",
+      "code": "49C2C27",
       "name": "CTY THUY SAN HAI NAM",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH thủy sản Hải Nắm",
@@ -340348,7 +340519,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C09",
+      "code": "49C2C28",
       "name": "FASHI GARMENT MEKONG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Fashion Garment Mekong",
@@ -340357,7 +340528,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C10",
+      "code": "49C2C29",
       "name": "CTY XNK XUAN HOANG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH thương mại dịch vụ xuất nhập khẩu Xuân Hoàng",
@@ -340366,7 +340537,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C11",
+      "code": "49C2C30",
       "name": "CTY DET MAY DAI NAM",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH dệt may Đại Nam",
@@ -340375,7 +340546,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C12",
+      "code": "49C2C31",
       "name": "CTY TNHH SOLETECH",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Soletech",
@@ -340384,7 +340555,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C13",
+      "code": "49C2C32",
       "name": "CT THUY SAN FEED ONE",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH thức ăn thủy sản Feed One",
@@ -340393,7 +340564,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C14",
+      "code": "49C2C33",
       "name": "CTY DAIPHAT GARMENTS",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Đại Phát GARMENTS",
@@ -340402,7 +340573,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C15",
+      "code": "49C2C34",
       "name": "THUC PHAM ONE ONE MN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần thực phẩm One One Miền Nam",
@@ -340420,7 +340591,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C18",
+      "code": "49C2C36",
       "name": "CTY CP HUNG CA 6",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Hùng Cá 6",
@@ -340429,7 +340600,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1C19",
+      "code": "49C2C37",
       "name": "CTY PHUONG ANH DTHAP",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Phương Anh Đồng Tháp",
@@ -340438,7 +340609,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1OZZ",
+      "code": "49C2OZ1",
       "name": "DIEM LUU HH XK 49C1",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng XK Cao Lãnh",
@@ -340447,7 +340618,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1RC1",
+      "code": "49C2RC1",
       "name": "HQ CANG CAO LANH",
       "cuc": "Đồng Tháp",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Cảng Đồng Tháp - KV Cao Lãnh quản lý",
@@ -340456,7 +340627,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1S01",
+      "code": "49C2S05",
       "name": "CTY DAU KHI DT",
       "cuc": "Đồng Tháp",
       "diadiem": "Cảng xăng dầu chuyên dùng Đồng Tháp - Cty Dầu khí Đồng Tháp",
@@ -340465,7 +340636,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1S02",
+      "code": "49C2S06",
       "name": "TAN CANG-CAO LANH",
       "cuc": "Đồng Tháp",
       "diadiem": "Cảng Tân Cảng - Cao Lãnh, Cty CP vận tải thủy Tân Cảng",
@@ -340483,7 +340654,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1S04",
+      "code": "49C2S07",
       "name": "CTY LD NGHI PHONG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Liên Doanh Nghị Phong",
@@ -340492,7 +340663,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1S05",
+      "code": "49C2S08",
       "name": "CTY CP PT HUNG CA 2",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty CP Phát triển Hùng Cá",
@@ -340501,7 +340672,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1S06",
+      "code": "49C2S09",
       "name": "KHO XD TQT PETIMEX",
       "cuc": "Đồng Tháp",
       "diadiem": "Tổng kho xăng dầu Trần Quốc Toản - Công ty CP Thương mại Đồng Tháp (Petimex)",
@@ -340510,7 +340681,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z01",
+      "code": "49C2Z21",
       "name": "DNTN MY HIEP",
       "cuc": "Đồng Tháp",
       "diadiem": "Doanh nghiệp tư nhân Mỹ Hiệp",
@@ -340519,7 +340690,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z02",
+      "code": "49C2Z22",
       "name": "CTY TMDK DONG THAP",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH MTV thương mại dầu khí Đồng Tháp",
@@ -340528,7 +340699,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z03",
+      "code": "49C2Z23",
       "name": "CTY TATS VINH HOAN 1",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần thức ăn thủy sản Vĩnh Hoàn 1",
@@ -340537,7 +340708,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z04",
+      "code": "49C2Z33",
       "name": "CTCP SAO MAI",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Sao Mai",
@@ -340546,7 +340717,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z05",
+      "code": "49C2Z33",
       "name": "CTCP SAO MAI",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Sao Mai",
@@ -340555,7 +340726,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z06",
+      "code": "49C2Z26",
       "name": "CT KDXXLG CAM NGUYEN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH MTV kinh doanh và xay xát lúa gạo Cẩm Nguyên",
@@ -340564,7 +340735,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z07",
+      "code": "49C2Z07",
       "name": "CTCP YTE DOMESCO",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần XNK y tế DOMESCO",
@@ -340573,7 +340744,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z08",
+      "code": "49C2Z08",
       "name": "CTCP TMTS A CHAU",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần thương mại thủy sản Á Châu",
@@ -340582,7 +340753,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z09",
+      "code": "49C2Z09",
       "name": "CTCP TATS HUNG CA",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần thức ăn thủy sản Hùng Cá",
@@ -340591,7 +340762,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z10",
+      "code": "49C2Z10",
       "name": "CT MAYMAC KHANGTHINH",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH may mặc Khang Thịnh",
@@ -340600,7 +340771,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z11",
+      "code": "49C2Z28",
       "name": "CTCP VINH HOAN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Vĩnh Hoàn",
@@ -340609,7 +340780,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z12",
+      "code": "49C2Z28",
       "name": "CTCP VINH HOAN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Vĩnh Hoàn",
@@ -340618,7 +340789,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z13",
+      "code": "49C2Z28",
       "name": "CTCP VINH HOAN",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty cổ phần Vĩnh Hoàn",
@@ -340627,7 +340798,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z16",
+      "code": "49C2Z29",
       "name": "CTY CBTS HOANG LONG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH MTV chế biến thủy sản Hoàng Long",
@@ -340636,7 +340807,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z17",
+      "code": "49C2Z30",
       "name": "CTY TNHH HUNG CA",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Hùng Cá",
@@ -340645,7 +340816,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z18",
+      "code": "49C2Z31",
       "name": "CTY CO PHAN VAN Y",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty Cổ phần Vạn Ý",
@@ -340654,7 +340825,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z19",
+      "code": "49C2Z32",
       "name": "CTY MAY AN LONG",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH May An Long",
@@ -340663,7 +340834,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "49C1Z20",
+      "code": "49C2Z20",
       "name": "CTY TNHH TY THAC",
       "cuc": "Đồng Tháp",
       "diadiem": "Công ty TNHH Tỷ Thạc",
@@ -343111,7 +343282,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C1W06",
+      "code": "51C1W10",
       "name": "KNQ THO VI LOGISTICS",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Công ty TNHH Thoresen - Vinama Logistics",
@@ -343480,7 +343651,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2C02",
+      "code": "51C1C74",
       "name": "CTY GOM GRANITE VTC",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Công ty Cổ phần Gốm sứ Granite VTC",
@@ -343489,7 +343660,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2C03",
+      "code": "51C1C75",
       "name": "TCT BA SON",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Tổng công ty Ba Sơn",
@@ -343534,7 +343705,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2R01",
+      "code": "51C1S11",
       "name": "CANG TH THI VAI",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Cảng tổng hợp Thị Vải",
@@ -343543,7 +343714,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2S01",
+      "code": "51C1S09",
       "name": "CANG CONTAINER SITV",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "CFS/ Bãi containr - Cảng container SITV",
@@ -343552,7 +343723,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2S02",
+      "code": "51C1S10",
       "name": "CANG QT SP-PSA",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Bãi Container - Cảng Quốc tế SP-PSA",
@@ -343561,7 +343732,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2S03",
+      "code": "51C1S11",
       "name": "CANG TH THI VAI",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Cảng Tổng hợp Thị Vải",
@@ -343570,7 +343741,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2S04",
+      "code": "51C1S12",
       "name": "CANG QT THI VAI",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Công Ty TNHH Cảng Quốc tế Thị Vải",
@@ -343606,7 +343777,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2W03",
+      "code": "51C1W11",
       "name": "DAU KHI PHU MY PTSC",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Cảng DV dầu khí Phú Mỹ tổng hợp PTSC ( cảng biển)",
@@ -343651,7 +343822,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2W08",
+      "code": "51C1W12",
       "name": "CTY CP LEC GROUP",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Công ty cổ phần LEC Group",
@@ -343660,7 +343831,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2W09",
+      "code": "51C1W09",
       "name": "KNQ CTY DV KV PTL",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Cty TNHH dịch vụ kho vận PTL",
@@ -343669,7 +343840,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2W10",
+      "code": "51C1W10",
       "name": "KNQ THO VI LOGISTICS",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Công ty TNHH Thoresen - Vinama Logistics",
@@ -343678,7 +343849,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "51C2W13",
+      "code": "51C1W13",
       "name": "KNQ CTY C QTE SP PSA",
       "cuc": "Bà Rịa - Vũng Tàu",
       "diadiem": "Kho ngoại quan - Công ty TNHH Cảng quốc tế SP-PSA",
@@ -345172,7 +345343,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "53BKGBK",
+      "code": "53BCGBK",
       "name": "HQCK GIANG THANH",
       "cuc": "Kiên Giang",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ CK Giang Thành quản lý",
@@ -345181,7 +345352,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "53BKOZZ",
+      "code": "53BCOZY",
       "name": "DIEM LUU HH XK 53BK",
       "cuc": "Kiên Giang",
       "diadiem": "Địa điểm tập kết hàng XK Giang Thành",
@@ -345190,7 +345361,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "53CDC01",
+      "code": "53BCC14",
       "name": "CTY BAO BI HA TIEN",
       "cuc": "Kiên Giang",
       "diadiem": "Địa điểm kiểm tra - Cty CP Bao bì Hà Tiên",
@@ -345208,7 +345379,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "53CDS02",
+      "code": "53BCS02",
       "name": "CTY XI MANG HOLCIM",
       "cuc": "Kiên Giang",
       "diadiem": "Kho thạch cao, than đá - Cty TNHH Xi măng HOLCIM",
@@ -345748,7 +345919,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "54CDC13",
+      "code": "49CGC01",
       "name": "CTY GO DANG",
       "cuc": "Cần Thơ",
       "diadiem": "Chân công trình của Nhà máy SX thức ăn thủy sản - Cty TNHH Một thành viên Gò Đàng",
@@ -345883,7 +346054,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "54CDC30",
+      "code": "43NGZA3",
       "name": "CTY YAZAKI EDS VN",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yazaki Eds Việt Nam",
@@ -346999,7 +347170,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "54CEC12",
+      "code": "34NGCB4",
       "name": "CTY TNHH HAI THANH",
       "cuc": "Cần Thơ",
       "diadiem": "Nơi sản xuất - Công ty TNHH Hải Thanh",
@@ -347332,7 +347503,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "54CFC08",
+      "code": "43NGZA3",
       "name": "CTY YAZAKI EDS VN",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Yazaki Eds Việt Nam",
@@ -348286,7 +348457,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "54PHC57",
+      "code": "28PLC82",
       "name": "CTY PHU HUNG",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Phú Hưng",
@@ -348574,7 +348745,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "54PHC93",
+      "code": "49CGC48",
       "name": "CTY TONG WEI VN",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH TONG WEI Việt Nam",
@@ -348817,7 +348988,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "54PHCAM",
+      "code": "34NGCB4",
       "name": "CTY TNHH HAI THANH",
       "cuc": "Cần Thơ",
       "diadiem": "Nơi sản xuất - Công ty TNHH Hải Thanh",
@@ -349213,7 +349384,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "54PHCE3",
+      "code": "28PLC83",
       "name": "CTY TIEN HUNG",
       "cuc": "Cần Thơ",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SX TM DV Đầu Tư Tiến Hưng",
@@ -352138,7 +352309,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "60C1CC8",
+      "code": "47D3Z16",
       "name": "CTY TNHH THANH BINH",
       "cuc": "Quảng Nam",
       "diadiem": "Công ty TNHH Thanh Bình",
@@ -352507,7 +352678,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "60C2GC2",
+      "code": "60C1GC2",
       "name": "DOI NV TAY GIANG",
       "cuc": "Quảng Nam",
       "diadiem": "Địa điểm tập kết hàng do Đội Tây Giang quản lý",
@@ -352516,7 +352687,7 @@ const LOCATION_DATABASE = {
       "category": "Địa Điểm Tập Kết Hàng"
     },
     {
-      "code": "60C2OZZ",
+      "code": "60C1OZY",
       "name": "DIEM LUU HH XK 60C2",
       "cuc": "Quảng Nam",
       "diadiem": "Địa điểm tập kết hàng XK Đội Tây Giang Điện Nam - Điện Ngọc",
@@ -356787,6 +356958,177 @@ const LOCATION_DATABASE = {
       "cuc": "Cục HQ thử nghiệm",
       "diadiem": "Địa điểm kiểm tra - Chi cục Hải quan thử nghiệm 2",
       "address": "TCHQ",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "03PACFF",
+      "name": "CTY CP THEP NGU PHUC",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty cổ phần thép Ngũ Phúc",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "03PACGB",
+      "name": "CTY SINCERITE VN",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty TNHH Sincerite Việt Nam",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "03PACGC",
+      "name": "WISDOM INTELLIGENCE",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty TNHH Wisdom Intelligence Technology",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "03PACZ0",
+      "name": "CTY CN NISHINA VN",
+      "cuc": "Hải Phòng",
+      "diadiem": "",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "27BIG01",
+      "name": "CK CHIENG KHUONG",
+      "cuc": "Điện Biên",
+      "diadiem": "Địa điểm tập kết hàng do HQ Sơn La quản lý (Cửa khẩu Chiềng Khương)",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "27BIG02",
+      "name": "HQ SON LA",
+      "cuc": "Điện Biên",
+      "diadiem": "Địa điểm tập kết hàng do HQ Sơn La quản lý",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "28CDCAZ",
+      "name": "CTY TNHH GIANG CUONG",
+      "cuc": "Hà Nam Ninh",
+      "diadiem": "Công ty Giang Cường",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "28PLCG5",
+      "name": "THUC AN CHAN NUOI HN",
+      "cuc": "Hà Nam Ninh",
+      "diadiem": "Công ty Cổ phần thức ăn chăn nuôi Hà Nội",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "41D1CDE",
+      "name": "TO LUA DONG PHUONG",
+      "cuc": "Khánh Hòa",
+      "diadiem": "Công ty TNHH Con đường Tơ lụa Đông Phương",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "41D1CDG",
+      "name": "CTY TBK GREEN FOOD",
+      "cuc": "Khánh Hòa",
+      "diadiem": "Công ty Cổ phần TBK Green Food",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "49C2C35",
+      "name": "CTY MAY MAC BOTHWIN",
+      "cuc": "Đồng Tháp",
+      "diadiem": "Công ty Cổ phần may mặc BOTHWIN Việt Nam",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "49C2C38",
+      "name": "NGOAI TROI HUASHUO",
+      "cuc": "Đồng Tháp",
+      "diadiem": "Công ty TNHH Thiết bị sản phẩm ngoài trời HUASHUO",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "49CGW01",
+      "name": "KNQ DK NSH GO CONG",
+      "cuc": "Đồng Tháp",
+      "diadiem": "Kho ngoại quan - Công ty CP kho cảng ngoại quan và thương mại Dầu khí Nam Sông Hậu Gò Công",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "03PACZB",
+      "name": "CTY DONG SIN VINA",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty TNHH Dong Sin Vina",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "03PACZC",
+      "name": "CTY VIET NAM INNOVA",
+      "cuc": "Hải Phòng",
+      "diadiem": "Công ty TNHH Việt Nam Innova",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "28PLCG6",
+      "name": "THUC AN CHAN NUOI HN",
+      "cuc": "Hà Nam Ninh",
+      "diadiem": "Công ty Cổ phần thức ăn chăn nuôi Hà Nội",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "41D1CDH",
+      "name": "CTY TBK GREEN FOOD",
+      "cuc": "Khánh Hòa",
+      "diadiem": "Công ty Cổ phần TBK Green Food",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "41D1CDI",
+      "name": "CTY TBK GREEN FOOD 2",
+      "cuc": "Khánh Hòa",
+      "diadiem": "Công ty Cổ phần TBK Green Food 2",
+      "address": "",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng"
+    },
+    {
+      "code": "54BGC60",
+      "name": "CTY NANG LUONG VPL",
+      "cuc": "Cần Thơ",
+      "diadiem": "Công ty Cổ phần Năng lượng VPL",
+      "address": "",
       "notes": "",
       "category": "Địa Điểm Tập Kết Hàng"
     }
