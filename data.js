@@ -39,8 +39,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNBNG",
-      "name": "Cảng Bến Nghé (Hồ Chí Minh)",
-      "system_name": "CANG BEN NGHE (HCM)",
+      "name": "Cảng Bến Nghé (TP. Hồ Chí Minh)",
+      "system_name": "CANG BEN NGHE TPHCM",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -129,8 +129,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNCVE",
-      "name": "Cảng Chùa vẽ (Hải phòng)",
-      "system_name": "CANG CHUA VE (HP)",
+      "name": "Cảng Chùa Vẽ (Hải Phòng)",
+      "system_name": "CANG CHUA VE HP",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -189,8 +189,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNDXA",
-      "name": "Cảng Đoạn Xá - Hải Phòng",
-      "system_name": "CANG DOAN XA - HP",
+      "name": "Cảng Đoạn Xá (Hải Phòng)",
+      "system_name": "CANG DOAN XA HP",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -261,8 +261,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNHIA",
-      "name": "Cảng Hải An",
-      "system_name": "CANG HAI AN",
+      "name": "Cảng Hải An (Hải Phòng)",
+      "system_name": "CANG HAI AN HP",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -813,8 +813,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNDNH",
-      "name": "Đình Vũ Nam Hải",
-      "system_name": "DINH VU NAM HAI",
+      "name": "Cảng Nam Hải Đình Vũ (Hải Phòng)",
+      "system_name": "CANG NAM HAI DINH VU",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -891,8 +891,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNPTS",
-      "name": "PTSC Đình Vũ",
-      "system_name": "PTSC DINH VU",
+      "name": "Cảng PTSC Đình Vũ (Hải Phòng)",
+      "system_name": "CANG PTSC DINH VU HP",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -903,20 +903,20 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNTCN",
-      "name": "Tân Cảng (189)",
-      "system_name": "TAN CANG (189)",
+      "name": "Cảng Tân Cảng 189 (Hải Phòng)",
+      "system_name": "CANG TAN CANG 189 HP",
       "category": "Cảng ICD Nội Địa"
     },
     {
       "code": "VNTCE",
-      "name": "Tân Cảng 128",
-      "system_name": "TAN CANG 128",
+      "name": "Cảng Tân Cảng 128 (Hải Phòng)",
+      "system_name": "CANG TAN CANG 128 HP",
       "category": "Cảng ICD Nội Địa"
     },
     {
       "code": "VNHPN",
-      "name": "Cảng Tân Vũ (Hải Phòng)",
-      "system_name": "CANG TAN VU - HP",
+      "name": "Cảng Tân Vũ (Tân Cảng Hải Phòng)",
+      "system_name": "CANG TAN VU HP",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -1071,8 +1071,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNCXP",
-      "name": "Công ty cổ phần Cảng Xanh VIP",
-      "system_name": "CANG XANH VIP",
+      "name": "Cảng Cảng Xanh VIP (VIP Greenport Hải Phòng)",
+      "system_name": "CANG VIP GREENPORT HP",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -1185,7 +1185,7 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNDVN",
-      "name": "Cảng Nam Đình Vũ",
+      "name": "Cảng Nam Đình Vũ (Hải Phòng)",
       "system_name": "CANG NAM DINH VU",
       "category": "Cảng ICD Nội Địa"
     },
@@ -1221,8 +1221,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNCLH",
-      "name": "Cảng Lạch Huyện Hải Phòng",
-      "system_name": "CANG LACH HUYEN HP",
+      "name": "Cảng quốc tế Lạch Huyện - TC-HICT (Hải Phòng)",
+      "system_name": "CANG TC-HICT LACH HUYEN",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -1263,8 +1263,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNITC",
-      "name": "CANG ONT SPITC",
-      "system_name": "CANG ONT SPITC",
+      "name": "Cảng quốc tế SP-ITC (Phú Hữu - TP. Hồ Chí Minh)",
+      "system_name": "CANG QUOC TE SP-ITC",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -1305,8 +1305,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNMPC",
-      "name": "Cảng MPC Port - Công ty CP Cảng Mipec;",
-      "system_name": "CTY CP CANG MIPEC",
+      "name": "Cảng MPC Port - Mipec (Hải Phòng)",
+      "system_name": "CANG MIPEC MPC PORT",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -1323,8 +1323,8 @@ const LOCATION_DATABASE = {
     },
     {
       "code": "VNNEU",
-      "name": "CONG TY CP PHUC LONG",
-      "system_name": "CONG TY CP PHUC LONG",
+      "name": "ICD Phúc Long (Thủ Đức - TP. Hồ Chí Minh)",
+      "system_name": "ICD PHUC LONG TPHCM",
       "category": "Cảng ICD Nội Địa"
     },
     {
@@ -1409,6 +1409,54 @@ const LOCATION_DATABASE = {
       "code": "VNPAP",
       "name": "Cảng Phước An",
       "system_name": "CANG PHUOC AN",
+      "category": "Cảng ICD Nội Địa"
+    },
+    {
+      "code": "VNHHP",
+      "name": "Cảng container quốc tế Hateco Hải Phòng (HHIT / HATECO)",
+      "system_name": "CANG HATECO HHIT HP",
+      "category": "Cảng ICD Nội Địa"
+    },
+    {
+      "code": "VNLHH",
+      "name": "Cảng quốc tế TIL Hải Phòng (HTIT / TIL / Bến 3-4 Lạch Huyện)",
+      "system_name": "CANG TIL HTIT HP",
+      "category": "Cảng ICD Nội Địa"
+    },
+    {
+      "code": "VNTCQ",
+      "name": "Cảng Tân Cảng Hiệp Phước (TP. Hồ Chí Minh)",
+      "system_name": "CANG TAN CANG HIEP PHUOC",
+      "category": "Cảng ICD Nội Địa"
+    },
+    {
+      "code": "VNFAD",
+      "name": "ICD Transimex (Thủ Đức - TP. Hồ Chí Minh)",
+      "system_name": "ICD TRANSIMEX TPHCM",
+      "category": "Cảng ICD Nội Địa"
+    },
+    {
+      "code": "VNLAP",
+      "name": "Cảng Quốc tế Long An (Cần Giuộc - Long An)",
+      "system_name": "CANG QUOC TE LONG AN",
+      "category": "Cảng ICD Nội Địa"
+    },
+    {
+      "code": "VNTQV",
+      "name": "Cảng cạn ICD Tân Cảng Quế Võ (Bắc Ninh)",
+      "system_name": "ICD TAN CANG QUE VO",
+      "category": "Cảng ICD Nội Địa"
+    },
+    {
+      "code": "VNHLB",
+      "name": "Cảng cạn ICD Hateco Long Biên (Hà Nội)",
+      "system_name": "ICD HATECO LONG BIEN",
+      "category": "Cảng ICD Nội Địa"
+    },
+    {
+      "code": "VNIVP",
+      "name": "Trung tâm Logistics ICD Vĩnh Phúc (SuperPort Vĩnh Phúc)",
+      "system_name": "ICD VINH PHUC SUPERPORT",
       "category": "Cảng ICD Nội Địa"
     }
   ],
@@ -120031,7 +120079,7 @@ const LOCATION_DATABASE = {
       "address": "bến cảng số 3, số 4 khu bBến cảng Lạch Huyện thuộc cảng biển Hải Phòng",
       "notes": "CV 97/GSQL-GQ5 ngày 31/3/2025",
       "category": "Địa Điểm Lưu Kho",
-      "ten_thuong_goi": "TIL"
+      "ten_thuong_goi": "HTIT / TIL"
     },
     {
       "code": "03EEC25",
@@ -252649,7 +252697,7 @@ const LOCATION_DATABASE = {
       "address": "bến cảng số 3, số 4 khu bBến cảng Lạch Huyện thuộc cảng biển Hải Phòng",
       "notes": "CV 97/GSQL-GQ5 ngày 31/3/2025",
       "category": "Địa Điểm Tập Kết Hàng",
-      "ten_thuong_goi": "TIL"
+      "ten_thuong_goi": "HTIT / TIL"
     },
     {
       "code": "03EEC25",
