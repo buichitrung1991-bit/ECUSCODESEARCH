@@ -72,6 +72,31 @@
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
             min-height: 100vh;
+            transition: background-color 0.4s ease;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.04) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(124, 58, 237, 0.04) 0%, transparent 40%);
+            background-attachment: fixed;
+        }
+
+        /* Dynamic Scroll Responsive Theme States */
+        body.is-scrolled {
+            background-color: #ebf1f8;
+        }
+
+        /* Top Scroll Progress Bar (GPU Accelerated) */
+        .scroll-progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 100%;
+            transform: scaleX(0);
+            transform-origin: left;
+            will-change: transform;
+            background: linear-gradient(90deg, #2563eb, #7c3aed, #059669);
+            z-index: 9999;
+            transition: transform 0.05s ease-out;
         }
 
         /* Custom Scrollbar */
@@ -125,6 +150,11 @@
             margin-bottom: 2rem;
             padding-bottom: 1.5rem;
             border-bottom: 1px solid var(--border-color);
+            transition: border-color 0.4s ease;
+        }
+
+        body.is-scrolled header {
+            border-color: #cbd5e1;
         }
 
         .header-brand {
@@ -143,6 +173,13 @@
             color: #ffffff;
             border-radius: var(--radius-lg);
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body.is-scrolled .brand-icon {
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
         }
 
         .brand-title h1 {
@@ -153,6 +190,14 @@
             display: flex;
             align-items: center;
             gap: 0.6rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Title dynamic color shifting on scroll */
+        body.is-scrolled .brand-title h1 {
+            background: linear-gradient(135deg, #1e40af 0%, #2563eb 45%, #7c3aed 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .brand-title p {
@@ -160,6 +205,11 @@
             font-size: 0.875rem;
             font-weight: 400;
             margin-top: 0.15rem;
+            transition: color 0.4s ease;
+        }
+
+        body.is-scrolled .brand-title p {
+            color: var(--text-secondary);
         }
 
         .header-badge {
@@ -269,6 +319,78 @@
             letter-spacing: -0.01em !important;
         }
 
+        /* =========================================================================
+           🌈 7-COLOR RAINBOW BORDER LIGHT BEAM EFFECT (ÁNH SÁNG 7 MÀU CHẠY QUANH VIỀN)
+           ========================================================================= */
+        @property --rainbow-angle {
+            syntax: "<angle>";
+            inherits: false;
+            initial-value: 0deg;
+        }
+
+        @keyframes rainbowBorderRotate {
+            0% {
+                --rainbow-angle: 0deg;
+            }
+            100% {
+                --rainbow-angle: 360deg;
+            }
+        }
+
+        /* Rainbow Light Beam Border for Cards & Interactive Elements */
+        .search-panel,
+        .results-card,
+        .tab-btn,
+        .code-badge,
+        .recent-chip,
+        .header-shortcuts,
+        .footer-credit,
+        .author-badge,
+        .smart-suggestion-banner {
+            position: relative;
+        }
+
+        .search-panel::before,
+        .results-card::before,
+        .tab-btn::before,
+        .code-badge::before,
+        .recent-chip::before,
+        .header-shortcuts::before,
+        .footer-credit::before,
+        .author-badge::before,
+        .smart-suggestion-banner::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border-radius: inherit;
+            background: conic-gradient(
+                from var(--rainbow-angle, 0deg),
+                #ef4444, #f97316, #eab308, #10b981, #06b6d4, #6366f1, #d946ef, #ef4444
+            );
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+            padding: 2px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease;
+            animation: rainbowBorderRotate 2.8s linear infinite;
+            z-index: 5;
+        }
+
+        .search-panel:hover::before,
+        .results-card:hover::before,
+        .tab-btn:hover::before,
+        .code-badge:hover::before,
+        .recent-chip:hover::before,
+        .header-shortcuts:hover::before,
+        .footer-credit:hover::before,
+        .author-badge:hover::before,
+        .smart-suggestion-banner:hover::before {
+            opacity: 1;
+        }
+
         /* Sticky Search Panel */
         .search-panel {
             background: var(--bg-surface);
@@ -281,6 +403,13 @@
             top: 1rem;
             z-index: 90;
             transition: var(--transition-base);
+        }
+
+        body.is-scrolled .search-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            border-color: #cbd5e1;
+            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), var(--shadow-md);
         }
 
         .search-panel:focus-within {
@@ -581,8 +710,12 @@
             border-bottom: none;
         }
 
+        .results-table tr {
+            transition: background-color 0.15s ease;
+        }
+
         .results-table tr:hover td {
-            background-color: #f8fafc;
+            background-color: #f1f5f9;
         }
 
         /* Active keyboard focused row */
@@ -751,38 +884,6 @@
             height: 13px;
             color: var(--text-muted);
             flex-shrink: 0;
-        }
-
-        /* Action Buttons */
-        .action-copy-btn {
-            background: var(--bg-surface);
-            border: 1px solid var(--border-color);
-            color: var(--text-secondary);
-            padding: 0.4rem 0.8rem;
-            border-radius: var(--radius-md);
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            font-family: var(--font-sans);
-            font-weight: 500;
-            font-size: 0.825rem;
-            box-shadow: var(--shadow-xs);
-            transition: var(--transition-base);
-        }
-
-        .action-copy-btn:hover {
-            background: var(--primary);
-            border-color: var(--primary);
-            color: #ffffff;
-            box-shadow: var(--shadow-sm);
-        }
-
-        .action-copy-btn.copied {
-            background: var(--accent-emerald) !important;
-            border-color: var(--accent-emerald) !important;
-            color: #ffffff !important;
-            box-shadow: var(--shadow-sm) !important;
         }
 
         /* Skeleton Loading State */
@@ -964,18 +1065,12 @@
             .results-table td:nth-child(4) {
                 margin-top: 0.4rem;
             }
-            .results-table td:nth-child(5) {
-                margin-top: 0.75rem;
-                text-align: left !important;
-            }
-            .action-copy-btn {
-                width: 100%;
-                justify-content: center;
-            }
         }
     </style>
 </head>
 <body>
+<!-- Top Scroll Progress Bar -->
+<div id="scroll-progress-bar" class="scroll-progress-bar"></div>
 
 <div class="container">
     <!-- Header -->
@@ -1077,10 +1172,10 @@
     <div class="results-card">
         <!-- Skeleton Loader UI for Initial Database Parsing -->
         <div id="skeleton-loader">
-            <div class="skeleton-row"><div class="skeleton-cell" style="width: 50px;"></div><div class="skeleton-cell" style="width: 120px;"></div><div class="skeleton-cell" style="width: 40%;"></div><div class="skeleton-cell" style="width: 140px;"></div></div>
             <div class="skeleton-row"><div class="skeleton-cell" style="width: 50px;"></div><div class="skeleton-cell" style="width: 120px;"></div><div class="skeleton-cell" style="width: 55%;"></div><div class="skeleton-cell" style="width: 140px;"></div></div>
-            <div class="skeleton-row"><div class="skeleton-cell" style="width: 50px;"></div><div class="skeleton-cell" style="width: 120px;"></div><div class="skeleton-cell" style="width: 35%;"></div><div class="skeleton-cell" style="width: 140px;"></div></div>
-            <div class="skeleton-row"><div class="skeleton-cell" style="width: 50px;"></div><div class="skeleton-cell" style="width: 120px;"></div><div class="skeleton-cell" style="width: 50%;"></div><div class="skeleton-cell" style="width: 140px;"></div></div>
+            <div class="skeleton-row"><div class="skeleton-cell" style="width: 50px;"></div><div class="skeleton-cell" style="width: 120px;"></div><div class="skeleton-cell" style="width: 65%;"></div><div class="skeleton-cell" style="width: 140px;"></div></div>
+            <div class="skeleton-row"><div class="skeleton-cell" style="width: 50px;"></div><div class="skeleton-cell" style="width: 120px;"></div><div class="skeleton-cell" style="width: 45%;"></div><div class="skeleton-cell" style="width: 140px;"></div></div>
+            <div class="skeleton-row"><div class="skeleton-cell" style="width: 50px;"></div><div class="skeleton-cell" style="width: 120px;"></div><div class="skeleton-cell" style="width: 60%;"></div><div class="skeleton-cell" style="width: 140px;"></div></div>
         </div>
 
         <!-- Table View -->
@@ -1088,10 +1183,9 @@
             <thead>
                 <tr>
                     <th scope="col" style="width: 70px;">STT</th>
-                    <th scope="col" style="width: 180px;">Mã Khai Báo</th>
-                    <th scope="col">Tên Địa Điểm / Nội Dung</th>
+                    <th scope="col" style="width: 190px;">Mã Khai Báo</th>
+                    <th scope="col">Tên Địa Điểm / Nội Dung Chi Tiết</th>
                     <th scope="col" style="width: 220px;">Phân Loại</th>
-                    <th scope="col" style="width: 120px; text-align: center;">Thao Tác</th>
                 </tr>
             </thead>
             <tbody id="results-tbody">
@@ -1497,18 +1591,6 @@
             tdCat.appendChild(spanBadge);
             tr.appendChild(tdCat);
 
-            // Action Button
-            const tdAction = document.createElement('td');
-            tdAction.style.textAlign = 'center';
-            
-            const copyBtn = document.createElement('button');
-            copyBtn.className = 'action-copy-btn';
-            copyBtn.setAttribute('aria-label', `Sao chép mã ${item.code}`);
-            copyBtn.innerHTML = `${SVG_ICONS.copy} <span>Copy</span>`;
-            copyBtn.onclick = () => copyCodeToClipboard(item.code, copyBtn);
-            tdAction.appendChild(copyBtn);
-            tr.appendChild(tdAction);
-
             fragment.appendChild(tr);
         }
 
@@ -1530,7 +1612,7 @@
             if (triggerElement) {
                 triggerElement.classList.add('copied');
                 const originalHTML = triggerElement.innerHTML;
-                triggerElement.innerHTML = `${SVG_ICONS.check} <span>Done!</span>`;
+                triggerElement.innerHTML = `${SVG_ICONS.check} <span>${code}</span>`;
                 setTimeout(() => {
                     triggerElement.classList.remove('copied');
                     triggerElement.innerHTML = originalHTML;
@@ -1702,20 +1784,20 @@
                 selectedKeyboardRowIndex = Math.max(selectedKeyboardRowIndex - 1, 0);
                 updateKeyboardActiveRow(rows);
             } else if (e.key === 'Enter') {
-                // If row is selected via arrows, copy that row
+                // If row is selected via arrows, copy that row's code
                 if (selectedKeyboardRowIndex >= 0 && selectedKeyboardRowIndex < rows.length) {
                     e.preventDefault();
                     const targetCode = rows[selectedKeyboardRowIndex].getAttribute('data-code');
-                    const copyBtn = rows[selectedKeyboardRowIndex].querySelector('.action-copy-btn');
-                    copyCodeToClipboard(targetCode, copyBtn);
+                    const codeBadge = rows[selectedKeyboardRowIndex].querySelector('.code-badge');
+                    copyCodeToClipboard(targetCode, codeBadge);
                 } else if (document.activeElement === searchInput && currentFilteredRecords.length > 0) {
                     // Copy first result if user hits Enter directly inside search bar
                     e.preventDefault();
                     const firstRow = rows[0];
                     if (firstRow) {
                         const targetCode = firstRow.getAttribute('data-code');
-                        const copyBtn = firstRow.querySelector('.action-copy-btn');
-                        copyCodeToClipboard(targetCode, copyBtn);
+                        const codeBadge = firstRow.querySelector('.code-badge');
+                        copyCodeToClipboard(targetCode, codeBadge);
                     }
                 }
             }
@@ -1734,6 +1816,42 @@
             activeRow.classList.add('row-keyboard-active');
             activeRow.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         }
+    }
+
+    // Dynamic Scroll Reactor (Smooth Background & Title Color Interpolation)
+    function setupScrollReactor() {
+        const scrollProgressBar = document.getElementById('scroll-progress-bar');
+        let scrollTicking = false;
+
+        function updateScrollVisuals() {
+            const scrollY = window.scrollY || window.pageYOffset;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = docHeight > 0 ? (scrollY / docHeight) * 100 : 0;
+
+            // 1. Update Top Progress Bar (GPU Accelerated Transform)
+            if (scrollProgressBar) {
+                const ratio = Math.min(Math.max(scrollPercent / 100, 0), 1);
+                scrollProgressBar.style.transform = `scaleX(${ratio})`;
+            }
+
+            // 2. Toggle .is-scrolled state on body for smooth background & title transformation
+            if (scrollY > 35) {
+                document.body.classList.add('is-scrolled');
+            } else {
+                document.body.classList.remove('is-scrolled');
+            }
+
+            scrollTicking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!scrollTicking) {
+                window.requestAnimationFrame(updateScrollVisuals);
+                scrollTicking = true;
+            }
+        }, { passive: true });
+
+        updateScrollVisuals();
     }
 
     // =========================================================================
@@ -1840,6 +1958,7 @@
     window.addEventListener('DOMContentLoaded', () => {
         lucide.createIcons();
         setupEventListeners();
+        setupScrollReactor();
         initDatabase();
     });
 </script>
