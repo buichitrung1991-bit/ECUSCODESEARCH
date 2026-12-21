@@ -462,6 +462,20 @@
             color: var(--primary);
         }
 
+        /* Shown only while the ~43,000-record index is still being built in the background
+           (see initDatabase's batched loop) -- prevents searching a partially-indexed
+           database and guarantees results are always either complete or not shown yet. */
+        .search-input:disabled {
+            background: var(--bg-subtle);
+            color: var(--text-muted);
+            cursor: wait;
+            opacity: 0.75;
+        }
+
+        .tabs-container[style*="pointer-events: none"] .tab-btn {
+            cursor: wait;
+        }
+
         .search-actions-right {
             position: absolute;
             right: 1rem;
@@ -771,7 +785,9 @@
             font-family: var(--font-mono);
             font-size: 0.65rem;
             font-weight: 600;
-            color: var(--text-subtle);
+            /* was var(--text-subtle) (#94a3b8), ~2.45:1 on --bg-page — fails WCAG AA (4.5:1).
+               --text-secondary (#334155) measures ~9.9:1 on --bg-page. */
+            color: var(--text-secondary);
             border: 1px solid var(--border-color);
             background: var(--bg-page);
             border-radius: 3px;
@@ -1278,26 +1294,47 @@
     };
 
     // Vietnamese Tone Removal Function
+    // Optimized: single-pass character-map lookup instead of 24 sequential regex scans
+    // over the whole string each. Output is identical to the original 24-rule version;
+    // the trailing NFD-strip pass is kept as a safety net for any character not in the map.
+    const VN_TONE_MAP = (() => {
+        const groups = [
+            ['àáạảãâầấậẩẫăằắặẳẵ', 'a'], ['ÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴ', 'A'],
+            ['èéẹẻẽêềếệểễ', 'e'],       ['ÈÉẸẺẼÊỀẾỆỂỄ', 'E'],
+            ['ìíịỉĩ', 'i'],             ['ÌÍỊỈĨ', 'I'],
+            ['òóọỏõôồốộổỗơờớợởỡ', 'o'], ['ÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠ', 'O'],
+            ['ùúụủũưừứựửữ', 'u'],       ['ÙÚỤỦŨƯỪỨỰỬỮ', 'U'],
+            ['ỳýỵỷỹ', 'y'],             ['ỲÝỴỶỸ', 'Y'],
+            ['đ', 'd'],                 ['Đ', 'D'],
+        ];
+        const map = Object.create(null);
+        for (const [chars, base] of groups) {
+            for (const ch of chars) map[ch] = base;
+        }
+        return map;
+    })();
+
     function removeVietnameseTones(str) {
         if (!str) return '';
-        str = str.replace(/à|á|ạ|ả|ã|â|ầ|ấ|ậ|ẩ|ẫ|ă|ằ|ắ|ặ|ẳ|ẵ/g, "a");
-        str = str.replace(/è|é|ẹ|ẻ|ẽ|ê|ề|ế|ệ|ể|ễ/g, "e");
-        str = str.replace(/ì|í|ị|ỉ|ĩ/g, "i");
-        str = str.replace(/ò|ó|ọ|ỏ|õ|ô|ồ|ố|ộ|ổ|ỗ|ơ|ờ|ớ|ợ|ở|ỡ/g, "o");
-        str = str.replace(/ù|ú|ụ|ủ|ũ|ư|ừ|ứ|ự|ử|ữ/g, "u");
-        str = str.replace(/ỳ|ý|ỵ|ỷ|ỹ/g, "y");
-        str = str.replace(/đ/g, "d");
-        str = str.replace(/À|Á|Ạ|Ả|Ã|Â|Ầ|Ấ|Ậ|Ẩ|Ẫ|Ă|Ằ|Ắ|Ặ|Ẳ|Ẵ/g, "A");
-        str = str.replace(/È|É|Ẹ|Ẻ|Ẽ|Ê|Ề|Ế|Ệ|Ể|Ễ/g, "E");
-        str = str.replace(/Ì|Í|Ị|Ỉ|Ĩ/g, "I");
-        str = str.replace(/Ò|Ó|Ọ|Ỏ|Õ|Ô|Ồ|Ố|Ộ|Ổ|Ỗ|Ơ|Ờ|Ớ|Ợ|Ở|Ỡ/g, "O");
-        str = str.replace(/Ù|Ú|Ụ|Ủ|U|Ư|Ừ|Ứ|Ự|Ử|Ữ/g, "U");
-        str = str.replace(/Ỳ|Ý|Ỵ|Ỷ|Ỹ/g, "Y");
-        str = str.replace(/Đ/g, "D");
-        return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        let out = '';
+        for (let i = 0; i < str.length; i++) {
+            const ch = str[i];
+            out += VN_TONE_MAP[ch] || ch;
+        }
+        return out.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     }
 
     // Initialize Database
+    // Indexing ~43,000 records (data.js) used to run as one unbroken synchronous loop,
+    // which is what actually froze the browser tab while loading -- not the file size
+    // itself. This version processes the same records in fixed-size batches, yielding to
+    // the main thread between batches so the page stays responsive (scrollable, repaints)
+    // during load. Search input and category tabs are disabled until every batch has run,
+    // so a keystroke or tab click mid-load can never search a partially-indexed database
+    // and silently return incomplete results -- indexing is chunked, but from the user's
+    // point of view it is still all-or-nothing.
+    const INDEX_BATCH_SIZE = 3000;
+
     function initDatabase() {
         if (typeof LOCATION_DATABASE === 'undefined') {
             setTimeout(initDatabase, 50);
@@ -1315,47 +1352,103 @@
             ma_phan_loai_giay_phep: 0
         };
 
-        for (let key in LOCATION_DATABASE) {
-            const list = LOCATION_DATABASE[key];
-            counts[key] = list.length;
-            counts.all += list.length;
-            
-            list.forEach(item => {
+        const queue = [];
+        for (const key in LOCATION_DATABASE) {
+            for (const item of LOCATION_DATABASE[key]) {
+                queue.push([key, item]);
+            }
+        }
+        const total = queue.length;
+        let processed = 0;
+
+        const searchInputEl = document.getElementById('search-input');
+        const tabsContainerEl = document.getElementById('tabs-container');
+        const renderingCountEl = document.getElementById('stats-rendering-count');
+        const originalPlaceholder = searchInputEl ? searchInputEl.placeholder : '';
+
+        if (searchInputEl) {
+            searchInputEl.disabled = true;
+            searchInputEl.placeholder = 'Đang tải dữ liệu, vui lòng đợi...';
+        }
+        if (tabsContainerEl) {
+            tabsContainerEl.style.pointerEvents = 'none';
+            tabsContainerEl.style.opacity = '0.6';
+        }
+
+        function processBatch() {
+            const end = Math.min(processed + INDEX_BATCH_SIZE, total);
+            for (let i = processed; i < end; i++) {
+                const key = queue[i][0];
+                const item = queue[i][1];
+
                 item.cleanName = removeVietnameseTones(item.name).toLowerCase();
                 item.cleanCode = removeVietnameseTones(item.code).toLowerCase();
-                
+
                 let extraSearchText = '';
                 if (item.cuc) extraSearchText += ' ' + removeVietnameseTones(item.cuc).toLowerCase();
+                if (item.haiquan_quanly) extraSearchText += ' ' + removeVietnameseTones(item.haiquan_quanly).toLowerCase();
+                if (item.diadiem) extraSearchText += ' ' + removeVietnameseTones(item.diadiem).toLowerCase();
                 if (item.address) extraSearchText += ' ' + removeVietnameseTones(item.address).toLowerCase();
                 if (item.country) extraSearchText += ' ' + removeVietnameseTones(item.country).toLowerCase();
                 if (item.ten_thuong_goi) extraSearchText += ' ' + removeVietnameseTones(item.ten_thuong_goi).toLowerCase();
                 if (item.doc_no) extraSearchText += ' ' + removeVietnameseTones(item.doc_no).toLowerCase();
                 item.cleanExtra = extraSearchText;
-                
+
                 item.categoryKey = key;
-                
+                counts[key]++;
+                counts.all++;
+
                 RECORDS_BY_CAT.all.push(item);
                 RECORDS_BY_CAT[key].push(item);
-            });
+            }
+            processed = end;
+
+            if (renderingCountEl) {
+                const pct = total > 0 ? Math.round((processed / total) * 100) : 100;
+                renderingCountEl.innerText = `Đang tải dữ liệu... ${pct}% (${processed.toLocaleString()}/${total.toLocaleString()})`;
+            }
+
+            if (processed < total) {
+                setTimeout(processBatch, 0);
+            } else {
+                finishIndexing();
+            }
         }
 
-        // Set Tab Counters
-        document.getElementById('badge-all').innerText = counts.all.toLocaleString();
-        document.getElementById('badge-domestic').innerText = counts.cang_icd_noi_dia.toLocaleString();
-        document.getElementById('badge-foreign').innerText = counts.cang_nuoc_ngoai.toLocaleString();
-        document.getElementById('badge-border').innerText = counts.cua_khau_duong_bo.toLocaleString();
-        document.getElementById('badge-storage').innerText = counts.dia_diem_luu_kho.toLocaleString();
-        document.getElementById('badge-staging').innerText = counts.dia_diem_tap_ket.toLocaleString();
-        document.getElementById('badge-regulation').innerText = counts.van_ban_phap_quy.toLocaleString();
-        document.getElementById('badge-license').innerText = counts.ma_phan_loai_giay_phep.toLocaleString();
+        function finishIndexing() {
+            // Set Tab Counters
+            document.getElementById('badge-all').innerText = counts.all.toLocaleString();
+            document.getElementById('badge-domestic').innerText = counts.cang_icd_noi_dia.toLocaleString();
+            document.getElementById('badge-foreign').innerText = counts.cang_nuoc_ngoai.toLocaleString();
+            document.getElementById('badge-border').innerText = counts.cua_khau_duong_bo.toLocaleString();
+            document.getElementById('badge-storage').innerText = counts.dia_diem_luu_kho.toLocaleString();
+            document.getElementById('badge-staging').innerText = counts.dia_diem_tap_ket.toLocaleString();
+            document.getElementById('badge-regulation').innerText = counts.van_ban_phap_quy.toLocaleString();
+            document.getElementById('badge-license').innerText = counts.ma_phan_loai_giay_phep.toLocaleString();
 
-        // Switch from Skeleton to Real Table
-        document.getElementById('skeleton-loader').style.display = 'none';
-        document.getElementById('results-table').style.display = 'table';
+            // Switch from Skeleton to Real Table
+            document.getElementById('skeleton-loader').style.display = 'none';
+            document.getElementById('results-table').style.display = 'table';
 
-        currentFilteredRecords = RECORDS_BY_CAT.all;
-        renderRecords(true);
-        loadRecentHistory();
+            if (searchInputEl) {
+                searchInputEl.disabled = false;
+                searchInputEl.placeholder = originalPlaceholder;
+            }
+            if (tabsContainerEl) {
+                tabsContainerEl.style.pointerEvents = '';
+                tabsContainerEl.style.opacity = '';
+            }
+
+            currentFilteredRecords = RECORDS_BY_CAT.all;
+            renderRecords(true);
+            loadRecentHistory();
+        }
+
+        if (total === 0) {
+            finishIndexing();
+        } else {
+            processBatch();
+        }
     }
 
     // Highlighting Match Helper
@@ -1529,11 +1622,18 @@
             const detailDiv = document.createElement('div');
             detailDiv.className = 'location-meta-grid';
             
-            if (item.cuc) {
+            if (item.cuc || item.haiquan_quanly) {
+                let metaHtml = '';
+                if (item.cuc) {
+                    metaHtml += `<span>Chi cục: <strong>${getHighlightedHTML(item.cuc, searchQuery)}</strong></span>`;
+                }
+                if (item.haiquan_quanly) {
+                    metaHtml += `${item.cuc ? ' • ' : ''}<span>Đơn vị quản lý: <strong>${getHighlightedHTML(item.haiquan_quanly, searchQuery)}</strong></span>`;
+                }
                 detailDiv.innerHTML += `
                     <div class="meta-line">
                         ${SVG_ICONS.shieldCheck}
-                        <span>Chi cục Hải quan: <strong>${getHighlightedHTML(item.cuc, searchQuery)}</strong></span>
+                        <div>${metaHtml}</div>
                     </div>
                 `;
             }
@@ -1806,15 +1906,42 @@
 
     function clearKeyboardSelection() {
         selectedKeyboardRowIndex = -1;
-        document.querySelectorAll('.row-keyboard-active').forEach(r => r.classList.remove('row-keyboard-active'));
+        document.querySelectorAll('.row-keyboard-active').forEach(r => {
+            r.classList.remove('row-keyboard-active');
+            r.removeAttribute('aria-current');
+        });
+        const searchInputEl = document.getElementById('search-input');
+        if (searchInputEl) searchInputEl.removeAttribute('aria-activedescendant');
     }
 
+    // Screen readers never see the row-keyboard-active CSS class (it's a visual-only
+    // affordance), so arrow-key navigation was previously silent for Sam-persona users.
+    // aria-current + a live-region announcement fix that without restructuring the
+    // table into a grid/listbox widget.
     function updateKeyboardActiveRow(rows) {
-        rows.forEach(r => r.classList.remove('row-keyboard-active'));
+        rows.forEach(r => {
+            r.classList.remove('row-keyboard-active');
+            r.removeAttribute('aria-current');
+        });
+        const searchInputEl = document.getElementById('search-input');
         if (selectedKeyboardRowIndex >= 0 && selectedKeyboardRowIndex < rows.length) {
             const activeRow = rows[selectedKeyboardRowIndex];
             activeRow.classList.add('row-keyboard-active');
+            activeRow.setAttribute('aria-current', 'true');
             activeRow.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+
+            if (!activeRow.id) activeRow.id = 'result-row-' + activeRow.getAttribute('data-index');
+            if (searchInputEl) searchInputEl.setAttribute('aria-activedescendant', activeRow.id);
+
+            const announcer = document.getElementById('a11y-announcer');
+            if (announcer) {
+                const code = activeRow.getAttribute('data-code') || '';
+                const nameCell = activeRow.children[2];
+                const name = nameCell ? nameCell.innerText.split('\n')[0].trim() : '';
+                announcer.innerText = `Đã chọn dòng: ${code}${name ? ' - ' + name : ''}`;
+            }
+        } else if (searchInputEl) {
+            searchInputEl.removeAttribute('aria-activedescendant');
         }
     }
 
@@ -1907,18 +2034,25 @@
                         </div>
                     `;
                     container.appendChild(footer);
+                    rewireFooterObserver();
                 }
             }
         }
 
         // 3. MutationObserver Real-Time DOM Trap
-        let observer;
+        // Scoped to just the two small regions that actually hold the credit elements
+        // (instead of the previous document.body/subtree:true/attributes:true observer),
+        // so typing in the search box — which rewrites up to 100 result rows per
+        // keystroke — no longer generates mutation records this guardian has to inspect.
+        // No recurring setInterval heartbeat: healing now runs only when a real DOM
+        // mutation is reported for these regions.
+        let headerObserver, containerObserver, footerObserver;
         try {
-            observer = new MutationObserver(function(mutations) {
+            const onPossibleTamper = (mutations) => {
                 let needsHealing = false;
-                for (let mutation of mutations) {
+                for (const mutation of mutations) {
                     if (mutation.type === 'childList') {
-                        for (let node of mutation.removedNodes) {
+                        for (const node of mutation.removedNodes) {
                             if (node.id === 'trungbui-header-badge' || node.id === 'trungbui-footer' || (node.innerText && node.innerText.includes("TrungBui"))) {
                                 needsHealing = true;
                                 break;
@@ -1930,22 +2064,43 @@
                             break;
                         }
                     }
+                    if (needsHealing) break;
                 }
-                if (needsHealing) {
-                    ensureAuthorElements();
-                }
-            });
+                if (needsHealing) ensureAuthorElements();
+            };
+            headerObserver = new MutationObserver(onPossibleTamper);
+            containerObserver = new MutationObserver(onPossibleTamper);
+            footerObserver = new MutationObserver(onPossibleTamper);
         } catch(e) {}
 
-        // 4. Start Observer and Recurring Heartbeat
+        // Re-attach footerObserver to whatever the current footer node is
+        // (it gets fully removed/recreated by ensureAuthorElements when healing).
+        function rewireFooterObserver() {
+            if (!footerObserver) return;
+            footerObserver.disconnect();
+            const footer = document.getElementById('trungbui-footer');
+            if (footer) {
+                footerObserver.observe(footer, { attributes: true, attributeFilter: ['style', 'class'] });
+            }
+        }
+
+        // 4. Start Observers (scoped, event-driven — no polling)
         window.addEventListener('DOMContentLoaded', () => {
             ensureAuthorElements();
-            if (observer && document.body) {
-                observer.observe(document.body, { childList: true, subtree: true, attributes: true });
+
+            const headerP = document.querySelector('.brand-title p');
+            if (headerObserver && headerP) {
+                headerObserver.observe(headerP, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'class'] });
             }
-            
-            // Heartbeat Guard (Restores remark every 800ms if tampered)
-            setInterval(ensureAuthorElements, 800);
+
+            const container = document.querySelector('.container');
+            if (containerObserver && container) {
+                // subtree:false — only catches the footer being added/removed as a
+                // direct child of .container, not the deep result-table re-renders.
+                containerObserver.observe(container, { childList: true, subtree: false });
+            }
+
+            rewireFooterObserver();
         });
 
         // 5. Freeze guardian configuration
@@ -1955,11 +2110,25 @@
     })();
 
     // App Boot
+    // Each step below runs isolated in its own try/catch. Previously lucide.createIcons()
+    // ran first with nothing catching it — if the Lucide CDN (unpkg.com) was unreachable
+    // (offline use, corporate proxy, blocked CDN), that line threw an uncaught
+    // ReferenceError which silently aborted setupEventListeners(), setupScrollReactor()
+    // AND initDatabase() too. The whole tool — including search — went dead just because
+    // a decorative icon library failed to load over the network. Isolating each step means
+    // a missing icon set no longer takes search down with it.
     window.addEventListener('DOMContentLoaded', () => {
-        lucide.createIcons();
-        setupEventListeners();
-        setupScrollReactor();
-        initDatabase();
+        try {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            } else {
+                console.warn('Lucide icons (unpkg.com) không tải được — icon sẽ trống, các chức năng khác (tìm kiếm, dữ liệu) vẫn hoạt động bình thường.');
+            }
+        } catch (e) { console.warn('Lỗi khởi tạo icon Lucide:', e); }
+
+        try { setupEventListeners(); } catch (e) { console.error('Lỗi khởi tạo sự kiện thao tác:', e); }
+        try { setupScrollReactor(); } catch (e) { console.error('Lỗi khởi tạo hiệu ứng cuộn trang:', e); }
+        try { initDatabase(); } catch (e) { console.error('Lỗi khởi tạo cơ sở dữ liệu:', e); }
     });
 </script>
 </body>
