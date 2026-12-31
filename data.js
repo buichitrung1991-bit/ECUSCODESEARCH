@@ -119737,12 +119737,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng khu vực 1 (03CC - chấm dứt từ 01/01/2027)"
     },
     {
-      "code": "03EEC14",
+      "code": "03EEC42",
       "name": "CFS KHAI MINH GREEN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty TNHH Khải Minh Green",
       "address": "nhà kho A1 và nhà kho A3 tại Lô CN1L, Khu công nghiệp Deep C - 2B, thuộc Khu Kinh tế Đình Vũ – Cát Hải, Phường Đông Hải 2, Quận Hải An, Thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCC14) - CV 12457/HQKV3-NVHQ] | CV 737/GSQL-NV5 ngày 18/6/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCC14; Mã cảng/kho: VNVF5; MST: 0202278784) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 737/GSQL-NV5 ngày 18/6/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -119857,12 +119857,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng khu vực 1 (03CC - chấm dứt từ 01/01/2027)"
     },
     {
-      "code": "03TGS13",
+      "code": "03TGS51",
       "name": "KHO BAI HOANG DIEU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho bãi Hoàng Diệu - Cty CP Cảng Hải Phòng - chi nhánh Cảng Hoàng Diệu",
       "address": "Khu vực Cảng Chính, Số 3 Lê Thánh Tông, Q Ngô Quyền, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS01) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS01; Mã cảng/kho: VNHDI; MST: 0201712790) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -119882,18 +119882,18 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho bãi Tân cảng - Cty CP Cảng Hải Phòng - chi nhánh Cảng Tân Vũ",
       "address": "Khu vực Tân Cảng Đình Vũ, Phường Đông Hải 2, Q Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS03) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS03; Mã cảng/kho: VNHPN; MST: 0200236845) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "TÂN VŨ",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGS05",
+      "code": "03TGS52",
       "name": "CTY TS HA LONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cảng cá Hạ Long - CN Cty TNHH MTV Thuỷ sản Hạ Long",
       "address": "Số 1 Lê Thánh Tông, Ngô Quyền, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS05) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS05; Mã cảng/kho: VNHAL; MST: 0201167489-001) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "CẢNG CÁ HẠ LONG",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
@@ -119904,7 +119904,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho Vật Cách; 6 Cầu cảng - Cty CP Cảng Vật Cách",
       "address": "Trong khu vực Cảng Vật Cách",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS06) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS06; Mã cảng/kho: VNVAC; MST: 0200472257) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "VẬT CÁCH",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
@@ -119925,7 +119925,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho xăng dầu Thượng lý; Cầu cảng - Cty xăng dầu khu vực 3",
       "address": "Số 1 Sở Dầu, Hồng Bàng, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS08) - CV 12457/HQKV3-NVHQ] | Cập nhật đc theo CV 11/GSQL-TH ngày 03/01/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS08; Mã cảng/kho: VNTLY; MST: 0200120833) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cập nhật đc theo CV 11/GSQL-TH ngày 03/01/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -119940,12 +119940,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng khu vực 1 (03CC - chấm dứt từ 01/01/2027)"
     },
     {
-      "code": "03TGS10",
+      "code": "03TGS50",
       "name": "CTY THANG LONG GAS",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "cảng Thăng Long GAS - Cty TNHH khí hoá lỏng Thăng",
       "address": "Km 5, Quốc lộ 5, Đường Hùng Vương, Quận Hồng Bàng, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS10) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS10; Mã cảng/kho: VNTHS; MST: 0200109734) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -119985,17 +119985,17 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "cảng đóng tàu Nam Triệu - Cty TNHH MTV TCty công nghiệp tàu thuỷ Nam Triệu",
       "address": "Tam Hưng, H Thuỷ Nguyên, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS14) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS14; Mã cảng/kho: VNNAU; MST: 0200158227) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGS15",
+      "code": "03TGS55",
       "name": "DONG TAU PHA RUNG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho thiết bị; trung tâm; kim khí; hiên liệu; - Cty TNHH MTV Đóng tàu Phà Rừng",
       "address": "Thị trấn Minh Đức, H Thuỷ Nguyên, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS15) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS15; Mã cảng/kho: VNPRU; MST: 0200895460) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -120005,7 +120005,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần HPH Logistics",
       "address": "KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS16) - CV 12457/HQKV3-NVHQ] | CV GSQL ngày 31-5-2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS16; Mã cảng/kho: VNHPL; MST: 0201743894) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV GSQL ngày 31-5-2018",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "BÃI HPH",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
@@ -120016,48 +120016,48 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Hechun Logistic",
       "address": "Cảng Tân Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS18) - CV 12457/HQKV3-NVHQ] | cấp theo CV 1119/GQ5 ngày 6/7/2020",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS18; Mã cảng/kho: VNVO1; MST: 0201906059) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | cấp theo CV 1119/GQ5 ngày 6/7/2020",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "BÃI HECHUN",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03CCW02",
-      "name": "KNQ THAI BINH DUONG",
+      "code": "03EEW19",
+      "name": "CT TNHH ONG THEP 190",
       "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho ngoại quan - Công ty Cổ phần đối tác Thái Bình Dương",
-      "address": "Lô CN2.10 KNC Minh Phương , Đình Vũ, P. Đông Hải, Q. Hải An, TP. Hải Phòng",
-      "notes": "[Chờ CV chính thức — Slide hội nghị ghi CT TNHH ONG THEP 190: 03CCW02 → 03EEW03] | [Lưu ý: Đơn vị 03CC chấm dứt từ 01/01/2027 theo QĐ 2052/QĐ-CHQ & CV 12457/HQKV3-NVHQ → địa bàn chuyển về 03TG / 03EE] | CV GSQL/GQ5 ngày 04/06/2018",
-      "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng khu vực 1 (03CC - chấm dứt từ 01/01/2027)"
-    },
-    {
-      "code": "03EEW07",
-      "name": "KNQ CTY TNHH VU HAI",
-      "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho ngoại quan - Công ty TNHH Vũ Hải",
-      "address": "Lô KB 2.13, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW05) - CV 12457/HQKV3-NVHQ] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
+      "diadiem": "Kho ngoại quan - Công ty TNHH Ống thép 190",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW02; Mã cảng/kho: VNNLBL; MST: 0201658984) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV GSQL/GQ5 ngày 04/06/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW10",
+      "code": "03EEW15",
+      "name": "KNQ CTY TNHH VU HAI",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - Công ty TNHH Thương mại và Kho vận Phú Hải (KNQ Công ty TNHH Vũ Hải)",
+      "address": "Lô KB 2.13, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW05; Mã cảng/kho: VNNKXL; MST: 5700501307) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
+    },
+    {
+      "code": "03TGW27",
       "name": "KNQ XD PT DONG HAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Xây dựng và phát triển Đông Hải",
       "address": "3-5 đường K9, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW06) - CV 12457/HQKV3-NVHQ] | cấp theo CV 1995/GQ5 19/11/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW06; Mã cảng/kho: VNNLRL; MST: 0200425401) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | cấp theo CV 1995/GQ5 19/11/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EEW09",
+      "code": "03EEW20",
       "name": "KNQ MAERSK LOGISTICS",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Maersk Logistics & Service Việt Nam",
       "address": "Lô 01, kho số A-01, Lô CN8-1A, khu phi thuế quan và KCN Nam Đình Vũ (khu 1) thuộc khu kinh tế Nam Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, TP Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW09) - CV 12457/HQKV3-NVHQ] | CV 397/GQ5 ngày 09/4/2024",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW09; Mã cảng/kho: VNVAS; MST: 0313935315) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 397/GQ5 ngày 09/4/2024",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -120067,7 +120067,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty Logistics - Tổng công ty Bưu điện Việt Nam (Hải Phòng)",
       "address": "Trung tâm khai thác vận chuyển khu vực Đông Bắc Bộ (địa chỉ: Lô đất số CN4.3B, Khu công nghiệp Đình Vũ, phường Đông Hải 2, quận Hải An, thành phố Hải Phòng)",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW10) - CV 12457/HQKV3-NVHQ] | CV 722/GSQL-NV5 ngày 17/6/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW10; Mã cảng/kho: VNVF2; MST: 0109858420) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 722/GSQL-NV5 ngày 17/6/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -120077,7 +120077,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Maersk Logistics & Services",
       "address": "Lô CN16-01, Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (khu I), phường Đông Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW12) - CV 12457/HQKV3-NVHQ] | CV 404/GSQL-NV5 ngày 13/3/2026",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW12; Mã cảng/kho: VNVK2; MST: 0313935315) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 404/GSQL-NV5 ngày 13/3/2026",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -122042,53 +122042,53 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Hà Nam / Thái Bình"
     },
     {
-      "code": "03TGA01",
+      "code": "03TGA08",
       "name": "KXD HAILINH HAIPHONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho xăng dầu - Công ty TNHH MTV Dầu khí Hải Linh Hải Phòng",
       "address": "Đầm Mắm, khu Hạ Đoan 2, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEA01) - CV 12457/HQKV3-NVHQ] | Cv 1424/GSQL-TH ngày 17/8/2017",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEA01; Mã cảng/kho: VNHLH; MST: 0200902090) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cv 1424/GSQL-TH ngày 17/8/2017",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC01",
+      "code": "03TGC32",
       "name": "VAN TAI DUYEN HAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "CFS Tasaco - Cty TNHH vận tải Duyên Hải",
       "address": "Phường Đông Hải, quận Hải An, TP.Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC01) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC01; Mã cảng/kho: VNFAV; MST: 0200183294) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "TASA DUYÊN HẢI",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC07",
+      "code": "03TGC31",
       "name": "CFS VAN TAI PHIA BAC",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "KHO CFS - Công ty TNHH Đại lý vận tải quốc tế phía Bắc",
       "address": "Km105, Đông Hải, Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC02) - CV 12457/HQKV3-NVHQ] | ĐIỀU CHỈNH TT 2162/GSQL-NV5 ngày 19/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC02; Mã cảng/kho: VNFAU; MST: 0202226899) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | ĐIỀU CHỈNH TT 2162/GSQL-NV5 ngày 19/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC03",
+      "code": "03TGC33",
       "name": "VAN TAI- THUE TAU HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "CFS Viet fracht - CN Cty vận tải và thuê tàu tại Hải Phòng",
       "address": "Đông Hải, Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC03) - CV 12457/HQKV3-NVHQ] | QĐ Công nhận 67/QĐ-TCHQ 18/01/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC03; Mã cảng/kho: VNFAW; MST: 0201865444) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ Công nhận 67/QĐ-TCHQ 18/01/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC04",
+      "code": "03TGC34",
       "name": "TIEP VAN NAM PHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "CFS Nam Phát - Cty TNHH tiếp vận Nam Phát",
       "address": "Km 103 đường bao Nguyễn Bỉnh Khiêm, Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC04) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC04; Mã cảng/kho: VNFAS; MST: 0200822416) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122103,12 +122103,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
     {
-      "code": "03EEC06",
+      "code": "03EEC44",
       "name": "INLACO LOGISTIC",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - CN Cty hợp tác lao động với nước ngoài phía Nam (Inlaco logistic)",
       "address": "126 đường Chùa Vẽ, Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC06) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC06; Mã cảng/kho: VNFBH; MST: 0200767765) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "SAO Á",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
@@ -122119,7 +122119,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Pan Hải An",
       "address": "Công nghiệp Nam Đình Vũ, KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Giữ nguyên mã từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 28/GSQL-GQ5 ngày 06/01/2020",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 3 (03CE) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 28/GSQL-GQ5 ngày 06/01/2020",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "PAN HẢI AN",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
@@ -122140,7 +122140,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty TNHH Cảng Hải An",
       "address": "Km 2 đường Đình Vũ, P. Đông Hải 2, Q. Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC19) - CV 12457/HQKV3-NVHQ] | CV 1307/GQ5 ngày 13/7/2021",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC19; Mã cảng/kho: VNFEM; MST: 0201126468) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1307/GQ5 ngày 13/7/2021",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122160,17 +122160,17 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty cổ phần cảng Mipec",
       "address": "Bán đảo Đình Vũ, khu kinh tế Đình Vũ- Cát Hải, phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC21) - CV 12457/HQKV3-NVHQ] | CV 37/GQ5 ngày 09/01/2024",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC21; Mã cảng/kho: VNV97; MST: 0201641148) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 37/GQ5 ngày 09/01/2024",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03EEC22",
+      "code": "03EEC41",
       "name": "CFS ICD NAM DINH VU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty Cổ phần ICD Nam Đình Vũ",
       "address": "Cảng cạn Nam Đình Vũ, địa chỉ: Km 9, đường 356, phường Đông Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC22) - CV 12457/HQKV3-NVHQ] | CV 2045/GSQL-NV5 NGÀY 05/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC22; Mã cảng/kho: VNVH7; MST: 0109200092) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2045/GSQL-NV5 NGÀY 05/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -122180,17 +122180,17 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Đại lý vận tải quốc tế phía Bắc",
       "address": "Số 1330 đường Nguyễn Bỉnh Khiêm, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC23) - CV 12457/HQKV3-NVHQ] | CẤP MỚI 2162/GSQL-NV5 ngày 19/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC23; Mã cảng/kho: VNVI2; MST: 0202226899) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CẤP MỚI 2162/GSQL-NV5 ngày 19/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EEC24",
+      "code": "03EEC45",
       "name": "THUONG MAI MOTACHI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty Cổ phần Đầu tư xây dựng và Thương mại Motachi",
       "address": "Km9, đường 356, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC24) - CV 12457/HQKV3-NVHQ] | 152/GSQL-NV5 NGÀY 27/01/2026",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC24; Mã cảng/kho: VNVI7; MST: 0101980845) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | 152/GSQL-NV5 NGÀY 27/01/2026",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -122210,7 +122210,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty Cổ phần ICD Nam Đình Vũ",
       "address": "Cảng cạn Nam Đình Vũ, địa chỉ: Km 9, đường 356, phường Đông Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEI01) - CV 12457/HQKV3-NVHQ] | CẤP MỚI 2045/GSQL-NV5 NGÀY 05/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEI01; Mã cảng/kho: VNVI3; MST: 0109200092) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CẤP MỚI 2045/GSQL-NV5 NGÀY 05/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -122235,12 +122235,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
     {
-      "code": "03TGS07",
+      "code": "03TGS54",
       "name": "CTY CANG HAI AN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Cảng Hải An",
       "address": "Cảng Hải An",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES01) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES01; Mã cảng/kho: VNHIA; MST: 0103818809) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "HẢI AN",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
@@ -122251,7 +122251,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho Chùa Vẽ - Cty CP Cảng Hải Phòng - chi nhánh Cảng Chùa Vẽ",
       "address": "Cảng Chùa Vẽ",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES02) - CV 12457/HQKV3-NVHQ] | QĐ chấm dứt 218/QĐ-TCHQ ngày 24/02/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES02; Mã cảng/kho: VNCVE; MST: 0200236845) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ chấm dứt 218/QĐ-TCHQ ngày 24/02/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122261,7 +122261,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH khí hóa lỏng Thăng Long",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES03) - CV 12457/HQKV3-NVHQ] | CV 953/GSQL-TH ngày 07/8/2024",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES03; Mã cảng/kho: VNGAS; MST: 0200109734) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 953/GSQL-TH ngày 07/8/2024",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122271,7 +122271,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cầu cảng xăng dầu Petec - Cty TNHH thương mại kỹ thuật và đầu tư Petec",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES04) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES04; Mã cảng/kho: VNPTH; MST: 0300649476-003) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122291,7 +122291,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cầu cảng kho K99 - Cục xăng dầu - Tổng cục Hậu cần",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES06) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES06; Mã cảng/kho: VNKNN; MST: 0100108688-024) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122301,7 +122301,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cầu cảng dầu khí Hải Linh - Cty TNHH MTV dầu khí Hải Linh HP",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES08) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES08; Mã cảng/kho: VNHLH; MST: 0200902090) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122322,17 +122322,17 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho xăng dầu PETEC Hải Phòng",
       "address": "Khu Hạ Đoan 2, đường xuyên đảo Đình Vũ, phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES12) - CV 12457/HQKV3-NVHQ] | mở lại theo 2879/QĐ-TCHQ ngày 21/12/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES12; Mã cảng/kho: VNPTH; MST: 0300649476-003) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo 2879/QĐ-TCHQ ngày 21/12/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EES14",
+      "code": "03EES31",
       "name": "CTY CP CANG MIPEC",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cảng MPC Port - Công ty CP Cảng Mipec",
       "address": "Phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES14) - CV 12457/HQKV3-NVHQ] | CV 7676/HQHP-GSQL ngày 18/6/2020",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES14; Mã cảng/kho: VNMPC; MST: 0201641148) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 7676/HQHP-GSQL ngày 18/6/2020",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "MIPEC",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
@@ -122343,7 +122343,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Một thành viên Tâm Cảng Hải Phòng",
       "address": "Lô KB4-01+KB4-02, KCN Nam Đình Vũ 1, Phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES16) - CV 12457/HQKV3-NVHQ] | CV 1711/GQ5 ngày 17/11/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES16; Mã cảng/kho: VNV47; MST: 0201964519) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1711/GQ5 ngày 17/11/2022",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "ICD TÂM CẢNG",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
@@ -122354,7 +122354,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP cảng VIMC Đình Vũ",
       "address": "KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES17) - CV 12457/HQKV3-NVHQ] | CV 8776/HQHP-GSQL ngày 12/9/2023",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES17; Mã cảng/kho: VNVDV; MST: 0201190939) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8776/HQHP-GSQL ngày 12/9/2023",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "CẢNG VIMC",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
@@ -122365,48 +122365,48 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH khai thác container Việt Nam - Vinabridge",
       "address": "Lô CN 3.2F, KCN Đình Vũ thuộc khu kinh tế Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, Tp Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES18) - CV 12457/HQKV3-NVHQ] | CV 1656/GSQL-GQ5 ngày 29/12/2023",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES18; Mã cảng/kho: VNV96; MST: 0200107511) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1656/GSQL-GQ5 ngày 29/12/2023",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "VINABRIDGE",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW05",
+      "code": "03TGW28",
       "name": "KNQ VT BIEN FALCON",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty cổ phần thương mại và vận tải biển FALCON",
       "address": "Lô đất 190 đường 356 phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW02) - CV 12457/HQKV3-NVHQ] | CV 1083/GSQL-GQ5 ngày 05/11/2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW02; Mã cảng/kho: VNNLML; MST: 0200807739) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1083/GSQL-GQ5 ngày 05/11/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03CEW03",
+      "code": "03TGW23",
       "name": "KNQ CTY VIETTRANS HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty CP giao nhận kho vận ngoại thương Hải Phòng (Viettrans Hải Phòng)",
       "address": "Bãi contrainer VNT logistics Hải Phòng, đường 365 Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Chờ CV chính thức mã mới — Slide hội nghị ghi 03EEW16, đang rà soát đầu mã 03TG] | [Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 1 (03TG) - CV 12457/HQKV3-NVHQ] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW03; Mã cảng/kho: VNNAAL; MST: 0200128737) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EEW06",
+      "code": "03EEW17",
       "name": "KNQ CTY KHO LANH DKP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty CP quản lý và khai thác kho lạnh DKP",
       "address": "Lô KB 2.11, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW05) - CV 12457/HQKV3-NVHQ] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW05; Mã cảng/kho: VNNKIL; MST: 0201802645) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW08",
+      "code": "03TGW25",
       "name": "KNQ VT BIEN FALCON 2",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan 2 - Công ty cổ phần thương mại và vận tải biển FALCON",
       "address": "Lô CN3.3D KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW06) - CV 12457/HQKV3-NVHQ] | theo CV 1216/GQ 5 ngày 22/7/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW06; Mã cảng/kho: VNNLGL; MST: 0200807739) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | theo CV 1216/GQ 5 ngày 22/7/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122416,7 +122416,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Pan Hải An",
       "address": "KCN Nam Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Giữ nguyên mã từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 1030/GSQLGQ5 ngày 23/6/2020",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 3 (03CE) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 1030/GSQLGQ5 ngày 23/6/2020",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
@@ -122426,7 +122426,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Honda Logicom (Việt Nam)",
       "address": "",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW09) - CV 12457/HQKV3-NVHQ] | CV 1578/GQ5 ngày 16/12/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW09; Mã cảng/kho: VNNRX; MST: 3701576703-004) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1578/GQ5 ngày 16/12/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -122436,27 +122436,27 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Quản lý chuỗi cung ứng quốc tế Jusda Việt Nam",
       "address": "Nhà kho B1, B2, B3, B4 Lô CN1N, KCN và dịch vụ Hàng hải (Deep C2B), khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW11) - CV 12457/HQKV3-NVHQ] | CV 1177/GQ5 ngày 19/9/2023",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW11; Mã cảng/kho: VNV83; MST: 2300328130) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1177/GQ5 ngày 19/9/2023",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03CEW12",
+      "code": "03EEW22",
       "name": "KNQ ICD NAM DINH VU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty Cổ phần ICD Nam Đình Vũ",
       "address": "Cảng cạn Nam Đình Vũ, địa chỉ: Km 9, đường 356, phường Đông Hải, TP. Hải Phòng",
-      "notes": "[Chờ CV chính thức mã mới — Slide hội nghị ghi 03CEW22 → 03EEW22] | [Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 2 (03EE) - CV 12457/HQKV3-NVHQ] | CV 2045/GSQL-NV5 NGÀY 05/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ theo CV 25992: 03CEW22 / Mã trước đó: 03CEW12; Mã cảng/kho: VNVH6; MST: 0109200092) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2045/GSQL-NV5 NGÀY 05/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGC08",
+      "code": "03TGC35",
       "name": "CONT. MINH THANH CFS",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm thu gom hàng lẻ CFS - Cty TNHH container Minh Thành",
       "address": "Đường đi Đình Vũ, P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC02) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC02; Mã cảng/kho: VNFAR; MST: 0200667880) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122471,22 +122471,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC09",
+      "code": "03TGC30",
       "name": "CFS CTY CP TD DT HTM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Cty cổ phần tập đoàn đầu tư HTM",
       "address": "Hải Thành, Dương Kinh, Hải Phòng`",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC04) - CV 12457/HQKV3-NVHQ] | đổi tên theo 1031/QĐ-TCHQ ngày 02/5/2024",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC04; Mã cảng/kho: VNNFY; MST: 0200504886) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | đổi tên theo 1031/QĐ-TCHQ ngày 02/5/2024",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC10",
+      "code": "03TGC36",
       "name": "CTY TIEP VAN SITC DV",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm thu gom hàng lẻ ở nội địa (CFS) - Cty TNHH tiếp vận SITC - Đình Vũ",
       "address": "Lô CN 3.3B, KCN Đình Vũ, phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC10) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC10; Mã cảng/kho: VNFDM; MST: 0201145622) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122511,15 +122511,26 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGC13",
+      "code": "03TGC37",
       "name": "CTY TNHH HA HUNG HAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Hà Hưng Hải",
       "address": "Khu B, khu dịch vụ cuối tuyến Đình Vũ, phường Nam Hải, quận Hải An, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC13) - CV 12457/HQKV3-NVHQ] | Cập nhật địa chỉ theo QĐ 108 25/01/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC13; Mã cảng/kho: VNHHH; MST: 0200903802) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cập nhật địa chỉ theo QĐ 108 25/01/2022",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "HÀ HƯNG HẢI",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03EEC14",
+      "name": "CTY CP TVAN DINH VU",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Công ty cổ phần tiếp vận Đình Vũ",
+      "address": "Khu vực Cảng Đình Vũ, P. Đông Hải 2, Q. Hải An, TP. Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho",
+      "ten_thuong_goi": "ĐÌNH VŨ LOG",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
       "code": "03EEC15",
@@ -122537,27 +122548,27 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty CP đầu tư VIDIFI Duyên Hải",
       "address": "Cuối tuyến đường Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC16) - CV 12457/HQKV3-NVHQ] | CV đến 2011/GSQL-GQ5 ngày 20/12/2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC16; Mã cảng/kho: VNFDY; MST: 0201086857) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2011/GSQL-GQ5 ngày 20/12/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC17",
+      "code": "03TGC38",
       "name": "CTY VIDIFI DUYEN HAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP đầu tư VIDIFI Duyên Hải",
       "address": "Cuối tuyến đường Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC17) - CV 12457/HQKV3-NVHQ] | CV đến 2035/GSQL-GQ5 ngày 26/12/2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC17; Mã cảng/kho: VNFDY; MST: 0200667880) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2035/GSQL-GQ5 ngày 26/12/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC18",
+      "code": "03TGC39",
       "name": "CTY TIEP VAN SITC DV",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra tập trung - Công ty TNHH Tiếp vận SITC - Đình Vũ",
       "address": "Lô đất CN3.3B, KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC18) - CV 12457/HQKV3-NVHQ] | QĐ 1747/QĐ-TCHQ ngày 13/6/2014",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC18; Mã cảng/kho: VNV63; MST: 0201145622) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ 1747/QĐ-TCHQ ngày 13/6/2014",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "SITC DV",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
@@ -122568,7 +122579,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra tập trung - Công ty TNHH Container Minh Thành",
       "address": "Số 189 Đình Vũ - Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC19) - CV 12457/HQKV3-NVHQ] | CV 7136/HQHP-GSQL ngày 5/6/2020",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC19; Mã cảng/kho: VNV02; MST: 0200667880) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 7136/HQHP-GSQL ngày 5/6/2020",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122588,7 +122599,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty Cổ phần Tân Cảng 128 - Hải Phòng",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC22) - CV 12457/HQKV3-NVHQ] | CV 1307/GQ5 ngày 13/7/2021",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC22; Mã cảng/kho: VNFEO; MST: 0200870931) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1307/GQ5 ngày 13/7/2021",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122603,12 +122614,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03CEC24",
+      "code": "03CEC40",
       "name": "CTY CANG HAI PHONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty Cổ phần cảng Hải Phòng",
       "address": "bến cảng số 3, số 4 khu bBến cảng Lạch Huyện thuộc cảng biển Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC24) - CV 12457/HQKV3-NVHQ] | CV 97/GSQL-GQ5 ngày 31/3/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC24; Mã cảng/kho: VNVE7/VNLHH; MST: 0202267038) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 97/GSQL-GQ5 ngày 31/3/2025",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "HTIT / TIL",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
@@ -122641,7 +122652,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH MEDLOG VIETNAM DEPOTS",
       "address": "Lô KB1.8 và Lô CN4.4, Khu công nghiệp Minh Phương Đình Vũ, thuộc Khu kinh tế Đình Vũ - Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC27) - CV 12457/HQKV3-NVHQ] | CẤP MỚI 2101/GSQL-NV5 ngày 12/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC27; Mã cảng/kho: VNVH10; MST: 0201272677) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CẤP MỚI 2101/GSQL-NV5 ngày 12/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "MEDLOG",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
@@ -122683,7 +122694,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cảng Tân Cảng-189 Hải Phòng - Cty CP Tân Cảng 189 Hải Phòng",
       "address": "P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES02) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES02; Mã cảng/kho: VNCTN; MST: 0201183522) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "TÂN CẢNG 189",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
@@ -122714,17 +122725,17 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cảng chuyên dùng xăng dầu 19/9 - Cty CP 19-9",
       "address": "P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES05) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES05; Mã cảng/kho: VNONN; MST: 0200656769) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03CES06",
+      "code": "03CES30",
       "name": "CANG LACH HUYEN HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho cảng Lạch Huyện - Công ty TNHH Cảng Container quốc tế Hải Phòng",
       "address": "Thị trấn Cát Hải, huyện Cát Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES06) - CV 12457/HQKV3-NVHQ] | CV 5843/HQHP-GSQL",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES06; Mã cảng/kho: VNCLH; MST: 0201222436) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 5843/HQHP-GSQL",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "TC-HICT",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
@@ -122740,12 +122751,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGS09",
+      "code": "03TGS53",
       "name": "CTY TAN CANG 128",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP Tân Cảng 128",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES09) - CV 12457/HQKV3-NVHQ] | CV 11906/HQHP-CNTT ngày 22/9/2020",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES09; Mã cảng/kho: VNTCE; MST: 0200145316) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 11906/HQHP-CNTT ngày 22/9/2020",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "TÂN CẢNG 128",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
@@ -122791,12 +122802,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03CES14",
+      "code": "03CES31",
       "name": "CONTAINER HATECO HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Cảng Container Quốc tế Hateco Hải Phòng",
       "address": "Khu bến cảng Lạch Huyện, khu kinh tế Đình Vũ - Cát Hải, thị trấn Cát Hải, huyện Cát Hải, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES14) - CV 12457/HQKV3-NVHQ] | CV 65/GSQL-GQ5 ngày 16/01/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES14; Mã cảng/kho: VNHHP; MST: 0202150103) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 65/GSQL-GQ5 ngày 16/01/2025",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "HATECO",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
@@ -122807,7 +122818,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Dịch vụ hàng hải Hải Minh",
       "address": "Lô KB1.2, Khu công nghiệp Minh Phương Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES15) - CV 12457/HQKV3-NVHQ] | CV 1561/GSQL-GQ5 ngày 06/10/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES15; Mã cảng/kho: VNVG8; MST: 0201624350) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1561/GSQL-GQ5 ngày 06/10/2025",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "HẢI MINH",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
@@ -122833,12 +122844,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW03",
+      "code": "03TGW24",
       "name": "KNQ CTY VIDIFI DHAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty CP đầu tư VIDIFI Duyên Hải",
       "address": "Cuối tuyến đường Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEW03) - CV 12457/HQKV3-NVHQ] | CV đến 2011/GSQL-GQ5 ngày 20/12/2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEW03; Mã cảng/kho: VNNLV; MST: 0201086857) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2011/GSQL-GQ5 ngày 20/12/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -122863,22 +122874,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW11",
+      "code": "03EEW06",
       "name": "KNQ SITC DINH VU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Cty TNHH tiếp vận SITC Đình Vũ",
       "address": "Lô CN3, 3C, KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEW06) - CV 12457/HQKV3-NVHQ] | CV 118/GQ5 ngày 17/01/2020",
+      "notes": "[Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 1 (03TG) - CV 12457/HQKV3-NVHQ] | CV 118/GQ5 ngày 17/01/2020",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGW07",
+      "code": "03TGW26",
       "name": "KNQ TAN CANG 128",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty CP Tân Cảng 128",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEW07) - CV 12457/HQKV3-NVHQ] | CV 11906/HQHP-CNTT ngày 22/9/2020",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEW07; Mã cảng/kho: VNNHBL; MST: 0200870931) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 11906/HQHP-CNTT ngày 22/9/2020",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -123073,12 +123084,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACR6",
+      "code": "03PAX31",
       "name": "CTY NAKASHIMA VN C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nakashima Việt Nam",
       "address": "Lô CN2.2B- KCN Đình Vũ, P. Đông Hải II, Q. Hải An, Tp. Hải Phòng.",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200656688 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC12 / Mã trung gian: 03PACR6; MST: 0200656688) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123183,12 +123194,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACS6",
+      "code": "03PAX26",
       "name": "CTY CO KHI RK C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH cơ khí RK",
       "address": "Lô CN3.2K- KCN Đình Vũ, P. Đông Hải II, Q. hải An. Tp. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201162843 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC26 / Mã trung gian: 03PACS6; MST: 0201162843) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123253,12 +123264,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACT2",
+      "code": "03PAX37",
       "name": "CT MAY HONG YUAN C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế tạo may Hong Yuan Việt Nam",
       "address": "Lô L2.6, L2.12 - KCN Đồ Sơn, Q. Đồ Sơn, tp. Hải Phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC36 / Mã trung gian: 03PACT2; MST: 0200804174) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123343,12 +123354,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACT9",
+      "code": "03PAX64",
       "name": "CTY AURORA ART C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Aurora Art",
       "address": "Nhà Xưởng X1, X2 - KCN Đồ Sơn, Q. Đồ Sơn, tp. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200657191 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC46 / Mã trung gian: 03PACT9; MST: 0200657191) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123483,12 +123494,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACV2",
+      "code": "03NKY69",
       "name": "CTY RAYHO VIET NAM C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Rayho Việt Nam",
       "address": "Lô A6 - KCN Nhật Bản - Hải Phòng Hải Phòng, H. An Dương, Tp. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200661046 - CSSX: Hồng An - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC64 / Mã trung gian: 03PACV2; MST: 0200661046) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -123583,12 +123594,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACW1",
+      "code": "03PAX76",
       "name": "GIAY NAN I VN C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Giày nan I Việt Nam",
       "address": "Lô L3.1, L3.2 - KCN Đồ Sơn, Q. Đồ Sơn, tp. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200822286 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC76 / Mã trung gian: 03PACW1; MST: 0200822286) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123693,12 +123704,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACX0",
+      "code": "03PAX96",
       "name": "HOA DAU XO SOI DK",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty CP hóa dầu và xơ sợi dầu khí",
       "address": "KCN Đình Vũ, Đông Hải 2, Hải An, Hải PHòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC96 / Mã trung gian: 03PACX0; MST: 0102681774) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123713,12 +123724,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACX2",
+      "code": "03PAX98",
       "name": "JX NIPPON OIL ENERGY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH JX nippon Oil & Energy Việt Nam",
       "address": "Lô CN5.3G-KCN Đình Vũ, Đông hải 2, Hải An, Hải Phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC98 / Mã trung gian: 03PACX2; MST: 0201279048) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123763,12 +123774,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACX7",
+      "code": "03PAXAE",
       "name": "CTY FU MINH VIET NAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH ngành gỗ Fu Ming Việt Nam",
       "address": "Lô đất L1.1-L1.4 và L1.27-L1.30, KCN Đồ Sơn, phường Ngọc Xuyên, quận Đồ Sơn, TP. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201642906 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ] | CV 14/HQHP-GSQL ngày 04/01/2021",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCAF / Mã trung gian: 03PACX7; MST: 0201642906) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 14/HQHP-GSQL ngày 04/01/2021",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123783,12 +123794,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACX9",
+      "code": "03PAXAI",
       "name": "DAU NHON CHERVON VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH dầu nhờn Chevron Việt Nam",
       "address": "Lô F4, Khu công nghiệp Đình Vũ, phường Đông Hải, quận Hải An, TP. Hải Phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCAI / Mã trung gian: 03PACX9; MST: 0200115417) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -123853,12 +123864,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACY6",
+      "code": "03NKXBX",
       "name": "CTY V&L PACKAGING VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH V&L Parkaging",
       "address": "Lô CN11, KCN Tân Liên, xã Tân Liên, huyện Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201297826 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ] | CV 2972/HQHP-GSQL ngày 30/3/2021",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACBY / Mã trung gian: 03PACY6; MST: 0201297826) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2972/HQHP-GSQL ngày 30/3/2021",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -123923,12 +123934,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACZ4",
+      "code": "03NKXAX",
       "name": "CTY YESUN TECH VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Chân công trình - Công ty TNHH Yesun Tech Việt Nam",
       "address": "Nhà xưởng 2, lô I-1, KCN Tràng Duệ, KKT Đình Vũ - Cát Hải, xã Hồng Phong, huyện An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201787789 - CSSX: An Phong - CV 12457/HQKV3-NVHQ] | Cv 8609 /HQHP-GSQL ngày 14/7/2017",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCAY / Mã trung gian: 03PACZ4; MST: 0201787789) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cv 8609 /HQHP-GSQL ngày 14/7/2017",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -124013,12 +124024,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACEH",
+      "code": "03PAXBL",
       "name": "CTY TNHH SUHIL VINA",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH SUHIL VINA",
       "address": "Lô đất CN 1B, khu CN Deep C 2B, KKT Đình Vũ-Cát Hải, phường Đông Hải, quận Hải An, TP. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201885810 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | Cấp theo CV 15573/HQHP-GSQL ngày 27/11/2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCBK / Mã trung gian: 03PACEH; MST: 0201885810) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 15573/HQHP-GSQL ngày 27/11/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -124393,12 +124404,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACEZ",
+      "code": "03PAXES",
       "name": "CT TNHH TAMADA VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH Tamada Việt Nam",
       "address": "lô CN4.4B, KCN Đình Vũ, P. Đông Hải 2, Q. Hải An, HP",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201347234 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCE8 / Mã trung gian: 03PACEZ; MST: 0201347234) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -124463,12 +124474,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACFB",
+      "code": "03PAXF9",
       "name": "CT NHOM BETA VIETNAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Nhôm Beta Việt Nam",
       "address": "Lô L2.2, L2.3, L2.4, Khu công nghiệp Đồ Sơn, TP. Hải Phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCF5 / Mã trung gian: 03PACFB; MST: 0201650424) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -124673,12 +124684,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACHC",
+      "code": "03PACK6",
       "name": "QUOC TE VINH THANH",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH đầu tư thương mại quốc tế Vĩnh Thành",
       "address": "Thôn Xuân Đông, xã Ngũ Phúc, huyện Kiến Thuỵ, TP Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202239993 - CSSX: Kiến Hải - CV 12457/HQKV3-NVHQ] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCK6 / Mã trung gian: 03PACHC; MST: 0202239993) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -124693,32 +124704,32 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACFM",
+      "code": "03PACK8",
       "name": "CTY TNHH XIONGTAI VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH XIONGTAI Việt Nam",
       "address": "Nhà xưởng RBF.A1, RBF.A2, RBF.A4, RBF.B1, RBF.B2, RBF.B3, RBF.B4 tại lô CN4-02 (thuê lại của Công ty TNHH phát triển Công nghiệp BW Đông Hải), KPTQ & KCN Nam Đình Vũ (khu 1), thuộc KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202259090 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCK8 / Mã trung gian: 03PACFM; MST: 0202259090) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACHE",
+      "code": "03PACK9",
       "name": "CT TNHH ZHENG XIN VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH ZHENG XIN Việt Nam",
       "address": "Lô L1.22A và L1.22B KCN Đồ Sơn, phường Ngọc Xuyên, quận Đồ Sơn, TP Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201771041 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCK9 / Mã trung gian: 03PACHE; MST: 0201771041) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACFN",
+      "code": "03PACL1",
       "name": "CTY JING SHENG VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Jing Sheng Việt Nam",
       "address": "Lô đất L7.1, L7.2B, L7.6, L7.7B KCN Đồ Sơn Hải Phòng, P Ngọc Xuyên, Q Đồ Sơn, TP Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202027082 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ] | CV 2655/HQKV3-NVHQ ngày 10/6/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCL1 / Mã trung gian: 03PACFN; MST: 0202027082) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2655/HQKV3-NVHQ ngày 10/6/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -124753,22 +124764,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACHG",
+      "code": "03PACL5",
       "name": "CTY SHENGYUAN VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Shengyuan Việt Nam",
       "address": "Unit 1, Nhàxưởng RBF 06 (thuê lại của Công ty TNHH Classic Leaf Việt Nam), Lô CN15-02, Khu phi thuếquan và Khu công nghiệp Nam Đình Vũ(Khu 1), thuộc Khu kinh tếĐình Vũ-Cát Hải, phường Đông Hải 2, quận Hải An, thành phốHải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202285527 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 3889/HQKV3-NVHQ ngày 11/7/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCL5 / Mã trung gian: 03PACHG; MST: 0202285527) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 3889/HQKV3-NVHQ ngày 11/7/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACFQ",
+      "code": "03NKCFQ",
       "name": "LONGSTAR LIGHTING",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Longstar Lighting (Việt Nam Hải Phòng)",
       "address": "Nhà xưởng Lô P7 (thuê lại của Công ty cổ phần Tường Viên Grand Park) thuộc lô P-7, Khu công nghiệp Tràng Duệ thuộc Khu kinh tế Đình Vũ-Cát Hải, phường An Phong, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 4901/HQKV3-NVHQ ngày 07/8/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACFQ; MST: 0202110774) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 4901/HQKV3-NVHQ ngày 07/8/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -124783,12 +124794,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACHI",
+      "code": "03PACM0",
       "name": "POGOR PRECISION",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Pogor Precision Metal (VN)",
       "address": "Unit 1 và 3, nhà xưởng RBF 01 (thuê của Công ty TNHH Classic Leaf Việt Nam), Lô CN15-02, Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (Khu 1), thuộc Khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202265802 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 7331/HQKV3-NVHQ ngày 15/10/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCM0 / Mã trung gian: 03PACHI; MST: 0202265802) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 7331/HQKV3-NVHQ ngày 15/10/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -124813,22 +124824,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACHK",
+      "code": "03PACM3",
       "name": "CTY NOI THAT JIAHE",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH nội thất thông minh Jiahe Việt Nam",
       "address": "Nhà xưởng X1 thuộc lô CN12- 02B3 và nhà xưởng X2 thuộc lô CN12-02B2 (thuê của Công ty Cổ phần Tường Viên Green Land), Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (khu 1), thuộc Khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202313414 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 8809/HQKV3-NVHQ ngày 24/11/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCM3 / Mã trung gian: 03PACHK; MST: 0202313414) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8809/HQKV3-NVHQ ngày 24/11/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACFT",
+      "code": "03NKCFT",
       "name": "CT HAIYUE MACHINERY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Haiyue Machinery Manufacturing",
       "address": "Nhà xưởng P1.4, thuộc lô P-1 Khu công nghiệp Tràng Duệ, Khu kinh tế Đình Vũ-Cát Hải, phường An Phong, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 8809/HQKV3-NVHQ ngày 24/11/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACFT; MST: 0202314785) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8809/HQKV3-NVHQ ngày 24/11/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -124873,42 +124884,42 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACFY",
+      "code": "03PACM9",
       "name": "CTY TNHH ORPC VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH ORPC Việt Nam",
       "address": "Lô CN 7.2D, Khu công nghiệp DEEP C 2A, thuộc Khu kinh tế Đình VũCát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202181327 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 9710/HQKV3-NVHQ ngày 18/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCM9 / Mã trung gian: 03PACFY; MST: 0202181327) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 9710/HQKV3-NVHQ ngày 18/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACDI",
+      "code": "03NKCDI",
       "name": "CTY DA THIEN TUONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH thương mại và sản xuất đá Thiên Tường",
       "address": "Thôn 9, xã Việt Khê, thành phố Hải Phòng (nhà xưởng thuê của Ông Nguyễn Sơn Hải)",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 9710/HQKV3-NVHQ ngày 18/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACDI; MST: 0202306054) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 9710/HQKV3-NVHQ ngày 18/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACDJ",
+      "code": "03PACN1",
       "name": "DEXTRA TECHNOLOGY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Dextra Technology (Việt Nam)",
       "address": "Lô CN7-02, Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (Khu 1) thuộc Khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202238407 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 10124/HQKV3-NVHQ ngày 30/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCN1 / Mã trung gian: 03PACDJ; MST: 0202238407) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 10124/HQKV3-NVHQ ngày 30/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACFW",
+      "code": "03PACN2",
       "name": "CTY REVOTOOL VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Revotool Việt Nam",
       "address": "Lô CN26-03, Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (Khu 1) thuộc Khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202283248 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 10124/HQKV3-NVHQ ngày 30/12/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCN2 / Mã trung gian: 03PACFW; MST: 0202283248) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 10124/HQKV3-NVHQ ngày 30/12/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -124963,14 +124974,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACGD",
+      "code": "03PJCGD",
       "name": "HQ KCX KCN HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ KCX và KCN quản lý",
       "address": "",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACGD; MST: 0800305385) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
       "code": "03PAO01",
@@ -125113,22 +125124,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXA1",
+      "code": "03PAX13",
       "name": "ZHONGXIN YATAI VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho - Cty TNHH ZhongXin YaTai Việt Nam",
       "address": "Lô 1.9A, 1.9B KCN Đồ Sơn - Hải Phòng",
-      "notes": "dừng theo CV 8261/HQHP-GSQL ngày 09/9/2024",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX13 / Mã trung gian: 03PAXA1; MST: 0201290482) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 8261/HQHP-GSQL ngày 09/9/2024",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAXA2",
+      "code": "03PAX14",
       "name": "HUGE GAIN HOLDINGS X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Nhà xưởng X3 - Cty TNHH Huge Gain Holdings Việt Nam",
       "address": "Tại nhà xưởng X3, KCN Đồ Sơn",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX14 / Mã trung gian: 03PAXA2; MST: 0200538130) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -125143,12 +125154,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAXA4",
+      "code": "03PAX16",
       "name": "CTY VPP WANLI VN X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho - Cty TNHH văn phòng phẩm Wanli Việt nam",
       "address": "KCN Đồ Sơn Hải Phòng",
-      "notes": "mở lại theo CV 9806/HQHP-GSQL ngày 24/10/2024",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX16 / Mã trung gian: 03PAXA4; MST: 0200675105) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo CV 9806/HQHP-GSQL ngày 24/10/2024",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -125303,12 +125314,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAXB7",
+      "code": "03PAX35",
       "name": "CHUNG YANG FOODS VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho - Cty tNHH Chung Yang Foods Việt nam",
       "address": "Lô 1/2 L3.5A KCN Đồ Sơn, Hải phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX35 / Mã trung gian: 03PAXB7; MST: 0201193908) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -125343,12 +125354,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXB9",
+      "code": "03PAX39",
       "name": "DAU TU SONG HAO",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đầu Tư SONG HAO",
       "address": "Nhà Xưởng X6 -KCN Đồ Sơn Hải Phòng, Tp. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200748868 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX39 / Mã trung gian: 03PAXB9; MST: 0200748868) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -125423,12 +125434,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXC6",
+      "code": "03PAX48",
       "name": "CTY CO KHI RK X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH cơ khí RK",
       "address": "Lô CN3.2K KCN Đình Vũ, Đông Hải 2, Hải An, Hải phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201162843 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX48 / Mã trung gian: 03PAXC6; MST: 0201162843) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -125463,12 +125474,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXC9",
+      "code": "03NKXC9",
       "name": "CTY SHINYONG VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHINYONG Việt Nam",
       "address": "Nhà xưởng của Công ty CP nội thất và kim khí ACE, Lô CN4, KCN Nam Cầu Kiền, Kiền Bái, Thủy Nguyên, Hải phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201282442 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAXC9; MST: 0201282442) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -125523,12 +125534,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXD4",
+      "code": "03PAX59",
       "name": "CT MAY HONG YUAN X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH chế tạo may Hong Yuan Việt Nam",
       "address": "KCN Đồ Sơn, Hải Phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX59 / Mã trung gian: 03PAXD4; MST: 0200804174) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -125583,12 +125594,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXD8",
+      "code": "03PAX65",
       "name": "GIAY NAN I VN X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Giày nan I Việt Nam",
       "address": "KCN Đồ Sơn, Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200822286 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX65 / Mã trung gian: 03PAXD8; MST: 0200822286) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -125663,22 +125674,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZA0",
+      "code": "03PAY91",
       "name": "CTY NU TRANG D-Q",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH nữ trang D&Q",
       "address": "Số 9 Cát Bi, Q. Hải An, Tp. Hải Phòng",
-      "notes": "dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKZ01 / Mã trung gian: 03PAZA0; MST: 0200669285) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZA1",
+      "code": "03PAY90",
       "name": "CTY TNHH SINCHI VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH Sinchi Việt Nam",
       "address": "Lô L1.6, L1.7 và 1/2 L1.8, Khu công nghiệp Đồ Sơn, TP. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200787754 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKZ02 / Mã trung gian: 03PAZA1; MST: 0200787754) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -125693,12 +125704,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZA2",
+      "code": "03NKZA2",
       "name": "CTY CRYSTAL SWEATER",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH Crystal Sweater Việt Nam",
       "address": "Nhà xưởng E6, E7, E8, E9, Khu CN7, KCN Tràng Duệ, huyện An Dương, Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZA2; MST: 0201288677) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -125723,12 +125734,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZA5",
+      "code": "03NKZA5",
       "name": "CTY KANSAI FELT VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Kansai Felt (Việt Nam)",
       "address": "Nhà xưởng E5, Lô E, Khu CN7, KCN Tràng Duệ, H. An Dương, TP> Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201406793 - CSSX: An Phong - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZA5; MST: 0201406793) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -125783,14 +125794,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC10",
+      "code": "03NKY12",
       "name": "CTY CO KHI VIET NHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH cơ khí Việt Nam",
       "address": "Km 9, Vật cách, Quán Toan, Hồng Bàng, TP. Hải Phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC10; MST: 0200116530) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
       "code": "03PAC11",
@@ -125953,12 +125964,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC31",
+      "code": "03NKY31",
       "name": "CTY XI MANG CHINFON",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty xi măng Chinfon",
       "address": "Thôn Tràng Kênh, Minh Đức, Thủy Nguyên, Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC31; MST: 0200110200) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -125993,52 +126004,52 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC37",
+      "code": "03NKY37",
       "name": "CTY DAMEN-SONG CAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đóng tàu Damen Sông Cấm",
       "address": "Xã Hoàng Động, Thuỷ Nguyên, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200767645 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC37; MST: 0200767645) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC38",
+      "code": "03NKY38",
       "name": "DONG TAU SONG CAM 2",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP đóng tàu Sông Cấm",
       "address": "xã An Hồng, huyện An Dương, Tp. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200168673 - CSSX: Hồng An - CV 12457/HQKV3-NVHQ] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC38; MST: 0200168673) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC40",
+      "code": "03NKY40",
       "name": "CTY TNHH DAISO VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DAISO Việt Nam",
       "address": "Km 35, Quốc lộ 10, thôn Đâu Kiên, xã Quốc Tuấn, huyện An Lão, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201200217 - CSSX: An Quang - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC40; MST: 0201200217) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC41",
+      "code": "03PJD51",
       "name": "CTY TAP DOAN HO GUOM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty Cổ phần tập đoàn Hồ Gươm",
       "address": "Xã An Hưng, huyện An Dương, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC41; MST: 0100100181) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
       "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
-      "code": "03PAC42",
+      "code": "03NKY44",
       "name": "CTY THOAI ANH KHOA",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH thương mại Thoại Anh Khoa",
       "address": "Điểm công nghiệp Cầu Nghìn, xã Hưng Nhân, huyện Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | Cấp theo CV 14286/HQHP-GSQL ngày 31/10/2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC42; MST: 0201194771) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 14286/HQHP-GSQL ngày 31/10/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -126063,22 +126074,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC46",
+      "code": "03NKY46",
       "name": "CTY VIKKY SLI VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH VIKKY SLI Việt Nam",
       "address": "Km88+900 quốc lộ 5, xã Nam Sơn, huyện An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200870963 - CSSX: An Dương - CV 12457/HQKV3-NVHQ] | Cấp theo CV 16327/HQHP-GSQL ngày 10/12/2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC46; MST: 0200870963) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 16327/HQHP-GSQL ngày 10/12/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC47",
+      "code": "03NKY47",
       "name": "CT XIANG FU VIET NAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Xiang Fu Việt Nam",
       "address": "K19, quốc lộ 10, xã Kiền Bái, huyện Thủy Nguyên, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201732941 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ] | CV đến 17026/HQHP-GSQL ngày 21/12/2018",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC47; MST: 0201732941) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 17026/HQHP-GSQL ngày 21/12/2018",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -126103,32 +126114,32 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC53",
+      "code": "03NKY59",
       "name": "CT FORVER TRUE VB VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Forver True Vĩnh Bảo Việt Nam",
       "address": "Lô CN 16, CCN Tân Liên, huyện Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV đến 1224/HQHP-GSQL ngày 23/01/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC53; MST: 0201850938) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 1224/HQHP-GSQL ngày 23/01/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC54",
+      "code": "03PJX54",
       "name": "CTY TNHH VIETORY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Vietory",
       "address": "Xã Hiệp An, huyện Kinh Môn, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0801094592 - CSSX: Kinh Môn - CV 12457/HQKV3-NVHQ] | CV đến 2769/HQHP-GSQL ngày 01/03/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC54; MST: 0801094592) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2769/HQHP-GSQL ngày 01/03/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
-      "code": "03PAC55",
+      "code": "03NKY55",
       "name": "CT TOP FOAM VIET NAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH TOP FOAM Việt Nam",
       "address": "Km19 quốc lộ 10, xã Kiều Bái, huyện Thủy Nguyên, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201885666 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ] | CV đến 2769/HQHP-GSQL ngày 01/03/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC55; MST: 0201885666) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2769/HQHP-GSQL ngày 01/03/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -126143,22 +126154,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC62",
+      "code": "03PJB62",
       "name": "CTY QT THANH SANG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH quốc tế Thanh Sang",
       "address": "Thôn Tất Thượng, xã Cộng Lạc, huyện Tứ Kỳ, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0201136956 - CSSX: Lạc Phượng - CV 12457/HQKV3-NVHQ] | CV 4421/HQHP-GSQL ngày 8/4/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC62; MST: 0201136956) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 4421/HQHP-GSQL ngày 8/4/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
-      "code": "03PAC63",
+      "code": "03NKY64",
       "name": "CTY TM VA BB VI LAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH thương mại và bao bì Vĩ Lâm",
       "address": "CCN An Lão, thị trấn An Lão, huyện An Lão, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200938932 - CSSX: An Lão - CV 12457/HQKV3-NVHQ] | CV 4421/HQHP-GSQL ngày 8/4/2019",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC63; MST: 0200938932) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 4421/HQHP-GSQL ngày 8/4/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -126273,12 +126284,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC99",
+      "code": "03NKX98",
       "name": "CTY TNHH CN TONGYUAN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH công nghiệp TONGYUAN",
       "address": "Km19, quốc lộ 10, xã Kiền Bái, huyện Thủy Nguyên, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201932122 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ] | mở lại theo CV 11293/HQHP-GSQL ngày 23/11/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC99; MST: 0201932122) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo CV 11293/HQHP-GSQL ngày 23/11/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -126323,14 +126334,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACAH",
+      "code": "03NKXAH",
       "name": "CTY TNHH HOA THANH",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Hoa Thành",
       "address": "Thôn Trâm Khê, xã Đại Thắng, huyện Tiên Lãng, TP. Hải Phòng",
-      "notes": "CV 2675/HQHP-GSQL ngày 27/02/2020",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACAH; MST: 0200591279) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2675/HQHP-GSQL ngày 27/02/2020",
       "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
       "code": "03PACAK",
@@ -126343,12 +126354,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACAP",
+      "code": "03NKCA0",
       "name": "CTY VAN VIET NHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Van Việt Nhật",
       "address": "Thửa đất số 68, thôn Tiến Nông, xã Đại Bản, huyện An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201586747 - CSSX: Hồng An - CV 12457/HQKV3-NVHQ] | mở lại theo CV 9622/HQHP-GSQL ngày 06/10/2023",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACAP; MST: 0201586747) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo CV 9622/HQHP-GSQL ngày 06/10/2023",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -126393,12 +126404,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACAV",
+      "code": "03PJXAV",
       "name": "CTY TNHH SHUN RONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH SHUN RONG",
       "address": "Lô CN1 CCN Cộng Hòa, xã Cộng Hòa, huyện Kim Thành, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0801142493 - CSSX: Lai Khê - CV 12457/HQKV3-NVHQ] | CV 9961/HQHP-GSQL ngày 10/8/2020",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACAV; MST: 0801142493) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 9961/HQHP-GSQL ngày 10/8/2020",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
@@ -126433,12 +126444,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACBL",
+      "code": "03PJXBL",
       "name": "CTY CP VEN INTER VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP Venture International",
       "address": "Km40, quốc lộ 5A, thị trấn Lai Cách, huyện Cẩm Giàng, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0800005529 - CSSX: Cẩm Giàng - CV 12457/HQKV3-NVHQ] | CV 14/HQHP-GSQL ngày 04/01/2021",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACBL; MST: 0800005529) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 14/HQHP-GSQL ngày 04/01/2021",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
@@ -126453,12 +126464,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACBP",
+      "code": "03PJXBD",
       "name": "CTY TM BINH NGUYEN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH TM Bình Nguyên",
       "address": "Lô CN2, CCN Đoàn Tùng, xã Đoàn Tùng, huyện Thanh Miện, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0801244375 - CSSX: Nguyễn Lương Bằng - CV 12457/HQKV3-NVHQ] | CV 651/HQHP-GSQL ngày 19/01/2021",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACBP; MST: 0801244375) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 651/HQHP-GSQL ngày 19/01/2021",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
@@ -126493,12 +126504,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACCD",
+      "code": "03NKXXB",
       "name": "CTY TNHH EASILY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Easily",
       "address": "Lô CN05, CCN Tân Liên, xã Tân Liên, huyện Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200844113 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ] | mở lại theo CV 9806/HQHP-GSQL ngày 24/10/2024",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACCD; MST: 0200844113) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo CV 9806/HQHP-GSQL ngày 24/10/2024",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -126713,12 +126724,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACDA",
+      "code": "03NKXDA",
       "name": "CTY CP CK XD AME",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần cơ khí xây dựng AMECC",
       "address": "Km 35, quốc lộ 10, xã Quốc Tuấn, huyện An Lão, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200786983 - CSSX: An Quang - CV 12457/HQKV3-NVHQ] | Câp theo cv 1748/HQHP-GSQL ngày 04/3/2022",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACDA; MST: 0200786983) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Câp theo cv 1748/HQHP-GSQL ngày 04/3/2022",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127153,12 +127164,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACPM",
+      "code": "03NKCPM",
       "name": "CTY BAO BI PHU PHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH bao bì Phú Phát",
       "address": "Chân cầu Vàng 2 (thuê của HTX Thương bình đoàn 2180), khu Hoàng Xá, thị trấn An Lão, huyện An Lão, TP Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 1153/HQKV3-NVHQ ngày 23/4/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACPM; MST: 0201728462) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1153/HQKV3-NVHQ ngày 23/4/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127173,12 +127184,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACPO",
+      "code": "03NKCPO",
       "name": "INTELLIGENT CONTROL",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH H&T INTELLIGENT CONTROL (Việt Nam)",
       "address": "Thửa đất C-24 thuộc lô đất CN10, KCN An Dương, phường Hồng Phong, quận An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201963219 - CSSX: An Phong - CV 12457/HQKV3-NVHQ] | CV 1153/HQKV3-NVHQ ngày 23/4/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACPO; MST: 0201963219) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1153/HQKV3-NVHQ ngày 23/4/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127263,12 +127274,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACPY",
+      "code": "03NKCPY",
       "name": "LOGISTICS HUNG VUONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần Logistics Hưng Vượng",
       "address": "Lô CN8.2, Khu công nghiệp Nam Cầu Kiền, phường Thiên Hương, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 6660/HQKV3-NVHQ ngày 24/9/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACPY; MST: 0202054463) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 6660/HQKV3-NVHQ ngày 24/9/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127293,12 +127304,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACQ2",
+      "code": "03NKCQ2",
       "name": "VAN PHONG PHAM QTE",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH văn phòng phẩm Quốc Tế",
       "address": "Lô CN12- CN13 Cụm công nghiệp Tân Liên, xã Vĩnh Bảo, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200990273 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ] | CV 8065/HQKV3-NVHQ ngày 04/11/2025",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACQ2; MST: 0200990273) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8065/HQKV3-NVHQ ngày 04/11/2025",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127323,12 +127334,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACQ5",
+      "code": "03NKCQ5",
       "name": "CTY KUNJEK CAGE NO1",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần KUNJEK CAGE NO1 Việt Nam",
       "address": "Ngõ 177, Cụm công nghiệp An Tràng, xã An Lão, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 1070/HQKV3-NVHQ ngày 30/01/2026",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACQ5; MST: 0202048043) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1070/HQKV3-NVHQ ngày 30/01/2026",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127483,12 +127494,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAY15",
+      "code": "03NKY15",
       "name": "CTY TNHH PHONG MAU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Phong Mậu",
       "address": "Xóm Tây, thôn Trung Sơn, xã Ngũ Lão, H. Thủy Nguyên, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201106599 - CSSX: Bạch Đằng - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAY15; MST: 0201106599) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127543,12 +127554,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAY23",
+      "code": "03NKY23",
       "name": "CTY TNHH TM SAO MAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH TM Sao Mai",
       "address": "Khu dân cư Bình Minh, TT. Vĩnh Bảo, H. Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200643135 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAY23; MST: 0200643135) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127783,12 +127794,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAY51",
+      "code": "03NKY51",
       "name": "CTCP MUC IN A CHAU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP Mực in Á Châu",
       "address": "Số 20 đường 5 mới, xã Nam Sơn, huyện An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAY51; MST: 0200761562) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127843,14 +127854,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ06",
+      "code": "03NKY06",
       "name": "CTY CO KHI VIET NHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH cơ khí Việt Nhật",
       "address": "Km 9, Vật Cách, Quán Toan, Hồng Bàng, Hải Phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ06; MST: 0200116530) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
       "code": "03PAZ07",
@@ -127873,12 +127884,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ10",
+      "code": "03NKZ10",
       "name": "CTY BAO BI HAO HAN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH bao bì Hạo Hãn",
       "address": "Lô CN08, CN09, Cụm công nghiệp Tân Liên, Vĩnh Bảo, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200744253 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ] | dừng theo CV 8261/HQHP-GSQL ngày 09/9/2024",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ10; MST: 0200744253) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 8261/HQHP-GSQL ngày 09/9/2024",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -127933,14 +127944,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ23",
+      "code": "03NKZ23",
       "name": "CT CO KHI XK DAIVIET",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty cổ phần cơ khí xuất khẩu Đài Việt",
       "address": "Km 9, Quốc lộ 5, phường Quán Toan, quận Hồng Bàng, Hải Phòng",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ23; MST: 0200784016) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
       "code": "03PAZ24",
@@ -128013,12 +128024,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ33",
+      "code": "03NKZ33",
       "name": "CT VONFRAM A CHAU VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH Vonfram Á Châu Việt Nam",
       "address": "Lô CN06, Cụm công nghiệp Tân Liên, Vĩnh Bảo, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201037472 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ33; MST: 0201037472) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -128113,12 +128124,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ44",
+      "code": "03NKZ44",
       "name": "CTY TNHH P.I.T VINA",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH P.I.T Vina",
       "address": "xã An Hưng, huyện An Dương, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201282932 - CSSX: Hồng An - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ44; MST: 0201282932) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -128263,12 +128274,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ63",
+      "code": "03NKZ63",
       "name": "CTY CP HAI BINH PHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty cổ phần Hải Bình Phát",
       "address": "Km2, Tiên Cựu, xã Quang Trung, An Lão, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200721062 - CSSX: An Quang - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ63; MST: 0200721062) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -128403,12 +128414,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ83",
+      "code": "03NKZ83",
       "name": "CTY TM-SX SONG MA",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH thương mại và sản xuất Song Mã",
       "address": "số 229 km 87, Quốc lộ 5 mới, xã Nam Sơn, An Dương, Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ83; MST: 0200689958) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -128453,12 +128464,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ90",
+      "code": "03NKZ90",
       "name": "CTY GIAY AURORA VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH công nghiệp giầy Aurora Việt Nam",
       "address": "xã Thiên Hương, huyện Thuỷ Nguyên, Tp. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200655934 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ90; MST: 0200655934) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -128503,22 +128514,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ96",
+      "code": "03NKZ96",
       "name": "CTCP BAO BI NAM NINH",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần bao bì Nam Ninh",
       "address": "Km 89, xã Nam Sơn, huyện An Dương, Tp. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ96; MST: 0200752938) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ97",
+      "code": "03NKZ97",
       "name": "CTY TT THAO NGUYEN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Thời Trang Thảo Nguyên",
       "address": "Số 40, Tổ 4, Khu I, Phường Quán Toan, Q. Hồng Bàng, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201042585 - CSSX: An Dương - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ97; MST: 0201042585) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -128533,12 +128544,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ99",
+      "code": "03NKZ99",
       "name": "CTY WELL POWER VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH WELL POWER (Việt Nam)",
       "address": "Lô CN 15, Cụm CN Tân Liên, H. Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ99; MST: 0200864487) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
@@ -130643,14 +130654,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
-      "code": "03PJZ45",
+      "code": "03PAX46",
       "name": "CT TNHH DL-TM TAN AN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Du lịch - Thương mại Tân An",
       "address": "thôn Phí Gia, xã Đồng Gia, huyện Kim Thành, tỉnh Hải Dương",
-      "notes": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PJZ45; MST: 0200686971) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
+      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
       "code": "03PJZ46",
@@ -133773,6 +133784,16 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan 03RR"
     },
     {
+      "code": "03TGA01",
+      "name": "CTY XNK LAO CAI",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Công ty Cổ phần XNK tỉnh Lào Cai",
+      "address": "039 đường Nguyễn Huệ, Phường Lào Cai, tỉnh Lào Cai",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03TGA02",
       "name": "PETROLIMEX KHO CATBI",
       "cuc": "Chi cục Hải quan khu vực III",
@@ -133798,7 +133819,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Chi nhánh Tổng công ty cảng hàng không Việt Nam - CTCP",
       "address": "Cảng hàng không quốc tế Cát Bi",
-      "notes": "[Chờ CV chính thức mã mới — Slide hội nghị ghi 03TGA04 / 03TGA06] | [Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 1912/GQ5 07/12/2020; QĐ 3485 18/12/2020",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 1912/GQ5 07/12/2020; QĐ 3485 18/12/2020",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -133809,6 +133830,26 @@ const LOCATION_DATABASE = {
       "diadiem": "Viconship - Cty CP container Việt Nam",
       "address": "Số 1 đường Ngô Quyền, Hải Phòng",
       "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGC03",
+      "name": "GEMADEPT DONG HAI",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Gemadept Đông HảiCty TNHH một thành viên GEMADEPT",
+      "address": "Km1 đường bao Trần Hưng đạo, Hải An, HP",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGC04",
+      "name": "VAN TAI NHAT VIET",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Vijaco - Cty vận tải quốc tế Nhật - Việt",
+      "address": "Khu vực Chùa Vẽ, Hải Phòng",
+      "notes": "",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -133834,22 +133875,32 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EEC13",
+      "code": "03TGC08",
+      "name": "CTY CPDV XNK HA LONG",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP DV và XNK Hạ Long",
+      "address": "409 Lê Lai, Ngô Quyền, Tp. Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03EEC40",
       "name": "CFS CT LIEN VIET LOG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty cổ phần Liên Việt Logistics",
       "address": "Lô CN2.4 và KB4.3, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGC13) - CV 12457/HQKV3-NVHQ] | QĐ 3257/QĐ-TCHQ ngày 23/11/2020",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGC13; Mã cảng/kho: VNFDG; MST: 0201640458) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ 3257/QĐ-TCHQ ngày 23/11/2020",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03EEC30",
+      "code": "03EEC43",
       "name": "DDTK LIEN VIET LOG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm tập kết kiểm tra hàng XNK - Công ty cổ phần Liên Việt Logistics",
       "address": "Lô CN2.4 và KB4.3, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGC14) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGC14; Mã cảng/kho: VNLVG; MST: 0201640458) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "LIÊN VIỆT LOG",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
@@ -133872,6 +133923,16 @@ const LOCATION_DATABASE = {
       "diadiem": "Kho CFS - Chi nhánh Miền Bắc - Công ty TNHH MTV Tiếp Vận Gemadept",
       "address": "Lô CN3, KCN MP Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng.",
       "notes": "CV GSQL 23/10/2017",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGC18",
+      "name": "CTY VINALINES HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm thu gom hàng lẻ - Công ty DV Hàng hải Vinalines Hải Phòng",
+      "address": "KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
+      "notes": "Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -133969,6 +134030,16 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGS07",
+      "name": "CTY SEASAFICO HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Cầu bến cảng Thuỷ sản II - Cty TNHH MTV C/n Seasafico Hải Phòng",
+      "address": "Ngõ 173 đường Ngô Quyền, N. Quyền, Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03TGS08",
       "name": "CTY CP CUA CAM",
       "cuc": "Chi cục Hải quan khu vực III",
@@ -133979,12 +134050,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGS09",
+      "name": "CAU CANG HAI DANG",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Cầu cảng Hải Đăng (Shell gaBảo đảm An toàn Hàng hải Việt Nam",
+      "address": "280 đường Ngô Quyền, Ngô Quyền, Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03EES21",
       "name": "CTY CP CANG XANH VIP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần Cảng xanh VIP",
       "address": "Khu kinh tế Đình Vũ - Cát Hải, P. Đông Hải 2, Q. Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGS10) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGS10; Mã cảng/kho: VNCXP; MST: 0201579242) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "VIP GREENPORT",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
@@ -134011,12 +134092,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EES15",
+      "code": "03TGS13",
+      "name": "CFS PTSC DINH VU",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho CFS PTSC Đình Vũ - Công ty CP Cảng Dịch vụ Dầu khí Đình Vũ",
+      "address": "Khu công nghiệp Đình Vũ, P.Đông Hải 2, Q. Hải An, TP HP",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 11906/HQHP-CNTT ngày 22/9/2020",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03EES30",
       "name": "NAM HAI DINH VU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP cảng Nam Hải Đình Vũ",
       "address": "Đình Vũ, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGS15) - CV 12457/HQKV3-NVHQ] | CV 8776/HQHP-GSQL ngày 12/9/2023",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGS15; Mã cảng/kho: VNDNH; MST: 0201254276) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8776/HQHP-GSQL ngày 12/9/2023",
       "category": "Địa Điểm Lưu Kho",
       "ten_thuong_goi": "NAM HẢI ĐÌNH VŨ",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
@@ -134042,12 +134133,32 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGW03",
+      "name": "CTY XNK QUANG BINH",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - Cty CP XNK Quảng Bình",
+      "address": "Kho Vật Cách - Quán Toan - Hồng Bàng - Hải Phòng",
+      "notes": "[Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 2 (03EE) - CV 12457/HQKV3-NVHQ]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
+    },
+    {
       "code": "03TGW04",
       "name": "CTY TRADIMEXCO HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Cty thương mại, dịch vụ và XNK Hải Phòng (Tradimexco HP)",
       "address": "268 đường Chùa Vẽ, Phường Đông Hải 1, quận Hải An - Hải Phòng",
       "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | thay đổi đ/c theo CV 1115/GQ 5 ngày 8/8/2018",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGW05",
+      "name": "CTY THANH HUYEN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - Cty TNHH Thanh Huyền",
+      "address": "Số 148 Nguyễn Văn Linh - Niệm Nghĩa - Lê Chân - Hải Phòng",
+      "notes": "",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -134062,6 +134173,26 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGW07",
+      "name": "CTY VIETRANS HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan Vietrans Hải Phòng - Cty giao nhận kho vận ng.thương Hải Phòng (Vietrans HP)",
+      "address": "Kho 3 Lạc Viên, Hải Phòng (số 142 Lê Lai - HP)",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGW08",
+      "name": "CTY GEMADEPT HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - CN Cty CP Đại lý liên hiệp vận chuyển tại Hải Phòng (GEMADEPT HP)",
+      "address": "Khu kho bãi GEMADEP Đông Hải - Hải An - Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03TGW09",
       "name": "HOA CHAT VL DIEN HP",
       "cuc": "Chi cục Hải quan khu vực III",
@@ -134072,12 +134203,32 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGW10",
+      "name": "CTY TMXD 5 HAI PHONG",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan Vietracimex Hải Phòng - Cty CP t/mại xây dựng 5 Hải Phòng - Vietracimex - HP)",
+      "address": "Số 6 Nguyễn Trãi - Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03TGW12",
       "name": "CTY TM CAT VAN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Cty TNHH thương mại Cát Vận",
       "address": "Tổng kho xưởng Đông Hải, Phường Đông Hải 2 Hải An - Hải Phòng",
       "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGW13",
+      "name": "GNVT NGOAI THUONG HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan VNT Logistics Hải Phòng - Cty CP Giao nhận v.tải ngoại thương tại Hải phòng",
+      "address": "Phường Đông Hải 2, Hải An, Hải Phòng",
+      "notes": "",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -134102,12 +134253,12 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGW16",
+      "code": "03EEW16",
       "name": "KNQ CP XNK LONGGIANG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm tập kết kiểm tra hàng XNK - Công ty cổ phần xuất nhập khẩu Long Giang",
       "address": "Lô KB1.5, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 2 (03EE) - CV 12457/HQKV3-NVHQ] | QĐ 993 - Di chuyển kho ngoại quan",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGW16; Mã cảng/kho: VNNHOL; MST: 5700557934) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ 993 - Di chuyển kho ngoại quan",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -134117,7 +134268,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty cổ phần Liên Việt Logistics",
       "address": "Lô CN2.4 và KB4.3, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGW18) - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGW18; Mã cảng/kho: VNNHTL; MST: 0201640458) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -134137,7 +134288,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "KNQ - Công ty CP dịch vụ cảng Hải Phòng",
       "address": "Lô KB 1-1, KCN Nam Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGW21) - CV 12457/HQKV3-NVHQ] | CV GSQL - 187/GQ5 ngày 08/02/2017",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGW21; Mã cảng/kho: VNNKNL; MST: 0201753645) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV GSQL - 187/GQ5 ngày 08/02/2017",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -236942,22 +237093,22 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACGB",
+      "code": "03PACN8",
       "name": "CTY SINCERITE VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Sincerite Việt Nam",
       "address": "",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202330106 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCN8 / Mã trung gian: 03PACGB; MST: 0202330106) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACGC",
+      "code": "03PACN9",
       "name": "WISDOM INTELLIGENCE",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Wisdom Intelligence Technology",
       "address": "",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202285781 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCN9 / Mã trung gian: 03PACGC; MST: 0202285781) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
@@ -237122,62 +237273,52 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Bến Tre"
     },
     {
-      "code": "03CEW09",
-      "name": "KNQ TCANG LACH HUYEN",
-      "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho ngoại quan - Công ty Cổ phần Tân Cảng Lạch Huyện",
-      "address": "Khu vực bến cảng Lạch Huyện, đặc khu Cát Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEW09) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
-    },
-    {
-      "code": "03CEC29",
-      "name": "CFS TCANG LACH HUYEN",
-      "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho CFS - Công ty Cổ phần Tân Cảng Lạch Huyện",
-      "address": "Khu vực bến cảng Lạch Huyện, đặc khu Cát Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC29) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
-    },
-    {
-      "code": "03CEC30",
-      "name": "TAN CANG LACH HUYEN",
-      "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Địa điểm KTTT - Công ty Cổ phần Tân Cảng Lạch Huyện",
-      "address": "Khu vực bến cảng Lạch Huyện, đặc khu Cát Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC30) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
-    },
-    {
-      "code": "03TGW13",
+      "code": "03TGW30",
       "name": "KNQ CTY KT VIET THAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty Cổ phần Kho vận Việt Thái",
-      "address": "TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW13) - CV 12457/HQKV3-NVHQ]",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW13; Mã cảng/kho: VNVL6; MST: 0202177828) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03CEW15",
+      "name": "KNQ TCANG LACH HUYEN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - Công ty Cổ phần Tân Cảng Lạch Huyện",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEW09; Mã cảng/kho: VNVM0; MST: 0202284259) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
     {
       "code": "03TGC25",
       "name": "CFS CTY KT VIET THAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty Cổ phần Kho vận Việt Thái",
-      "address": "TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC25) - CV 12457/HQKV3-NVHQ]",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC25; Mã cảng/kho: VNVL5; MST: 0202177828) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03CEC29",
+      "name": "CFS TCANG LACH HUYEN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho CFS - Công ty Cổ phần Tân Cảng Lạch Huyện",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC29; Mã cảng/kho: VNVM1; MST: 0202284259) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
     {
       "code": "03TGC26",
       "name": "CTY CP MATRAN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTTT - Công ty Cổ phần Matran",
-      "address": "TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC26) - CV 12457/HQKV3-NVHQ]",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC26; Mã cảng/kho: VNVL7; MST: 0201197606) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -237185,22 +237326,112 @@ const LOCATION_DATABASE = {
       "code": "03TGC20",
       "name": "CTY GREATING FORTUNE",
       "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Địa điểm KTTT G.Fortune 2 - Công ty Cổ phần Greating Fortune Container Việt Nam",
-      "address": "TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCC15) - CV 12457/HQKV3-NVHQ]",
+      "diadiem": "Địa điểm KTTT - Công ty cổ phần Greating Fortune Container Việt Nam",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCC15; Mã cảng/kho: VNVO3; MST: 0201209259) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)",
       "ten_thuong_goi": "GFT 2"
     },
     {
-      "code": "03TGA05",
-      "name": "KHO DINH VU CTY 19 9",
+      "code": "03CEC30",
+      "name": "TAN CANG LACH HUYEN",
       "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho xăng dầu Đình Vũ - Công ty Cổ phần 19-9",
-      "address": "Khu vực Đình Vũ, P. Đông Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEA01) - CV 12457/HQKV3-NVHQ]",
+      "diadiem": "Địa điểm KTTT - Công ty Cổ phần Tân Cảng Lạch Huyện",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC30; Mã cảng/kho: VNVM2; MST: 0202284259) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
       "category": "Địa Điểm Lưu Kho",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
+    },
+    {
+      "code": "03PJCCX",
+      "name": "CTY DIEN TU SUMIDA",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CôNG TY TNHH ĐIệN Tử SUMIDA VIệT NAM",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PJCCU; MST: 0201039215) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
+    },
+    {
+      "code": "03PJCNK",
+      "name": "HQ KCX KCN HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm lưu kho chờ thông quan dự kiến - Cty TNHH Điện tử Taisei Hà Nội",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCNK; MST: 0800305385) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
+    },
+    {
+      "code": "03NKCZI",
+      "name": "CTY TNHH KOKUYO VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - Công ty trách nhiệm hữu hạn KOKUYO Việt nam",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZI; MST: 0200656663) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKY61",
+      "name": "CTY CTKM DAI KHANH",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - Công ty trách nhiệm hữu hạn chế tạo khuôn mẫu Đại Khánh",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC60; MST: 0200742908) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCZH",
+      "name": "CTY GREENWORKS VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CôNG TY TNHH GREENWORKS (VIệT NAM)",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZH; MST: 0201920293) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCQ8",
+      "name": "CTY FOREVER TRUE VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CôNG TY TNHH FOREVER TRUE VIệT NAM",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACQ8; MST: 0202202182) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCZL",
+      "name": "ECOREA INDUSTRIAL VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CôNG TY TNHH ECOREA INDUSTRIAL VINA",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZL; MST: 0202325794) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCZP",
+      "name": "CT VL GIAY JINXIN VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm lưu kho chờ thông quan dự kiến - CôNG TY TNHH VậT LIệU GIàY JINXIN VIệT NAM",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZP; MST: 1001228312) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCZM",
+      "name": "CNHANH INOAC HPHONG",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CHI NHáNH CôNG TY TNHH INOAC VIệT NAM TạI HảI PHòNG",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZM; MST: 2500236896003) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Lưu Kho",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     }
   ],
   "dia_diem_tap_ket": [
@@ -264995,13 +265226,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng khu vực 1 (03CC - chấm dứt từ 01/01/2027)"
     },
     {
-      "code": "03EEC14",
+      "code": "03EEC42",
       "name": "CFS KHAI MINH GREEN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty TNHH Khải Minh Green",
       "address": "nhà kho A1 và nhà kho A3 tại Lô CN1L, Khu công nghiệp Deep C - 2B, thuộc Khu Kinh tế Đình Vũ – Cát Hải, Phường Đông Hải 2, Quận Hải An, Thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCC14) - CV 12457/HQKV3-NVHQ] | CV 737/GSQL-NV5 ngày 18/6/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCC14; Mã cảng/kho: VNVF5; MST: 0202278784) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 737/GSQL-NV5 ngày 18/6/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -265115,13 +265346,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng khu vực 1 (03CC - chấm dứt từ 01/01/2027)"
     },
     {
-      "code": "03TGS13",
+      "code": "03TGS51",
       "name": "KHO BAI HOANG DIEU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho bãi Hoàng Diệu - Cty CP Cảng Hải Phòng - chi nhánh Cảng Hoàng Diệu",
       "address": "Khu vực Cảng Chính, Số 3 Lê Thánh Tông, Q Ngô Quyền, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS01) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS01; Mã cảng/kho: VNHDI; MST: 0201712790) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -265140,19 +265371,19 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho bãi Tân cảng - Cty CP Cảng Hải Phòng - chi nhánh Cảng Tân Vũ",
       "address": "Khu vực Tân Cảng Đình Vũ, Phường Đông Hải 2, Q Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS03) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS03; Mã cảng/kho: VNHPN; MST: 0200236845) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "TÂN VŨ",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGS05",
+      "code": "03TGS52",
       "name": "CTY TS HA LONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cảng cá Hạ Long - CN Cty TNHH MTV Thuỷ sản Hạ Long",
       "address": "Số 1 Lê Thánh Tông, Ngô Quyền, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS05) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS05; Mã cảng/kho: VNHAL; MST: 0201167489-001) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "CẢNG CÁ HẠ LONG",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -265162,8 +265393,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho Vật Cách; 6 Cầu cảng - Cty CP Cảng Vật Cách",
       "address": "Trong khu vực Cảng Vật Cách",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS06) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS06; Mã cảng/kho: VNVAC; MST: 0200472257) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "VẬT CÁCH",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -265183,8 +265414,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho xăng dầu Thượng lý; Cầu cảng - Cty xăng dầu khu vực 3",
       "address": "Số 1 Sở Dầu, Hồng Bàng, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS08) - CV 12457/HQKV3-NVHQ] | Cập nhật đc theo CV 11/GSQL-TH ngày 03/01/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS08; Mã cảng/kho: VNTLY; MST: 0200120833) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cập nhật đc theo CV 11/GSQL-TH ngày 03/01/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -265198,13 +265429,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng khu vực 1 (03CC - chấm dứt từ 01/01/2027)"
     },
     {
-      "code": "03TGS10",
+      "code": "03TGS50",
       "name": "CTY THANG LONG GAS",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "cảng Thăng Long GAS - Cty TNHH khí hoá lỏng Thăng",
       "address": "Km 5, Quốc lộ 5, Đường Hùng Vương, Quận Hồng Bàng, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS10) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS10; Mã cảng/kho: VNTHS; MST: 0200109734) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -265243,18 +265474,18 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "cảng đóng tàu Nam Triệu - Cty TNHH MTV TCty công nghiệp tàu thuỷ Nam Triệu",
       "address": "Tam Hưng, H Thuỷ Nguyên, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS14) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS14; Mã cảng/kho: VNNAU; MST: 0200158227) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGS15",
+      "code": "03TGS55",
       "name": "DONG TAU PHA RUNG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho thiết bị; trung tâm; kim khí; hiên liệu; - Cty TNHH MTV Đóng tàu Phà Rừng",
       "address": "Thị trấn Minh Đức, H Thuỷ Nguyên, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS15) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS15; Mã cảng/kho: VNPRU; MST: 0200895460) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -265263,8 +265494,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần HPH Logistics",
       "address": "KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS16) - CV 12457/HQKV3-NVHQ] | CV GSQL ngày 31-5-2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS16; Mã cảng/kho: VNHPL; MST: 0201743894) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV GSQL ngày 31-5-2018",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "BÃI HPH",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -265274,49 +265505,49 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Hechun Logistic",
       "address": "Cảng Tân Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCS18) - CV 12457/HQKV3-NVHQ] | cấp theo CV 1119/GQ5 ngày 6/7/2020",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCS18; Mã cảng/kho: VNVO1; MST: 0201906059) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | cấp theo CV 1119/GQ5 ngày 6/7/2020",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "BÃI HECHUN",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03CCW02",
-      "name": "KNQ THAI BINH DUONG",
+      "code": "03EEW19",
+      "name": "CT TNHH ONG THEP 190",
       "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho ngoại quan - Công ty Cổ phần đối tác Thái Bình Dương",
-      "address": "Lô CN2.10 KNC Minh Phương , Đình Vũ, P. Đông Hải, Q. Hải An, TP. Hải Phòng",
-      "notes": "[Chờ CV chính thức — Slide hội nghị ghi CT TNHH ONG THEP 190: 03CCW02 → 03EEW03] | [Lưu ý: Đơn vị 03CC chấm dứt từ 01/01/2027 theo QĐ 2052/QĐ-CHQ & CV 12457/HQKV3-NVHQ → địa bàn chuyển về 03TG / 03EE] | CV GSQL/GQ5 ngày 04/06/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng khu vực 1 (03CC - chấm dứt từ 01/01/2027)"
-    },
-    {
-      "code": "03EEW07",
-      "name": "KNQ CTY TNHH VU HAI",
-      "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho ngoại quan - Công ty TNHH Vũ Hải",
-      "address": "Lô KB 2.13, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW05) - CV 12457/HQKV3-NVHQ] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "diadiem": "Kho ngoại quan - Công ty TNHH Ống thép 190",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW02; Mã cảng/kho: VNNLBL; MST: 0201658984) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV GSQL/GQ5 ngày 04/06/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW10",
+      "code": "03EEW15",
+      "name": "KNQ CTY TNHH VU HAI",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - Công ty TNHH Thương mại và Kho vận Phú Hải (KNQ Công ty TNHH Vũ Hải)",
+      "address": "Lô KB 2.13, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW05; Mã cảng/kho: VNNKXL; MST: 5700501307) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
+    },
+    {
+      "code": "03TGW27",
       "name": "KNQ XD PT DONG HAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Xây dựng và phát triển Đông Hải",
       "address": "3-5 đường K9, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW06) - CV 12457/HQKV3-NVHQ] | cấp theo CV 1995/GQ5 19/11/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW06; Mã cảng/kho: VNNLRL; MST: 0200425401) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | cấp theo CV 1995/GQ5 19/11/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EEW09",
+      "code": "03EEW20",
       "name": "KNQ MAERSK LOGISTICS",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Maersk Logistics & Service Việt Nam",
       "address": "Lô 01, kho số A-01, Lô CN8-1A, khu phi thuế quan và KCN Nam Đình Vũ (khu 1) thuộc khu kinh tế Nam Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, TP Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW09) - CV 12457/HQKV3-NVHQ] | CV 397/GQ5 ngày 09/4/2024",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW09; Mã cảng/kho: VNVAS; MST: 0313935315) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 397/GQ5 ngày 09/4/2024",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -265325,8 +265556,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty Logistics - Tổng công ty Bưu điện Việt Nam (Hải Phòng)",
       "address": "Trung tâm khai thác vận chuyển khu vực Đông Bắc Bộ (địa chỉ: Lô đất số CN4.3B, Khu công nghiệp Đình Vũ, phường Đông Hải 2, quận Hải An, thành phố Hải Phòng)",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW10) - CV 12457/HQKV3-NVHQ] | CV 722/GSQL-NV5 ngày 17/6/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW10; Mã cảng/kho: VNVF2; MST: 0109858420) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 722/GSQL-NV5 ngày 17/6/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -265335,8 +265566,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Maersk Logistics & Services",
       "address": "Lô CN16-01, Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (khu I), phường Đông Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCW12) - CV 12457/HQKV3-NVHQ] | CV 404/GSQL-NV5 ngày 13/3/2026",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCW12; Mã cảng/kho: VNVK2; MST: 0313935315) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 404/GSQL-NV5 ngày 13/3/2026",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -267300,54 +267531,54 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Hà Nam / Thái Bình"
     },
     {
-      "code": "03TGA01",
+      "code": "03TGA08",
       "name": "KXD HAILINH HAIPHONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho xăng dầu - Công ty TNHH MTV Dầu khí Hải Linh Hải Phòng",
       "address": "Đầm Mắm, khu Hạ Đoan 2, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEA01) - CV 12457/HQKV3-NVHQ] | Cv 1424/GSQL-TH ngày 17/8/2017",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEA01; Mã cảng/kho: VNHLH; MST: 0200902090) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cv 1424/GSQL-TH ngày 17/8/2017",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC01",
+      "code": "03TGC32",
       "name": "VAN TAI DUYEN HAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "CFS Tasaco - Cty TNHH vận tải Duyên Hải",
       "address": "Phường Đông Hải, quận Hải An, TP.Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC01) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC01; Mã cảng/kho: VNFAV; MST: 0200183294) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "TASA DUYÊN HẢI",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC07",
+      "code": "03TGC31",
       "name": "CFS VAN TAI PHIA BAC",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "KHO CFS - Công ty TNHH Đại lý vận tải quốc tế phía Bắc",
       "address": "Km105, Đông Hải, Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC02) - CV 12457/HQKV3-NVHQ] | ĐIỀU CHỈNH TT 2162/GSQL-NV5 ngày 19/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC02; Mã cảng/kho: VNFAU; MST: 0202226899) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | ĐIỀU CHỈNH TT 2162/GSQL-NV5 ngày 19/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC03",
+      "code": "03TGC33",
       "name": "VAN TAI- THUE TAU HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "CFS Viet fracht - CN Cty vận tải và thuê tàu tại Hải Phòng",
       "address": "Đông Hải, Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC03) - CV 12457/HQKV3-NVHQ] | QĐ Công nhận 67/QĐ-TCHQ 18/01/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC03; Mã cảng/kho: VNFAW; MST: 0201865444) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ Công nhận 67/QĐ-TCHQ 18/01/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC04",
+      "code": "03TGC34",
       "name": "TIEP VAN NAM PHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "CFS Nam Phát - Cty TNHH tiếp vận Nam Phát",
       "address": "Km 103 đường bao Nguyễn Bỉnh Khiêm, Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC04) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC04; Mã cảng/kho: VNFAS; MST: 0200822416) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267361,13 +267592,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
     {
-      "code": "03EEC06",
+      "code": "03EEC44",
       "name": "INLACO LOGISTIC",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - CN Cty hợp tác lao động với nước ngoài phía Nam (Inlaco logistic)",
       "address": "126 đường Chùa Vẽ, Hải An, HP",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC06) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC06; Mã cảng/kho: VNFBH; MST: 0200767765) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "SAO Á",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -267377,7 +267608,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Pan Hải An",
       "address": "Công nghiệp Nam Đình Vũ, KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Giữ nguyên mã từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 28/GSQL-GQ5 ngày 06/01/2020",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 3 (03CE) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 28/GSQL-GQ5 ngày 06/01/2020",
       "category": "Địa Điểm Tập Kết Hàng",
       "ten_thuong_goi": "PAN HẢI AN",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
@@ -267398,8 +267629,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty TNHH Cảng Hải An",
       "address": "Km 2 đường Đình Vũ, P. Đông Hải 2, Q. Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC19) - CV 12457/HQKV3-NVHQ] | CV 1307/GQ5 ngày 13/7/2021",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC19; Mã cảng/kho: VNFEM; MST: 0201126468) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1307/GQ5 ngày 13/7/2021",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267418,18 +267649,18 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty cổ phần cảng Mipec",
       "address": "Bán đảo Đình Vũ, khu kinh tế Đình Vũ- Cát Hải, phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC21) - CV 12457/HQKV3-NVHQ] | CV 37/GQ5 ngày 09/01/2024",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC21; Mã cảng/kho: VNV97; MST: 0201641148) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 37/GQ5 ngày 09/01/2024",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03EEC22",
+      "code": "03EEC41",
       "name": "CFS ICD NAM DINH VU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty Cổ phần ICD Nam Đình Vũ",
       "address": "Cảng cạn Nam Đình Vũ, địa chỉ: Km 9, đường 356, phường Đông Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC22) - CV 12457/HQKV3-NVHQ] | CV 2045/GSQL-NV5 NGÀY 05/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC22; Mã cảng/kho: VNVH7; MST: 0109200092) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2045/GSQL-NV5 NGÀY 05/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -267438,18 +267669,18 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Đại lý vận tải quốc tế phía Bắc",
       "address": "Số 1330 đường Nguyễn Bỉnh Khiêm, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC23) - CV 12457/HQKV3-NVHQ] | CẤP MỚI 2162/GSQL-NV5 ngày 19/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC23; Mã cảng/kho: VNVI2; MST: 0202226899) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CẤP MỚI 2162/GSQL-NV5 ngày 19/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EEC24",
+      "code": "03EEC45",
       "name": "THUONG MAI MOTACHI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty Cổ phần Đầu tư xây dựng và Thương mại Motachi",
       "address": "Km9, đường 356, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC24) - CV 12457/HQKV3-NVHQ] | 152/GSQL-NV5 NGÀY 27/01/2026",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC24; Mã cảng/kho: VNVI7; MST: 0101980845) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | 152/GSQL-NV5 NGÀY 27/01/2026",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -267468,8 +267699,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty Cổ phần ICD Nam Đình Vũ",
       "address": "Cảng cạn Nam Đình Vũ, địa chỉ: Km 9, đường 356, phường Đông Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEI01) - CV 12457/HQKV3-NVHQ] | CẤP MỚI 2045/GSQL-NV5 NGÀY 05/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEI01; Mã cảng/kho: VNVI3; MST: 0109200092) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CẤP MỚI 2045/GSQL-NV5 NGÀY 05/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -267493,13 +267724,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
     {
-      "code": "03TGS07",
+      "code": "03TGS54",
       "name": "CTY CANG HAI AN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Cảng Hải An",
       "address": "Cảng Hải An",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES01) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES01; Mã cảng/kho: VNHIA; MST: 0103818809) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "HẢI AN",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -267509,8 +267740,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho Chùa Vẽ - Cty CP Cảng Hải Phòng - chi nhánh Cảng Chùa Vẽ",
       "address": "Cảng Chùa Vẽ",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES02) - CV 12457/HQKV3-NVHQ] | QĐ chấm dứt 218/QĐ-TCHQ ngày 24/02/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES02; Mã cảng/kho: VNCVE; MST: 0200236845) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ chấm dứt 218/QĐ-TCHQ ngày 24/02/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267519,8 +267750,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH khí hóa lỏng Thăng Long",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES03) - CV 12457/HQKV3-NVHQ] | CV 953/GSQL-TH ngày 07/8/2024",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES03; Mã cảng/kho: VNGAS; MST: 0200109734) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 953/GSQL-TH ngày 07/8/2024",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267529,8 +267760,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cầu cảng xăng dầu Petec - Cty TNHH thương mại kỹ thuật và đầu tư Petec",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES04) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES04; Mã cảng/kho: VNPTH; MST: 0300649476-003) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267549,8 +267780,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cầu cảng kho K99 - Cục xăng dầu - Tổng cục Hậu cần",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES06) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES06; Mã cảng/kho: VNKNN; MST: 0100108688-024) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267559,8 +267790,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cầu cảng dầu khí Hải Linh - Cty TNHH MTV dầu khí Hải Linh HP",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES08) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES08; Mã cảng/kho: VNHLH; MST: 0200902090) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267580,18 +267811,18 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho xăng dầu PETEC Hải Phòng",
       "address": "Khu Hạ Đoan 2, đường xuyên đảo Đình Vũ, phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES12) - CV 12457/HQKV3-NVHQ] | mở lại theo 2879/QĐ-TCHQ ngày 21/12/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES12; Mã cảng/kho: VNPTH; MST: 0300649476-003) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo 2879/QĐ-TCHQ ngày 21/12/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EES14",
+      "code": "03EES31",
       "name": "CTY CP CANG MIPEC",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cảng MPC Port - Công ty CP Cảng Mipec",
       "address": "Phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES14) - CV 12457/HQKV3-NVHQ] | CV 7676/HQHP-GSQL ngày 18/6/2020",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES14; Mã cảng/kho: VNMPC; MST: 0201641148) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 7676/HQHP-GSQL ngày 18/6/2020",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "MIPEC",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -267601,8 +267832,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Một thành viên Tâm Cảng Hải Phòng",
       "address": "Lô KB4-01+KB4-02, KCN Nam Đình Vũ 1, Phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES16) - CV 12457/HQKV3-NVHQ] | CV 1711/GQ5 ngày 17/11/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES16; Mã cảng/kho: VNV47; MST: 0201964519) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1711/GQ5 ngày 17/11/2022",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "ICD TÂM CẢNG",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -267612,8 +267843,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP cảng VIMC Đình Vũ",
       "address": "KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES17) - CV 12457/HQKV3-NVHQ] | CV 8776/HQHP-GSQL ngày 12/9/2023",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES17; Mã cảng/kho: VNVDV; MST: 0201190939) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8776/HQHP-GSQL ngày 12/9/2023",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "CẢNG VIMC",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -267623,49 +267854,49 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH khai thác container Việt Nam - Vinabridge",
       "address": "Lô CN 3.2F, KCN Đình Vũ thuộc khu kinh tế Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, Tp Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CES18) - CV 12457/HQKV3-NVHQ] | CV 1656/GSQL-GQ5 ngày 29/12/2023",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CES18; Mã cảng/kho: VNV96; MST: 0200107511) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1656/GSQL-GQ5 ngày 29/12/2023",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "VINABRIDGE",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW05",
+      "code": "03TGW28",
       "name": "KNQ VT BIEN FALCON",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty cổ phần thương mại và vận tải biển FALCON",
       "address": "Lô đất 190 đường 356 phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW02) - CV 12457/HQKV3-NVHQ] | CV 1083/GSQL-GQ5 ngày 05/11/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW02; Mã cảng/kho: VNNLML; MST: 0200807739) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1083/GSQL-GQ5 ngày 05/11/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03CEW03",
+      "code": "03TGW23",
       "name": "KNQ CTY VIETTRANS HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty CP giao nhận kho vận ngoại thương Hải Phòng (Viettrans Hải Phòng)",
       "address": "Bãi contrainer VNT logistics Hải Phòng, đường 365 Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Chờ CV chính thức mã mới — Slide hội nghị ghi 03EEW16, đang rà soát đầu mã 03TG] | [Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 1 (03TG) - CV 12457/HQKV3-NVHQ] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW03; Mã cảng/kho: VNNAAL; MST: 0200128737) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EEW06",
+      "code": "03EEW17",
       "name": "KNQ CTY KHO LANH DKP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty CP quản lý và khai thác kho lạnh DKP",
       "address": "Lô KB 2.11, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW05) - CV 12457/HQKV3-NVHQ] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW05; Mã cảng/kho: VNNKIL; MST: 0201802645) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW08",
+      "code": "03TGW25",
       "name": "KNQ VT BIEN FALCON 2",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan 2 - Công ty cổ phần thương mại và vận tải biển FALCON",
       "address": "Lô CN3.3D KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW06) - CV 12457/HQKV3-NVHQ] | theo CV 1216/GQ 5 ngày 22/7/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW06; Mã cảng/kho: VNNLGL; MST: 0200807739) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | theo CV 1216/GQ 5 ngày 22/7/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267674,7 +267905,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Pan Hải An",
       "address": "KCN Nam Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Giữ nguyên mã từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 1030/GSQLGQ5 ngày 23/6/2020",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 3 (03CE) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 1030/GSQLGQ5 ngày 23/6/2020",
       "category": "Địa Điểm Tập Kết Hàng",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
@@ -267684,8 +267915,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Honda Logicom (Việt Nam)",
       "address": "",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW09) - CV 12457/HQKV3-NVHQ] | CV 1578/GQ5 ngày 16/12/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW09; Mã cảng/kho: VNNRX; MST: 3701576703-004) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1578/GQ5 ngày 16/12/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -267694,28 +267925,28 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty TNHH Quản lý chuỗi cung ứng quốc tế Jusda Việt Nam",
       "address": "Nhà kho B1, B2, B3, B4 Lô CN1N, KCN và dịch vụ Hàng hải (Deep C2B), khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW11) - CV 12457/HQKV3-NVHQ] | CV 1177/GQ5 ngày 19/9/2023",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW11; Mã cảng/kho: VNV83; MST: 2300328130) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1177/GQ5 ngày 19/9/2023",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03CEW12",
+      "code": "03EEW22",
       "name": "KNQ ICD NAM DINH VU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty Cổ phần ICD Nam Đình Vũ",
       "address": "Cảng cạn Nam Đình Vũ, địa chỉ: Km 9, đường 356, phường Đông Hải, TP. Hải Phòng",
-      "notes": "[Chờ CV chính thức mã mới — Slide hội nghị ghi 03CEW22 → 03EEW22] | [Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 2 (03EE) - CV 12457/HQKV3-NVHQ] | CV 2045/GSQL-NV5 NGÀY 05/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ theo CV 25992: 03CEW22 / Mã trước đó: 03CEW12; Mã cảng/kho: VNVH6; MST: 0109200092) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2045/GSQL-NV5 NGÀY 05/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGC08",
+      "code": "03TGC35",
       "name": "CONT. MINH THANH CFS",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm thu gom hàng lẻ CFS - Cty TNHH container Minh Thành",
       "address": "Đường đi Đình Vũ, P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC02) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC02; Mã cảng/kho: VNFAR; MST: 0200667880) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267729,23 +267960,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC09",
+      "code": "03TGC30",
       "name": "CFS CTY CP TD DT HTM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Cty cổ phần tập đoàn đầu tư HTM",
       "address": "Hải Thành, Dương Kinh, Hải Phòng`",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC04) - CV 12457/HQKV3-NVHQ] | đổi tên theo 1031/QĐ-TCHQ ngày 02/5/2024",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC04; Mã cảng/kho: VNNFY; MST: 0200504886) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | đổi tên theo 1031/QĐ-TCHQ ngày 02/5/2024",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC10",
+      "code": "03TGC36",
       "name": "CTY TIEP VAN SITC DV",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm thu gom hàng lẻ ở nội địa (CFS) - Cty TNHH tiếp vận SITC - Đình Vũ",
       "address": "Lô CN 3.3B, KCN Đình Vũ, phường Đông Hải 2, quận Hải An, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC10) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC10; Mã cảng/kho: VNFDM; MST: 0201145622) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267769,15 +268000,26 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGC13",
+      "code": "03TGC37",
       "name": "CTY TNHH HA HUNG HAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Hà Hưng Hải",
       "address": "Khu B, khu dịch vụ cuối tuyến Đình Vũ, phường Nam Hải, quận Hải An, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC13) - CV 12457/HQKV3-NVHQ] | Cập nhật địa chỉ theo QĐ 108 25/01/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC13; Mã cảng/kho: VNHHH; MST: 0200903802) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cập nhật địa chỉ theo QĐ 108 25/01/2022",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "HÀ HƯNG HẢI",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03EEC14",
+      "name": "CTY CP TVAN DINH VU",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Công ty cổ phần tiếp vận Đình Vũ",
+      "address": "Khu vực Cảng Đình Vũ, P. Đông Hải 2, Q. Hải An, TP. Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "ten_thuong_goi": "ĐÌNH VŨ LOG",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
       "code": "03EEC15",
@@ -267795,28 +268037,28 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty CP đầu tư VIDIFI Duyên Hải",
       "address": "Cuối tuyến đường Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC16) - CV 12457/HQKV3-NVHQ] | CV đến 2011/GSQL-GQ5 ngày 20/12/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC16; Mã cảng/kho: VNFDY; MST: 0201086857) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2011/GSQL-GQ5 ngày 20/12/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC17",
+      "code": "03TGC38",
       "name": "CTY VIDIFI DUYEN HAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP đầu tư VIDIFI Duyên Hải",
       "address": "Cuối tuyến đường Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC17) - CV 12457/HQKV3-NVHQ] | CV đến 2035/GSQL-GQ5 ngày 26/12/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC17; Mã cảng/kho: VNFDY; MST: 0200667880) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2035/GSQL-GQ5 ngày 26/12/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGC18",
+      "code": "03TGC39",
       "name": "CTY TIEP VAN SITC DV",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra tập trung - Công ty TNHH Tiếp vận SITC - Đình Vũ",
       "address": "Lô đất CN3.3B, KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC18) - CV 12457/HQKV3-NVHQ] | QĐ 1747/QĐ-TCHQ ngày 13/6/2014",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC18; Mã cảng/kho: VNV63; MST: 0201145622) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ 1747/QĐ-TCHQ ngày 13/6/2014",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "SITC DV",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -267826,8 +268068,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra tập trung - Công ty TNHH Container Minh Thành",
       "address": "Số 189 Đình Vũ - Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC19) - CV 12457/HQKV3-NVHQ] | CV 7136/HQHP-GSQL ngày 5/6/2020",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC19; Mã cảng/kho: VNV02; MST: 0200667880) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 7136/HQHP-GSQL ngày 5/6/2020",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267846,8 +268088,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty Cổ phần Tân Cảng 128 - Hải Phòng",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC22) - CV 12457/HQKV3-NVHQ] | CV 1307/GQ5 ngày 13/7/2021",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC22; Mã cảng/kho: VNFEO; MST: 0200870931) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1307/GQ5 ngày 13/7/2021",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -267861,13 +268103,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03CEC24",
+      "code": "03CEC40",
       "name": "CTY CANG HAI PHONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty Cổ phần cảng Hải Phòng",
       "address": "bến cảng số 3, số 4 khu bBến cảng Lạch Huyện thuộc cảng biển Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC24) - CV 12457/HQKV3-NVHQ] | CV 97/GSQL-GQ5 ngày 31/3/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC24; Mã cảng/kho: VNVE7/VNLHH; MST: 0202267038) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 97/GSQL-GQ5 ngày 31/3/2025",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "HTIT / TIL",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
@@ -267899,8 +268141,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH MEDLOG VIETNAM DEPOTS",
       "address": "Lô KB1.8 và Lô CN4.4, Khu công nghiệp Minh Phương Đình Vũ, thuộc Khu kinh tế Đình Vũ - Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC27) - CV 12457/HQKV3-NVHQ] | CẤP MỚI 2101/GSQL-NV5 ngày 12/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC27; Mã cảng/kho: VNVH10; MST: 0201272677) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CẤP MỚI 2101/GSQL-NV5 ngày 12/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "MEDLOG",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -267941,8 +268183,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cảng Tân Cảng-189 Hải Phòng - Cty CP Tân Cảng 189 Hải Phòng",
       "address": "P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES02) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES02; Mã cảng/kho: VNCTN; MST: 0201183522) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "TÂN CẢNG 189",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -267972,18 +268214,18 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cảng chuyên dùng xăng dầu 19/9 - Cty CP 19-9",
       "address": "P. Đông Hải 2, Q.Hải An, TP.Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES05) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES05; Mã cảng/kho: VNONN; MST: 0200656769) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03CES06",
+      "code": "03CES30",
       "name": "CANG LACH HUYEN HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho cảng Lạch Huyện - Công ty TNHH Cảng Container quốc tế Hải Phòng",
       "address": "Thị trấn Cát Hải, huyện Cát Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES06) - CV 12457/HQKV3-NVHQ] | CV 5843/HQHP-GSQL",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES06; Mã cảng/kho: VNCLH; MST: 0201222436) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 5843/HQHP-GSQL",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "TC-HICT",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
@@ -267998,13 +268240,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGS09",
+      "code": "03TGS53",
       "name": "CTY TAN CANG 128",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP Tân Cảng 128",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES09) - CV 12457/HQKV3-NVHQ] | CV 11906/HQHP-CNTT ngày 22/9/2020",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES09; Mã cảng/kho: VNTCE; MST: 0200145316) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 11906/HQHP-CNTT ngày 22/9/2020",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "TÂN CẢNG 128",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -268049,13 +268291,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03CES14",
+      "code": "03CES31",
       "name": "CONTAINER HATECO HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Cảng Container Quốc tế Hateco Hải Phòng",
       "address": "Khu bến cảng Lạch Huyện, khu kinh tế Đình Vũ - Cát Hải, thị trấn Cát Hải, huyện Cát Hải, Tp. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES14) - CV 12457/HQKV3-NVHQ] | CV 65/GSQL-GQ5 ngày 16/01/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES14; Mã cảng/kho: VNHHP; MST: 0202150103) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 65/GSQL-GQ5 ngày 16/01/2025",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "HATECO",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
@@ -268065,8 +268307,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Dịch vụ hàng hải Hải Minh",
       "address": "Lô KB1.2, Khu công nghiệp Minh Phương Đình Vũ, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EES15) - CV 12457/HQKV3-NVHQ] | CV 1561/GSQL-GQ5 ngày 06/10/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EES15; Mã cảng/kho: VNVG8; MST: 0201624350) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1561/GSQL-GQ5 ngày 06/10/2025",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "HẢI MINH",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -268091,13 +268333,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW03",
+      "code": "03TGW24",
       "name": "KNQ CTY VIDIFI DHAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty CP đầu tư VIDIFI Duyên Hải",
       "address": "Cuối tuyến đường Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEW03) - CV 12457/HQKV3-NVHQ] | CV đến 2011/GSQL-GQ5 ngày 20/12/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEW03; Mã cảng/kho: VNNLV; MST: 0201086857) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2011/GSQL-GQ5 ngày 20/12/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -268121,23 +268363,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03TGW11",
+      "code": "03EEW06",
       "name": "KNQ SITC DINH VU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Cty TNHH tiếp vận SITC Đình Vũ",
       "address": "Lô CN3, 3C, KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEW06) - CV 12457/HQKV3-NVHQ] | CV 118/GQ5 ngày 17/01/2020",
+      "notes": "[Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 1 (03TG) - CV 12457/HQKV3-NVHQ] | CV 118/GQ5 ngày 17/01/2020",
       "category": "Địa Điểm Tập Kết Hàng",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGW07",
+      "code": "03TGW26",
       "name": "KNQ TAN CANG 128",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty CP Tân Cảng 128",
       "address": "Khu Hạ Đoạn 2, P. Đông Hải, Hải An, Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEW07) - CV 12457/HQKV3-NVHQ] | CV 11906/HQHP-CNTT ngày 22/9/2020",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEW07; Mã cảng/kho: VNNHBL; MST: 0200870931) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 11906/HQHP-CNTT ngày 22/9/2020",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
@@ -268331,13 +268573,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACR6",
+      "code": "03PAX31",
       "name": "CTY NAKASHIMA VN C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Nakashima Việt Nam",
       "address": "Lô CN2.2B- KCN Đình Vũ, P. Đông Hải II, Q. Hải An, Tp. Hải Phòng.",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200656688 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC12 / Mã trung gian: 03PACR6; MST: 0200656688) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -268441,13 +268683,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACS6",
+      "code": "03PAX26",
       "name": "CTY CO KHI RK C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH cơ khí RK",
       "address": "Lô CN3.2K- KCN Đình Vũ, P. Đông Hải II, Q. hải An. Tp. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201162843 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC26 / Mã trung gian: 03PACS6; MST: 0201162843) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -268511,13 +268753,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACT2",
+      "code": "03PAX37",
       "name": "CT MAY HONG YUAN C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH chế tạo may Hong Yuan Việt Nam",
       "address": "Lô L2.6, L2.12 - KCN Đồ Sơn, Q. Đồ Sơn, tp. Hải Phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC36 / Mã trung gian: 03PACT2; MST: 0200804174) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -268601,13 +268843,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACT9",
+      "code": "03PAX64",
       "name": "CTY AURORA ART C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Aurora Art",
       "address": "Nhà Xưởng X1, X2 - KCN Đồ Sơn, Q. Đồ Sơn, tp. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200657191 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC46 / Mã trung gian: 03PACT9; MST: 0200657191) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -268741,13 +268983,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACV2",
+      "code": "03NKY69",
       "name": "CTY RAYHO VIET NAM C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Rayho Việt Nam",
       "address": "Lô A6 - KCN Nhật Bản - Hải Phòng Hải Phòng, H. An Dương, Tp. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200661046 - CSSX: Hồng An - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC64 / Mã trung gian: 03PACV2; MST: 0200661046) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -268841,13 +269083,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACW1",
+      "code": "03PAX76",
       "name": "GIAY NAN I VN C",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty TNHH Giày nan I Việt Nam",
       "address": "Lô L3.1, L3.2 - KCN Đồ Sơn, Q. Đồ Sơn, tp. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200822286 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC76 / Mã trung gian: 03PACW1; MST: 0200822286) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -268951,13 +269193,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACX0",
+      "code": "03PAX96",
       "name": "HOA DAU XO SOI DK",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty CP hóa dầu và xơ sợi dầu khí",
       "address": "KCN Đình Vũ, Đông Hải 2, Hải An, Hải PHòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC96 / Mã trung gian: 03PACX0; MST: 0102681774) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -268971,13 +269213,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACX2",
+      "code": "03PAX98",
       "name": "JX NIPPON OIL ENERGY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH JX nippon Oil & Energy Việt Nam",
       "address": "Lô CN5.3G-KCN Đình Vũ, Đông hải 2, Hải An, Hải Phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKC98 / Mã trung gian: 03PACX2; MST: 0201279048) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -269021,13 +269263,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACX7",
+      "code": "03PAXAE",
       "name": "CTY FU MINH VIET NAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH ngành gỗ Fu Ming Việt Nam",
       "address": "Lô đất L1.1-L1.4 và L1.27-L1.30, KCN Đồ Sơn, phường Ngọc Xuyên, quận Đồ Sơn, TP. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201642906 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ] | CV 14/HQHP-GSQL ngày 04/01/2021",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCAF / Mã trung gian: 03PACX7; MST: 0201642906) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 14/HQHP-GSQL ngày 04/01/2021",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -269041,13 +269283,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACX9",
+      "code": "03PAXAI",
       "name": "DAU NHON CHERVON VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH dầu nhờn Chevron Việt Nam",
       "address": "Lô F4, Khu công nghiệp Đình Vũ, phường Đông Hải, quận Hải An, TP. Hải Phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCAI / Mã trung gian: 03PACX9; MST: 0200115417) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -269111,13 +269353,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACY6",
+      "code": "03NKXBX",
       "name": "CTY V&L PACKAGING VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH V&L Parkaging",
       "address": "Lô CN11, KCN Tân Liên, xã Tân Liên, huyện Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201297826 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ] | CV 2972/HQHP-GSQL ngày 30/3/2021",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACBY / Mã trung gian: 03PACY6; MST: 0201297826) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2972/HQHP-GSQL ngày 30/3/2021",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -269181,13 +269423,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACZ4",
+      "code": "03NKXAX",
       "name": "CTY YESUN TECH VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Chân công trình - Công ty TNHH Yesun Tech Việt Nam",
       "address": "Nhà xưởng 2, lô I-1, KCN Tràng Duệ, KKT Đình Vũ - Cát Hải, xã Hồng Phong, huyện An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201787789 - CSSX: An Phong - CV 12457/HQKV3-NVHQ] | Cv 8609 /HQHP-GSQL ngày 14/7/2017",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCAY / Mã trung gian: 03PACZ4; MST: 0201787789) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cv 8609 /HQHP-GSQL ngày 14/7/2017",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -269271,13 +269513,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACEH",
+      "code": "03PAXBL",
       "name": "CTY TNHH SUHIL VINA",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH SUHIL VINA",
       "address": "Lô đất CN 1B, khu CN Deep C 2B, KKT Đình Vũ-Cát Hải, phường Đông Hải, quận Hải An, TP. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201885810 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | Cấp theo CV 15573/HQHP-GSQL ngày 27/11/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCBK / Mã trung gian: 03PACEH; MST: 0201885810) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 15573/HQHP-GSQL ngày 27/11/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -269651,13 +269893,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACEZ",
+      "code": "03PAXES",
       "name": "CT TNHH TAMADA VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH Tamada Việt Nam",
       "address": "lô CN4.4B, KCN Đình Vũ, P. Đông Hải 2, Q. Hải An, HP",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201347234 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCE8 / Mã trung gian: 03PACEZ; MST: 0201347234) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -269721,13 +269963,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACFB",
+      "code": "03PAXF9",
       "name": "CT NHOM BETA VIETNAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Công ty TNHH Nhôm Beta Việt Nam",
       "address": "Lô L2.2, L2.3, L2.4, Khu công nghiệp Đồ Sơn, TP. Hải Phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCF5 / Mã trung gian: 03PACFB; MST: 0201650424) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -269931,13 +270173,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACHC",
+      "code": "03PACK6",
       "name": "QUOC TE VINH THANH",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH đầu tư thương mại quốc tế Vĩnh Thành",
       "address": "Thôn Xuân Đông, xã Ngũ Phúc, huyện Kiến Thuỵ, TP Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202239993 - CSSX: Kiến Hải - CV 12457/HQKV3-NVHQ] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCK6 / Mã trung gian: 03PACHC; MST: 0202239993) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -269951,33 +270193,33 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACFM",
+      "code": "03PACK8",
       "name": "CTY TNHH XIONGTAI VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH XIONGTAI Việt Nam",
       "address": "Nhà xưởng RBF.A1, RBF.A2, RBF.A4, RBF.B1, RBF.B2, RBF.B3, RBF.B4 tại lô CN4-02 (thuê lại của Công ty TNHH phát triển Công nghiệp BW Đông Hải), KPTQ & KCN Nam Đình Vũ (khu 1), thuộc KKT Đình Vũ - Cát Hải, phường Đông Hải 2, quận Hải An, Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202259090 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCK8 / Mã trung gian: 03PACFM; MST: 0202259090) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACHE",
+      "code": "03PACK9",
       "name": "CT TNHH ZHENG XIN VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH ZHENG XIN Việt Nam",
       "address": "Lô L1.22A và L1.22B KCN Đồ Sơn, phường Ngọc Xuyên, quận Đồ Sơn, TP Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201771041 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCK9 / Mã trung gian: 03PACHE; MST: 0201771041) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 235/HQKV3-NVHQ ngày 26/3/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACFN",
+      "code": "03PACL1",
       "name": "CTY JING SHENG VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Jing Sheng Việt Nam",
       "address": "Lô đất L7.1, L7.2B, L7.6, L7.7B KCN Đồ Sơn Hải Phòng, P Ngọc Xuyên, Q Đồ Sơn, TP Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202027082 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ] | CV 2655/HQKV3-NVHQ ngày 10/6/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCL1 / Mã trung gian: 03PACFN; MST: 0202027082) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2655/HQKV3-NVHQ ngày 10/6/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270011,23 +270253,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACHG",
+      "code": "03PACL5",
       "name": "CTY SHENGYUAN VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Shengyuan Việt Nam",
       "address": "Unit 1, Nhàxưởng RBF 06 (thuê lại của Công ty TNHH Classic Leaf Việt Nam), Lô CN15-02, Khu phi thuếquan và Khu công nghiệp Nam Đình Vũ(Khu 1), thuộc Khu kinh tếĐình Vũ-Cát Hải, phường Đông Hải 2, quận Hải An, thành phốHải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202285527 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 3889/HQKV3-NVHQ ngày 11/7/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCL5 / Mã trung gian: 03PACHG; MST: 0202285527) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 3889/HQKV3-NVHQ ngày 11/7/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACFQ",
+      "code": "03NKCFQ",
       "name": "LONGSTAR LIGHTING",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Longstar Lighting (Việt Nam Hải Phòng)",
       "address": "Nhà xưởng Lô P7 (thuê lại của Công ty cổ phần Tường Viên Grand Park) thuộc lô P-7, Khu công nghiệp Tràng Duệ thuộc Khu kinh tế Đình Vũ-Cát Hải, phường An Phong, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 4901/HQKV3-NVHQ ngày 07/8/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACFQ; MST: 0202110774) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 4901/HQKV3-NVHQ ngày 07/8/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -270041,13 +270283,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACHI",
+      "code": "03PACM0",
       "name": "POGOR PRECISION",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Pogor Precision Metal (VN)",
       "address": "Unit 1 và 3, nhà xưởng RBF 01 (thuê của Công ty TNHH Classic Leaf Việt Nam), Lô CN15-02, Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (Khu 1), thuộc Khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202265802 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 7331/HQKV3-NVHQ ngày 15/10/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCM0 / Mã trung gian: 03PACHI; MST: 0202265802) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 7331/HQKV3-NVHQ ngày 15/10/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270071,23 +270313,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACHK",
+      "code": "03PACM3",
       "name": "CTY NOI THAT JIAHE",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH nội thất thông minh Jiahe Việt Nam",
       "address": "Nhà xưởng X1 thuộc lô CN12- 02B3 và nhà xưởng X2 thuộc lô CN12-02B2 (thuê của Công ty Cổ phần Tường Viên Green Land), Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (khu 1), thuộc Khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202313414 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 8809/HQKV3-NVHQ ngày 24/11/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCM3 / Mã trung gian: 03PACHK; MST: 0202313414) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8809/HQKV3-NVHQ ngày 24/11/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACFT",
+      "code": "03NKCFT",
       "name": "CT HAIYUE MACHINERY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Haiyue Machinery Manufacturing",
       "address": "Nhà xưởng P1.4, thuộc lô P-1 Khu công nghiệp Tràng Duệ, Khu kinh tế Đình Vũ-Cát Hải, phường An Phong, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 8809/HQKV3-NVHQ ngày 24/11/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACFT; MST: 0202314785) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8809/HQKV3-NVHQ ngày 24/11/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -270131,43 +270373,43 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACFY",
+      "code": "03PACM9",
       "name": "CTY TNHH ORPC VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH ORPC Việt Nam",
       "address": "Lô CN 7.2D, Khu công nghiệp DEEP C 2A, thuộc Khu kinh tế Đình VũCát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202181327 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 9710/HQKV3-NVHQ ngày 18/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCM9 / Mã trung gian: 03PACFY; MST: 0202181327) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 9710/HQKV3-NVHQ ngày 18/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACDI",
+      "code": "03NKCDI",
       "name": "CTY DA THIEN TUONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH thương mại và sản xuất đá Thiên Tường",
       "address": "Thôn 9, xã Việt Khê, thành phố Hải Phòng (nhà xưởng thuê của Ông Nguyễn Sơn Hải)",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 9710/HQKV3-NVHQ ngày 18/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACDI; MST: 0202306054) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 9710/HQKV3-NVHQ ngày 18/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACDJ",
+      "code": "03PACN1",
       "name": "DEXTRA TECHNOLOGY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Dextra Technology (Việt Nam)",
       "address": "Lô CN7-02, Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (Khu 1) thuộc Khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202238407 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 10124/HQKV3-NVHQ ngày 30/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCN1 / Mã trung gian: 03PACDJ; MST: 0202238407) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 10124/HQKV3-NVHQ ngày 30/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACFW",
+      "code": "03PACN2",
       "name": "CTY REVOTOOL VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Revotool Việt Nam",
       "address": "Lô CN26-03, Khu phi thuế quan và Khu công nghiệp Nam Đình Vũ (Khu 1) thuộc Khu kinh tế Đình Vũ-Cát Hải, phường Đông Hải, thành phố Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202283248 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ] | CV 10124/HQKV3-NVHQ ngày 30/12/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCN2 / Mã trung gian: 03PACFW; MST: 0202283248) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 10124/HQKV3-NVHQ ngày 30/12/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270221,14 +270463,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACGD",
+      "code": "03PJCGD",
       "name": "HQ KCX KCN HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm tập kết hàng do Chi cục HQ KCX và KCN quản lý",
       "address": "",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACGD; MST: 0800305385) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
       "code": "03PAO01",
@@ -270371,23 +270613,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXA1",
+      "code": "03PAX13",
       "name": "ZHONGXIN YATAI VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho - Cty TNHH ZhongXin YaTai Việt Nam",
       "address": "Lô 1.9A, 1.9B KCN Đồ Sơn - Hải Phòng",
-      "notes": "dừng theo CV 8261/HQHP-GSQL ngày 09/9/2024",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX13 / Mã trung gian: 03PAXA1; MST: 0201290482) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 8261/HQHP-GSQL ngày 09/9/2024",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAXA2",
+      "code": "03PAX14",
       "name": "HUGE GAIN HOLDINGS X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Nhà xưởng X3 - Cty TNHH Huge Gain Holdings Việt Nam",
       "address": "Tại nhà xưởng X3, KCN Đồ Sơn",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX14 / Mã trung gian: 03PAXA2; MST: 0200538130) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270401,13 +270643,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAXA4",
+      "code": "03PAX16",
       "name": "CTY VPP WANLI VN X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho - Cty TNHH văn phòng phẩm Wanli Việt nam",
       "address": "KCN Đồ Sơn Hải Phòng",
-      "notes": "mở lại theo CV 9806/HQHP-GSQL ngày 24/10/2024",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX16 / Mã trung gian: 03PAXA4; MST: 0200675105) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo CV 9806/HQHP-GSQL ngày 24/10/2024",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270561,13 +270803,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAXB7",
+      "code": "03PAX35",
       "name": "CHUNG YANG FOODS VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho - Cty tNHH Chung Yang Foods Việt nam",
       "address": "Lô 1/2 L3.5A KCN Đồ Sơn, Hải phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX35 / Mã trung gian: 03PAXB7; MST: 0201193908) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270601,13 +270843,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXB9",
+      "code": "03PAX39",
       "name": "DAU TU SONG HAO",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đầu Tư SONG HAO",
       "address": "Nhà Xưởng X6 -KCN Đồ Sơn Hải Phòng, Tp. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200748868 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX39 / Mã trung gian: 03PAXB9; MST: 0200748868) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270681,13 +270923,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXC6",
+      "code": "03PAX48",
       "name": "CTY CO KHI RK X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH cơ khí RK",
       "address": "Lô CN3.2K KCN Đình Vũ, Đông Hải 2, Hải An, Hải phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0201162843 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX48 / Mã trung gian: 03PAXC6; MST: 0201162843) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270721,13 +270963,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXC9",
+      "code": "03NKXC9",
       "name": "CTY SHINYONG VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH SHINYONG Việt Nam",
       "address": "Nhà xưởng của Công ty CP nội thất và kim khí ACE, Lô CN4, KCN Nam Cầu Kiền, Kiền Bái, Thủy Nguyên, Hải phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201282442 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAXC9; MST: 0201282442) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -270781,13 +271023,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXD4",
+      "code": "03PAX59",
       "name": "CT MAY HONG YUAN X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH chế tạo may Hong Yuan Việt Nam",
       "address": "KCN Đồ Sơn, Hải Phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX59 / Mã trung gian: 03PAXD4; MST: 0200804174) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270841,13 +271083,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAXD8",
+      "code": "03PAX65",
       "name": "GIAY NAN I VN X",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Giày nan I Việt Nam",
       "address": "KCN Đồ Sơn, Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200822286 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKX65 / Mã trung gian: 03PAXD8; MST: 0200822286) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270921,23 +271163,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZA0",
+      "code": "03PAY91",
       "name": "CTY NU TRANG D-Q",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH nữ trang D&Q",
       "address": "Số 9 Cát Bi, Q. Hải An, Tp. Hải Phòng",
-      "notes": "dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKZ01 / Mã trung gian: 03PAZA0; MST: 0200669285) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZA1",
+      "code": "03PAY90",
       "name": "CTY TNHH SINCHI VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH Sinchi Việt Nam",
       "address": "Lô L1.6, L1.7 và 1/2 L1.8, Khu công nghiệp Đồ Sơn, TP. Hải Phòng",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0200787754 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKZ02 / Mã trung gian: 03PAZA1; MST: 0200787754) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -270951,13 +271193,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZA2",
+      "code": "03NKZA2",
       "name": "CTY CRYSTAL SWEATER",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH Crystal Sweater Việt Nam",
       "address": "Nhà xưởng E6, E7, E8, E9, Khu CN7, KCN Tràng Duệ, huyện An Dương, Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZA2; MST: 0201288677) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -270981,13 +271223,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZA5",
+      "code": "03NKZA5",
       "name": "CTY KANSAI FELT VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Kansai Felt (Việt Nam)",
       "address": "Nhà xưởng E5, Lô E, Khu CN7, KCN Tràng Duệ, H. An Dương, TP> Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201406793 - CSSX: An Phong - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZA5; MST: 0201406793) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271041,14 +271283,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC10",
+      "code": "03NKY12",
       "name": "CTY CO KHI VIET NHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH cơ khí Việt Nam",
       "address": "Km 9, Vật cách, Quán Toan, Hồng Bàng, TP. Hải Phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC10; MST: 0200116530) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
       "code": "03PAC11",
@@ -271211,13 +271453,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC31",
+      "code": "03NKY31",
       "name": "CTY XI MANG CHINFON",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty xi măng Chinfon",
       "address": "Thôn Tràng Kênh, Minh Đức, Thủy Nguyên, Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC31; MST: 0200110200) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271251,53 +271493,53 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC37",
+      "code": "03NKY37",
       "name": "CTY DAMEN-SONG CAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH Đóng tàu Damen Sông Cấm",
       "address": "Xã Hoàng Động, Thuỷ Nguyên, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200767645 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC37; MST: 0200767645) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC38",
+      "code": "03NKY38",
       "name": "DONG TAU SONG CAM 2",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP đóng tàu Sông Cấm",
       "address": "xã An Hồng, huyện An Dương, Tp. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200168673 - CSSX: Hồng An - CV 12457/HQKV3-NVHQ] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC38; MST: 0200168673) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC40",
+      "code": "03NKY40",
       "name": "CTY TNHH DAISO VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm kiểm tra - Cty TNHH DAISO Việt Nam",
       "address": "Km 35, Quốc lộ 10, thôn Đâu Kiên, xã Quốc Tuấn, huyện An Lão, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201200217 - CSSX: An Quang - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC40; MST: 0201200217) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC41",
+      "code": "03PJD51",
       "name": "CTY TAP DOAN HO GUOM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty Cổ phần tập đoàn Hồ Gươm",
       "address": "Xã An Hưng, huyện An Dương, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC41; MST: 0100100181) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 9684/HQHP-GSQL ngày 13/10/2022",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
-      "code": "03PAC42",
+      "code": "03NKY44",
       "name": "CTY THOAI ANH KHOA",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH thương mại Thoại Anh Khoa",
       "address": "Điểm công nghiệp Cầu Nghìn, xã Hưng Nhân, huyện Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | Cấp theo CV 14286/HQHP-GSQL ngày 31/10/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC42; MST: 0201194771) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 14286/HQHP-GSQL ngày 31/10/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271321,23 +271563,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC46",
+      "code": "03NKY46",
       "name": "CTY VIKKY SLI VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH VIKKY SLI Việt Nam",
       "address": "Km88+900 quốc lộ 5, xã Nam Sơn, huyện An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200870963 - CSSX: An Dương - CV 12457/HQKV3-NVHQ] | Cấp theo CV 16327/HQHP-GSQL ngày 10/12/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC46; MST: 0200870963) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Cấp theo CV 16327/HQHP-GSQL ngày 10/12/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC47",
+      "code": "03NKY47",
       "name": "CT XIANG FU VIET NAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Xiang Fu Việt Nam",
       "address": "K19, quốc lộ 10, xã Kiền Bái, huyện Thủy Nguyên, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201732941 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ] | CV đến 17026/HQHP-GSQL ngày 21/12/2018",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC47; MST: 0201732941) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 17026/HQHP-GSQL ngày 21/12/2018",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271361,33 +271603,33 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC53",
+      "code": "03NKY59",
       "name": "CT FORVER TRUE VB VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Forver True Vĩnh Bảo Việt Nam",
       "address": "Lô CN 16, CCN Tân Liên, huyện Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV đến 1224/HQHP-GSQL ngày 23/01/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC53; MST: 0201850938) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 1224/HQHP-GSQL ngày 23/01/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC54",
+      "code": "03PJX54",
       "name": "CTY TNHH VIETORY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Vietory",
       "address": "Xã Hiệp An, huyện Kinh Môn, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0801094592 - CSSX: Kinh Môn - CV 12457/HQKV3-NVHQ] | CV đến 2769/HQHP-GSQL ngày 01/03/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC54; MST: 0801094592) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2769/HQHP-GSQL ngày 01/03/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
-      "code": "03PAC55",
+      "code": "03NKY55",
       "name": "CT TOP FOAM VIET NAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH TOP FOAM Việt Nam",
       "address": "Km19 quốc lộ 10, xã Kiều Bái, huyện Thủy Nguyên, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201885666 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ] | CV đến 2769/HQHP-GSQL ngày 01/03/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC55; MST: 0201885666) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV đến 2769/HQHP-GSQL ngày 01/03/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271401,23 +271643,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAC62",
+      "code": "03PJB62",
       "name": "CTY QT THANH SANG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH quốc tế Thanh Sang",
       "address": "Thôn Tất Thượng, xã Cộng Lạc, huyện Tứ Kỳ, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0201136956 - CSSX: Lạc Phượng - CV 12457/HQKV3-NVHQ] | CV 4421/HQHP-GSQL ngày 8/4/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC62; MST: 0201136956) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 4421/HQHP-GSQL ngày 8/4/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
-      "code": "03PAC63",
+      "code": "03NKY64",
       "name": "CTY TM VA BB VI LAM",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH thương mại và bao bì Vĩ Lâm",
       "address": "CCN An Lão, thị trấn An Lão, huyện An Lão, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200938932 - CSSX: An Lão - CV 12457/HQKV3-NVHQ] | CV 4421/HQHP-GSQL ngày 8/4/2019",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC63; MST: 0200938932) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 4421/HQHP-GSQL ngày 8/4/2019",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271531,13 +271773,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAC99",
+      "code": "03NKX98",
       "name": "CTY TNHH CN TONGYUAN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH công nghiệp TONGYUAN",
       "address": "Km19, quốc lộ 10, xã Kiền Bái, huyện Thủy Nguyên, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201932122 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ] | mở lại theo CV 11293/HQHP-GSQL ngày 23/11/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC99; MST: 0201932122) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo CV 11293/HQHP-GSQL ngày 23/11/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271581,14 +271823,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACAH",
+      "code": "03NKXAH",
       "name": "CTY TNHH HOA THANH",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Hoa Thành",
       "address": "Thôn Trâm Khê, xã Đại Thắng, huyện Tiên Lãng, TP. Hải Phòng",
-      "notes": "CV 2675/HQHP-GSQL ngày 27/02/2020",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACAH; MST: 0200591279) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 2675/HQHP-GSQL ngày 27/02/2020",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
       "code": "03PACAK",
@@ -271601,13 +271843,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACAP",
+      "code": "03NKCA0",
       "name": "CTY VAN VIET NHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Van Việt Nhật",
       "address": "Thửa đất số 68, thôn Tiến Nông, xã Đại Bản, huyện An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201586747 - CSSX: Hồng An - CV 12457/HQKV3-NVHQ] | mở lại theo CV 9622/HQHP-GSQL ngày 06/10/2023",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACAP; MST: 0201586747) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo CV 9622/HQHP-GSQL ngày 06/10/2023",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271651,13 +271893,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACAV",
+      "code": "03PJXAV",
       "name": "CTY TNHH SHUN RONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH SHUN RONG",
       "address": "Lô CN1 CCN Cộng Hòa, xã Cộng Hòa, huyện Kim Thành, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0801142493 - CSSX: Lai Khê - CV 12457/HQKV3-NVHQ] | CV 9961/HQHP-GSQL ngày 10/8/2020",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACAV; MST: 0801142493) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 9961/HQHP-GSQL ngày 10/8/2020",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
@@ -271691,13 +271933,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACBL",
+      "code": "03PJXBL",
       "name": "CTY CP VEN INTER VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP Venture International",
       "address": "Km40, quốc lộ 5A, thị trấn Lai Cách, huyện Cẩm Giàng, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0800005529 - CSSX: Cẩm Giàng - CV 12457/HQKV3-NVHQ] | CV 14/HQHP-GSQL ngày 04/01/2021",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACBL; MST: 0800005529) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 14/HQHP-GSQL ngày 04/01/2021",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
@@ -271711,13 +271953,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACBP",
+      "code": "03PJXBD",
       "name": "CTY TM BINH NGUYEN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH TM Bình Nguyên",
       "address": "Lô CN2, CCN Đoàn Tùng, xã Đoàn Tùng, huyện Thanh Miện, tỉnh Hải Dương",
-      "notes": "[Từ 01/01/2027 chuyển về HQ Hải Dương (03PJ) - MST: 0801244375 - CSSX: Nguyễn Lương Bằng - CV 12457/HQKV3-NVHQ] | CV 651/HQHP-GSQL ngày 19/01/2021",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACBP; MST: 0801244375) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 651/HQHP-GSQL ngày 19/01/2021",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
@@ -271751,13 +271993,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACCD",
+      "code": "03NKXXB",
       "name": "CTY TNHH EASILY",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Easily",
       "address": "Lô CN05, CCN Tân Liên, xã Tân Liên, huyện Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200844113 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ] | mở lại theo CV 9806/HQHP-GSQL ngày 24/10/2024",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACCD; MST: 0200844113) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | mở lại theo CV 9806/HQHP-GSQL ngày 24/10/2024",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -271971,13 +272213,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACDA",
+      "code": "03NKXDA",
       "name": "CTY CP CK XD AME",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần cơ khí xây dựng AMECC",
       "address": "Km 35, quốc lộ 10, xã Quốc Tuấn, huyện An Lão, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200786983 - CSSX: An Quang - CV 12457/HQKV3-NVHQ] | Câp theo cv 1748/HQHP-GSQL ngày 04/3/2022",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACDA; MST: 0200786983) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | Câp theo cv 1748/HQHP-GSQL ngày 04/3/2022",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -272411,13 +272653,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACPM",
+      "code": "03NKCPM",
       "name": "CTY BAO BI PHU PHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH bao bì Phú Phát",
       "address": "Chân cầu Vàng 2 (thuê của HTX Thương bình đoàn 2180), khu Hoàng Xá, thị trấn An Lão, huyện An Lão, TP Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 1153/HQKV3-NVHQ ngày 23/4/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACPM; MST: 0201728462) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1153/HQKV3-NVHQ ngày 23/4/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -272431,13 +272673,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACPO",
+      "code": "03NKCPO",
       "name": "INTELLIGENT CONTROL",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH H&T INTELLIGENT CONTROL (Việt Nam)",
       "address": "Thửa đất C-24 thuộc lô đất CN10, KCN An Dương, phường Hồng Phong, quận An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201963219 - CSSX: An Phong - CV 12457/HQKV3-NVHQ] | CV 1153/HQKV3-NVHQ ngày 23/4/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACPO; MST: 0201963219) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1153/HQKV3-NVHQ ngày 23/4/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -272521,13 +272763,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACPY",
+      "code": "03NKCPY",
       "name": "LOGISTICS HUNG VUONG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần Logistics Hưng Vượng",
       "address": "Lô CN8.2, Khu công nghiệp Nam Cầu Kiền, phường Thiên Hương, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 6660/HQKV3-NVHQ ngày 24/9/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACPY; MST: 0202054463) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 6660/HQKV3-NVHQ ngày 24/9/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -272551,13 +272793,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACQ2",
+      "code": "03NKCQ2",
       "name": "VAN PHONG PHAM QTE",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH văn phòng phẩm Quốc Tế",
       "address": "Lô CN12- CN13 Cụm công nghiệp Tân Liên, xã Vĩnh Bảo, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200990273 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ] | CV 8065/HQKV3-NVHQ ngày 04/11/2025",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACQ2; MST: 0200990273) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8065/HQKV3-NVHQ ngày 04/11/2025",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -272581,13 +272823,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACQ5",
+      "code": "03NKCQ5",
       "name": "CTY KUNJEK CAGE NO1",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần KUNJEK CAGE NO1 Việt Nam",
       "address": "Ngõ 177, Cụm công nghiệp An Tràng, xã An Lão, thành phố Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ] | CV 1070/HQKV3-NVHQ ngày 30/01/2026",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACQ5; MST: 0202048043) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 1070/HQKV3-NVHQ ngày 30/01/2026",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -272741,13 +272983,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAY15",
+      "code": "03NKY15",
       "name": "CTY TNHH PHONG MAU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Phong Mậu",
       "address": "Xóm Tây, thôn Trung Sơn, xã Ngũ Lão, H. Thủy Nguyên, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201106599 - CSSX: Bạch Đằng - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAY15; MST: 0201106599) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -272801,13 +273043,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAY23",
+      "code": "03NKY23",
       "name": "CTY TNHH TM SAO MAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH TM Sao Mai",
       "address": "Khu dân cư Bình Minh, TT. Vĩnh Bảo, H. Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200643135 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAY23; MST: 0200643135) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273041,13 +273283,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAY51",
+      "code": "03NKY51",
       "name": "CTCP MUC IN A CHAU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP Mực in Á Châu",
       "address": "Số 20 đường 5 mới, xã Nam Sơn, huyện An Dương, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAY51; MST: 0200761562) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273101,14 +273343,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ06",
+      "code": "03NKY06",
       "name": "CTY CO KHI VIET NHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH cơ khí Việt Nhật",
       "address": "Km 9, Vật Cách, Quán Toan, Hồng Bàng, Hải Phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ06; MST: 0200116530) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
       "code": "03PAZ07",
@@ -273131,13 +273373,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ10",
+      "code": "03NKZ10",
       "name": "CTY BAO BI HAO HAN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH bao bì Hạo Hãn",
       "address": "Lô CN08, CN09, Cụm công nghiệp Tân Liên, Vĩnh Bảo, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200744253 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ] | dừng theo CV 8261/HQHP-GSQL ngày 09/9/2024",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ10; MST: 0200744253) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | dừng theo CV 8261/HQHP-GSQL ngày 09/9/2024",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273191,14 +273433,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ23",
+      "code": "03NKZ23",
       "name": "CT CO KHI XK DAIVIET",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty cổ phần cơ khí xuất khẩu Đài Việt",
       "address": "Km 9, Quốc lộ 5, phường Quán Toan, quận Hồng Bàng, Hải Phòng",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ23; MST: 0200784016) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
       "code": "03PAZ24",
@@ -273271,13 +273513,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ33",
+      "code": "03NKZ33",
       "name": "CT VONFRAM A CHAU VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH Vonfram Á Châu Việt Nam",
       "address": "Lô CN06, Cụm công nghiệp Tân Liên, Vĩnh Bảo, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201037472 - CSSX: Vĩnh Bảo - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ33; MST: 0201037472) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273371,13 +273613,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ44",
+      "code": "03NKZ44",
       "name": "CTY TNHH P.I.T VINA",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH P.I.T Vina",
       "address": "xã An Hưng, huyện An Dương, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201282932 - CSSX: Hồng An - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ44; MST: 0201282932) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273521,13 +273763,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ63",
+      "code": "03NKZ63",
       "name": "CTY CP HAI BINH PHAT",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty cổ phần Hải Bình Phát",
       "address": "Km2, Tiên Cựu, xã Quang Trung, An Lão, Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200721062 - CSSX: An Quang - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ63; MST: 0200721062) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273661,13 +273903,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ83",
+      "code": "03NKZ83",
       "name": "CTY TM-SX SONG MA",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Cty TNHH thương mại và sản xuất Song Mã",
       "address": "số 229 km 87, Quốc lộ 5 mới, xã Nam Sơn, An Dương, Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ83; MST: 0200689958) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273711,13 +273953,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ90",
+      "code": "03NKZ90",
       "name": "CTY GIAY AURORA VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH công nghiệp giầy Aurora Việt Nam",
       "address": "xã Thiên Hương, huyện Thuỷ Nguyên, Tp. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0200655934 - CSSX: Thiên Hương - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ90; MST: 0200655934) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273761,23 +274003,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ96",
+      "code": "03NKZ96",
       "name": "CTCP BAO BI NAM NINH",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần bao bì Nam Ninh",
       "address": "Km 89, xã Nam Sơn, huyện An Dương, Tp. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ96; MST: 0200752938) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PAZ97",
+      "code": "03NKZ97",
       "name": "CTY TT THAO NGUYEN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Thời Trang Thảo Nguyên",
       "address": "Số 40, Tổ 4, Khu I, Phường Quán Toan, Q. Hồng Bàng, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ KCN Nhật Bản - Hải Phòng (03NK) - MST: 0201042585 - CSSX: An Dương - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ97; MST: 0201042585) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -273791,13 +274033,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PAZ99",
+      "code": "03NKZ99",
       "name": "CTY WELL POWER VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH WELL POWER (Việt Nam)",
       "address": "Lô CN 15, Cụm CN Tân Liên, H. Vĩnh Bảo, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 thuộc địa bàn HQ KCN Nhật Bản - Hải Phòng (03NK) theo địa chỉ - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAZ99; MST: 0200864487) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
@@ -275901,14 +276143,14 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
     },
     {
-      "code": "03PJZ45",
+      "code": "03PAX46",
       "name": "CT TNHH DL-TM TAN AN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Du lịch - Thương mại Tân An",
       "address": "thôn Phí Gia, xã Đồng Gia, huyện Kim Thành, tỉnh Hải Dương",
-      "notes": "",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PJZ45; MST: 0200686971) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
       "code": "03PJZ46",
@@ -279031,6 +279273,16 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan 03RR"
     },
     {
+      "code": "03TGA01",
+      "name": "CTY XNK LAO CAI",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Công ty Cổ phần XNK tỉnh Lào Cai",
+      "address": "039 đường Nguyễn Huệ, Phường Lào Cai, tỉnh Lào Cai",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03TGA02",
       "name": "PETROLIMEX KHO CATBI",
       "cuc": "Chi cục Hải quan khu vực III",
@@ -279056,7 +279308,7 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Chi nhánh Tổng công ty cảng hàng không Việt Nam - CTCP",
       "address": "Cảng hàng không quốc tế Cát Bi",
-      "notes": "[Chờ CV chính thức mã mới — Slide hội nghị ghi 03TGA04 / 03TGA06] | [Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 1912/GQ5 07/12/2020; QĐ 3485 18/12/2020",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 1912/GQ5 07/12/2020; QĐ 3485 18/12/2020",
       "category": "Địa Điểm Tập Kết Hàng",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -279067,6 +279319,26 @@ const LOCATION_DATABASE = {
       "diadiem": "Viconship - Cty CP container Việt Nam",
       "address": "Số 1 đường Ngô Quyền, Hải Phòng",
       "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ]",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGC03",
+      "name": "GEMADEPT DONG HAI",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Gemadept Đông HảiCty TNHH một thành viên GEMADEPT",
+      "address": "Km1 đường bao Trần Hưng đạo, Hải An, HP",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGC04",
+      "name": "VAN TAI NHAT VIET",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Vijaco - Cty vận tải quốc tế Nhật - Việt",
+      "address": "Khu vực Chùa Vẽ, Hải Phòng",
+      "notes": "",
       "category": "Địa Điểm Tập Kết Hàng",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -279092,23 +279364,33 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EEC13",
+      "code": "03TGC08",
+      "name": "CTY CPDV XNK HA LONG",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm KTHH tại nơi SX - Cty CP DV và XNK Hạ Long",
+      "address": "409 Lê Lai, Ngô Quyền, Tp. Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03EEC40",
       "name": "CFS CT LIEN VIET LOG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty cổ phần Liên Việt Logistics",
       "address": "Lô CN2.4 và KB4.3, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGC13) - CV 12457/HQKV3-NVHQ] | QĐ 3257/QĐ-TCHQ ngày 23/11/2020",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGC13; Mã cảng/kho: VNFDG; MST: 0201640458) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ 3257/QĐ-TCHQ ngày 23/11/2020",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
-      "code": "03EEC30",
+      "code": "03EEC43",
       "name": "DDTK LIEN VIET LOG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm tập kết kiểm tra hàng XNK - Công ty cổ phần Liên Việt Logistics",
       "address": "Lô CN2.4 và KB4.3, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGC14) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGC14; Mã cảng/kho: VNLVG; MST: 0201640458) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "LIÊN VIỆT LOG",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -279130,6 +279412,16 @@ const LOCATION_DATABASE = {
       "diadiem": "Kho CFS - Chi nhánh Miền Bắc - Công ty TNHH MTV Tiếp Vận Gemadept",
       "address": "Lô CN3, KCN MP Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng.",
       "notes": "CV GSQL 23/10/2017",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGC18",
+      "name": "CTY VINALINES HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm thu gom hàng lẻ - Công ty DV Hàng hải Vinalines Hải Phòng",
+      "address": "KCN Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
+      "notes": "Cấp theo CV 50/GSQL-GQ5 ngày 08/01/2019",
       "category": "Địa Điểm Tập Kết Hàng",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -279227,6 +279519,16 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGS07",
+      "name": "CTY SEASAFICO HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Cầu bến cảng Thuỷ sản II - Cty TNHH MTV C/n Seasafico Hải Phòng",
+      "address": "Ngõ 173 đường Ngô Quyền, N. Quyền, Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03TGS08",
       "name": "CTY CP CUA CAM",
       "cuc": "Chi cục Hải quan khu vực III",
@@ -279237,13 +279539,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGS09",
+      "name": "CAU CANG HAI DANG",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Cầu cảng Hải Đăng (Shell gaBảo đảm An toàn Hàng hải Việt Nam",
+      "address": "280 đường Ngô Quyền, Ngô Quyền, Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03EES21",
       "name": "CTY CP CANG XANH VIP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty cổ phần Cảng xanh VIP",
       "address": "Khu kinh tế Đình Vũ - Cát Hải, P. Đông Hải 2, Q. Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGS10) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGS10; Mã cảng/kho: VNCXP; MST: 0201579242) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "VIP GREENPORT",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -279269,13 +279581,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03EES15",
+      "code": "03TGS13",
+      "name": "CFS PTSC DINH VU",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho CFS PTSC Đình Vũ - Công ty CP Cảng Dịch vụ Dầu khí Đình Vũ",
+      "address": "Khu công nghiệp Đình Vũ, P.Đông Hải 2, Q. Hải An, TP HP",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | CV 11906/HQHP-CNTT ngày 22/9/2020",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03EES30",
       "name": "NAM HAI DINH VU",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty CP cảng Nam Hải Đình Vũ",
       "address": "Đình Vũ, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGS15) - CV 12457/HQKV3-NVHQ] | CV 8776/HQHP-GSQL ngày 12/9/2023",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGS15; Mã cảng/kho: VNDNH; MST: 0201254276) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV 8776/HQHP-GSQL ngày 12/9/2023",
+      "category": "Địa Điểm Tập Kết",
       "ten_thuong_goi": "NAM HẢI ĐÌNH VŨ",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
@@ -279300,12 +279622,32 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGW03",
+      "name": "CTY XNK QUANG BINH",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - Cty CP XNK Quảng Bình",
+      "address": "Kho Vật Cách - Quán Toan - Hồng Bàng - Hải Phòng",
+      "notes": "[Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 2 (03EE) - CV 12457/HQKV3-NVHQ]",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
+    },
+    {
       "code": "03TGW04",
       "name": "CTY TRADIMEXCO HP",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Cty thương mại, dịch vụ và XNK Hải Phòng (Tradimexco HP)",
       "address": "268 đường Chùa Vẽ, Phường Đông Hải 1, quận Hải An - Hải Phòng",
       "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ] | thay đổi đ/c theo CV 1115/GQ 5 ngày 8/8/2018",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGW05",
+      "name": "CTY THANH HUYEN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - Cty TNHH Thanh Huyền",
+      "address": "Số 148 Nguyễn Văn Linh - Niệm Nghĩa - Lê Chân - Hải Phòng",
+      "notes": "",
       "category": "Địa Điểm Tập Kết Hàng",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -279320,6 +279662,26 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGW07",
+      "name": "CTY VIETRANS HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan Vietrans Hải Phòng - Cty giao nhận kho vận ng.thương Hải Phòng (Vietrans HP)",
+      "address": "Kho 3 Lạc Viên, Hải Phòng (số 142 Lê Lai - HP)",
+      "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ]",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGW08",
+      "name": "CTY GEMADEPT HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - CN Cty CP Đại lý liên hiệp vận chuyển tại Hải Phòng (GEMADEPT HP)",
+      "address": "Khu kho bãi GEMADEP Đông Hải - Hải An - Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03TGW09",
       "name": "HOA CHAT VL DIEN HP",
       "cuc": "Chi cục Hải quan khu vực III",
@@ -279330,12 +279692,32 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
+      "code": "03TGW10",
+      "name": "CTY TMXD 5 HAI PHONG",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan Vietracimex Hải Phòng - Cty CP t/mại xây dựng 5 Hải Phòng - Vietracimex - HP)",
+      "address": "Số 6 Nguyễn Trãi - Hải Phòng",
+      "notes": "",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
       "code": "03TGW12",
       "name": "CTY TM CAT VAN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Cty TNHH thương mại Cát Vận",
       "address": "Tổng kho xưởng Đông Hải, Phường Đông Hải 2 Hải An - Hải Phòng",
       "notes": "[Địa bàn HQ cửa khẩu cảng HP số 1 (03TG) từ 01/01/2027 - CV 12457/HQKV3-NVHQ]",
+      "category": "Địa Điểm Tập Kết Hàng",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03TGW13",
+      "name": "GNVT NGOAI THUONG HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan VNT Logistics Hải Phòng - Cty CP Giao nhận v.tải ngoại thương tại Hải phòng",
+      "address": "Phường Đông Hải 2, Hải An, Hải Phòng",
+      "notes": "",
       "category": "Địa Điểm Tập Kết Hàng",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
@@ -279360,13 +279742,13 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
-      "code": "03TGW16",
+      "code": "03EEW16",
       "name": "KNQ CP XNK LONGGIANG",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm tập kết kiểm tra hàng XNK - Công ty cổ phần xuất nhập khẩu Long Giang",
       "address": "Lô KB1.5, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Từ 01/01/2027 chuyển về HQ cửa khẩu cảng HP số 2 (03EE) - CV 12457/HQKV3-NVHQ] | QĐ 993 - Di chuyển kho ngoại quan",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGW16; Mã cảng/kho: VNNHOL; MST: 5700557934) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | QĐ 993 - Di chuyển kho ngoại quan",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -279375,8 +279757,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty cổ phần Liên Việt Logistics",
       "address": "Lô CN2.4 và KB4.3, KCN Minh Phương - Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGW18) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGW18; Mã cảng/kho: VNNHTL; MST: 0201640458) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -279395,8 +279777,8 @@ const LOCATION_DATABASE = {
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "KNQ - Công ty CP dịch vụ cảng Hải Phòng",
       "address": "Lô KB 1-1, KCN Nam Đình Vũ, phường Đông Hải 2, quận Hải An, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03TGW21) - CV 12457/HQKV3-NVHQ] | CV GSQL - 187/GQ5 ngày 08/02/2017",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03TGW21; Mã cảng/kho: VNNKNL; MST: 0201753645) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT] | CV GSQL - 187/GQ5 ngày 08/02/2017",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 2 (03EE)"
     },
     {
@@ -382200,23 +382582,23 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     },
     {
-      "code": "03PACGB",
+      "code": "03PACN8",
       "name": "CTY SINCERITE VN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Sincerite Việt Nam",
       "address": "",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202330106 - CSSX: Đồ Sơn - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCN8 / Mã trung gian: 03PACGB; MST: 0202330106) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
-      "code": "03PACGC",
+      "code": "03PACN9",
       "name": "WISDOM INTELLIGENCE",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Công ty TNHH Wisdom Intelligence Technology",
       "address": "",
-      "notes": "[Địa bàn HQ Đông Hải Phòng (03PA) từ 01/01/2027 - MST: 0202285781 - CSSX: Đông Hải - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCN9 / Mã trung gian: 03PACGC; MST: 0202285781) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan Đông Hải Phòng (03PA)"
     },
     {
@@ -382380,85 +382762,165 @@ const LOCATION_DATABASE = {
       "haiquan_quanly": "Hải quan Bến Tre"
     },
     {
-      "code": "03CEW09",
-      "name": "KNQ TCANG LACH HUYEN",
-      "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho ngoại quan - Công ty Cổ phần Tân Cảng Lạch Huyện",
-      "address": "Khu vực bến cảng Lạch Huyện, đặc khu Cát Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEW09) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
-    },
-    {
-      "code": "03CEC29",
-      "name": "CFS TCANG LACH HUYEN",
-      "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho CFS - Công ty Cổ phần Tân Cảng Lạch Huyện",
-      "address": "Khu vực bến cảng Lạch Huyện, đặc khu Cát Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC29) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
-    },
-    {
-      "code": "03CEC30",
-      "name": "TAN CANG LACH HUYEN",
-      "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Địa điểm KTTT - Công ty Cổ phần Tân Cảng Lạch Huyện",
-      "address": "Khu vực bến cảng Lạch Huyện, đặc khu Cát Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEC30) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
-    },
-    {
-      "code": "03TGW13",
+      "code": "03TGW30",
       "name": "KNQ CTY KT VIET THAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho ngoại quan - Công ty Cổ phần Kho vận Việt Thái",
-      "address": "TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEW13) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEW13; Mã cảng/kho: VNVL6; MST: 0202177828) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03CEW15",
+      "name": "KNQ TCANG LACH HUYEN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho ngoại quan - Công ty Cổ phần Tân Cảng Lạch Huyện",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEW09; Mã cảng/kho: VNVM0; MST: 0202284259) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
     {
       "code": "03TGC25",
       "name": "CFS CTY KT VIET THAI",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Kho CFS - Công ty Cổ phần Kho vận Việt Thái",
-      "address": "TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC25) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC25; Mã cảng/kho: VNVL5; MST: 0202177828) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+    },
+    {
+      "code": "03CEC29",
+      "name": "CFS TCANG LACH HUYEN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Kho CFS - Công ty Cổ phần Tân Cảng Lạch Huyện",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC29; Mã cảng/kho: VNVM1; MST: 0202284259) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
     },
     {
       "code": "03TGC26",
       "name": "CTY CP MATRAN",
       "cuc": "Chi cục Hải quan khu vực III",
       "diadiem": "Địa điểm KTTT - Công ty Cổ phần Matran",
-      "address": "TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CEC26) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CEC26; Mã cảng/kho: VNVL7; MST: 0201197606) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
     },
     {
       "code": "03TGC20",
       "name": "CTY GREATING FORTUNE",
       "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Địa điểm KTTT G.Fortune 2 - Công ty Cổ phần Greating Fortune Container Việt Nam",
-      "address": "TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03CCC15) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
+      "diadiem": "Địa điểm KTTT - Công ty cổ phần Greating Fortune Container Việt Nam",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03CCC15; Mã cảng/kho: VNVO3; MST: 0201209259) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
       "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)",
       "ten_thuong_goi": "GFT 2"
     },
     {
-      "code": "03TGA05",
-      "name": "KHO DINH VU CTY 19 9",
+      "code": "03CEC30",
+      "name": "TAN CANG LACH HUYEN",
       "cuc": "Chi cục Hải quan khu vực III",
-      "diadiem": "Kho xăng dầu Đình Vũ - Công ty Cổ phần 19-9",
-      "address": "Khu vực Đình Vũ, P. Đông Hải, TP. Hải Phòng",
-      "notes": "[Mã mới từ 01/01/2027 (Mã cũ: 03EEA01) - CV 12457/HQKV3-NVHQ]",
-      "category": "Địa Điểm Tập Kết Hàng",
-      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 1 (03TG)"
+      "diadiem": "Địa điểm KTTT - Công ty Cổ phần Tân Cảng Lạch Huyện",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03EEC30; Mã cảng/kho: VNVM2; MST: 0202284259) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan cửa khẩu cảng Hải Phòng số 3 (03CE)"
+    },
+    {
+      "code": "03PJCCX",
+      "name": "CTY DIEN TU SUMIDA",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CôNG TY TNHH ĐIệN Tử SUMIDA VIệT NAM",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PJCCU; MST: 0201039215) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
+    },
+    {
+      "code": "03PJCNK",
+      "name": "HQ KCX KCN HP",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm lưu kho chờ thông quan dự kiến - Cty TNHH Điện tử Taisei Hà Nội",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03NKCNK; MST: 0800305385) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Hải Dương (03PJ)"
+    },
+    {
+      "code": "03NKCZI",
+      "name": "CTY TNHH KOKUYO VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - Công ty trách nhiệm hữu hạn KOKUYO Việt nam",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZI; MST: 0200656663) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKY61",
+      "name": "CTY CTKM DAI KHANH",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - Công ty trách nhiệm hữu hạn chế tạo khuôn mẫu Đại Khánh",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PAC60; MST: 0200742908) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCZH",
+      "name": "CTY GREENWORKS VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CôNG TY TNHH GREENWORKS (VIệT NAM)",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZH; MST: 0201920293) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCQ8",
+      "name": "CTY FOREVER TRUE VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CôNG TY TNHH FOREVER TRUE VIệT NAM",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACQ8; MST: 0202202182) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCZL",
+      "name": "ECOREA INDUSTRIAL VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CôNG TY TNHH ECOREA INDUSTRIAL VINA",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZL; MST: 0202325794) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCZP",
+      "name": "CT VL GIAY JINXIN VN",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm lưu kho chờ thông quan dự kiến - CôNG TY TNHH VậT LIệU GIàY JINXIN VIệT NAM",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZP; MST: 1001228312) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
+    },
+    {
+      "code": "03NKCZM",
+      "name": "CNHANH INOAC HPHONG",
+      "cuc": "Chi cục Hải quan khu vực III",
+      "diadiem": "Địa điểm kiểm tra tại chân công trình, nhà máy - CHI NHáNH CôNG TY TNHH INOAC VIệT NAM TạI HảI PHòNG",
+      "address": "",
+      "notes": "[Mã chính thức từ 01/01/2027 (Mã cũ: 03PACZM; MST: 2500236896003) - CV 25992/CHQ-GSQL & 12655/HQKV3-CNTT]",
+      "category": "Địa Điểm Tập Kết",
+      "haiquan_quanly": "Hải quan Khu công nghiệp Nhật Bản - Hải Phòng (03NK)"
     }
   ],
   "van_ban_phap_quy": [
